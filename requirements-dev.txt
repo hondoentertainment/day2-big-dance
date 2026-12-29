@@ -1,0 +1,6 @@
+-r requirements.txt
+# The daily update and the tests. The website itself doesn't need these.
+numpy>=2.0
+httpx>=0.27.0
+pytest>=8.0.0
+ruff>=0.8.0

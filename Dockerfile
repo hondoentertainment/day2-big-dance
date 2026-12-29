@@ -12,11 +12,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY bigdance ./bigdance
 COPY app ./app
 COPY web ./web
-COPY data/example_picks.json ./data/example_picks.json
-COPY data/team_ratings.csv ./data/team_ratings.csv
-COPY data/team_aliases.yaml ./data/team_aliases.yaml
-
-RUN mkdir -p data/runs
+COPY data ./data
 
 EXPOSE 8000
 

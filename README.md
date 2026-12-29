@@ -1,110 +1,62 @@
-# Day 2 of the Big Dance
+# Day 2 Big Dance
 
-NCAA men’s basketball **ATS** model (market de-vig + optional team ratings) and a small **website** to review picks.
+A projection for every men's college basketball game, from November through the NCAA
+tournament: who should win, by how much, and which side of the betting line to take.
 
-## Quick start
+It started as a pick sheet for one day, the second day of the 2026 tournament. It now
+follows the whole season and rolls into the next one by itself.
 
-```powershell
-cd "c:\Users\kyle\OneDrive\Desktop\Day 2 of the Big Dance"
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-copy .env.example .env
-# Edit .env: set ODDS_API_KEY (https://the-odds-api.com/)
-python run_server.py
-```
+## What's on the site
 
-Open **http://127.0.0.1:8000** — the UI loads **`GET /api/picks`** (cached).
+- **Games** for the past and next seven days, with the projected margin and win chance,
+  the final score, and whether the projection was right.
+- **Picks against the spread** for games with a betting line, ranked by strength if you like,
+  with a button to copy them for a pool.
+- **Record** of the projections this season, last season and in the last NCAA tournament,
+  and of the picks saved each morning.
+- **Ratings** for every Division I team.
 
-- **Caching:** Responses are cached in memory for `PICKS_CACHE_TTL_SECONDS` (default **180**), then fall back to **`data/last_picks.json`** so normal page loads do not hit the Odds API.
-- **Live refresh:** The **Refresh live odds** button calls **`POST /api/picks/refresh`** (one Odds API pull). Optional **`REFRESH_SECRET`**: set on the server and paste once in the **Refresh secret** field so the browser sends **`X-Refresh-Secret`**.
-- **Rate limit:** Refreshes closer than **`ODDS_MIN_INTERVAL_SECONDS`** (default **45**) return **429**.
-- **Run history:** Each successful live run with picks writes **`data/runs/picks_<timestamp>.json`** (gitignored).
-- **Meta:** **`GET /api/picks/meta`** — cache status, last `generated_at`, pick count.
-- **CORS:** Set **`ALLOWED_ORIGINS`** to your deployed site origins (comma-separated). Use `*` only if you accept open cross-origin access (credentials disabled).
-- Without a key (or if the API errors), the API falls back to **`data/last_picks.json`** or **`data/example_picks.json`**.
+## How good is it?
 
-### UX (site)
+Every game is projected using only results from before that day. The settings were chosen on
+2024-25, then run on these seasons without changes:
 
-- **Last updated** line (from `generated_at` + cache layer).
-- **Top 16** as a **card grid** under **720px** width; table on wider screens.
-- **Copy top 16** (plain text), **Print** (formatted top 16 only).
-- Links to **Odds API** and **status** page.
+| Games | Winners picked | Average miss |
+| --- | --- | --- |
+| All of 2025-26 | 4,131 of 5,752 (72%) | 9.3 points |
+| 2026 NCAA tournament | 48 of 67 (72%) | 9.6 points |
+| 2026-27 through December 27 | 1,681 of 2,234 (75%) | 10.0 points |
 
-## CLI: export picks
+How the picks do against the spread is not known yet: past betting lines weren't available
+to test on, so that record starts with the first morning's saved picks. The projections know
+nothing about injuries or lineups.
 
-```powershell
-python scripts\run_picks.py
-```
+## How it works
 
-Writes `data/last_picks.json` and `data/picks_export.csv`.
+1. `bigdance/schedule.py` downloads schedules and results from
+   [SportsDataverse](https://github.com/sportsdataverse/sportsdataverse-data)
+   ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+2. `bigdance/model.py` rates every team from its margins, starting from last season's rating.
+   A projection is the gap between two ratings, plus home court unless the site is neutral.
+3. `bigdance/lines.py` reads betting lines from ESPN's scoreboard, or from
+   [The Odds API](https://the-odds-api.com/) when `ODDS_API_KEY` is set. A pick is 55% the
+   line's own prices and 45% the projection.
+4. `scripts/update_season.py` puts it together in `data/season.json` and adds the day's picks
+   to `data/picks.csv`. The **Update season** GitHub Action runs it every morning from November
+   through April and commits the result, which redeploys the site.
 
-## Grade results (optional)
+If the lines can't be read, the site still shows projections and says that picks are missing.
 
-1. Copy `data/results.example.csv` to `data/results.csv`.
-2. Add rows: `game_id,home_score,away_score` (game_id must match `last_picks.json`).
-3. Run:
-
-```powershell
-python scripts\grade_picks.py
-```
-
-## Data files
-
-| File | Purpose |
-|------|---------|
-| [data/team_ratings.csv](data/team_ratings.csv) | `team`, `net_rating` (or `net`, `adj_net`). Expand with your snapshot. |
-| [data/team_aliases.yaml](data/team_aliases.yaml) | Optional Odds API ↔ CSV name aliases. |
-| [docs/ux-review-information.md](docs/ux-review-information.md) | UX notes for presenting picks. |
-
-## Model weights (defaults)
-
-Defined in `bigdance/config.py` (`ModelWeights`):
-
-- **Blend:** 55% market fair ATS probability, 45% ratings-based P(cover) when both teams match the CSV.
-- **Margin noise:** σ = 11.5 points; **home court** +3.0 on top of `net_rating` difference (scale `efficiency_to_margin` = 1.0).
-- **Confidence:** grows with \|P(blend) − 0.5\|, discounted by book count, spread IQR, and market-only rows.
-
-## Project layout
-
-- `bigdance/` — fetch, normalize, ratings merge, ATS math, pipeline.
-- `app/main.py` — FastAPI + `/api/picks`.
-- `web/` — static HTML/CSS/JS.
-- `scripts/` — `run_picks.py`, `grade_picks.py`.
-
-## Deploy (GitHub + Vercel)
-
-See **[DEPLOY.md](DEPLOY.md)** for step-by-step: create a GitHub repo, push, import the repo in [Vercel](https://vercel.com/new), set **`ODDS_API_KEY`** (and optional vars) in the Vercel dashboard, then deploy.
-
-- **Build:** `python scripts/sync_public.py` copies [`web/`](web/) → [`public/`](public/) so the UI ships on the CDN; FastAPI serves `/api/*` on the same host.
-- **Serverless disk:** writable cache and run snapshots use **`/tmp/day2-bigdance`** on Vercel (override with **`DATA_DIR`**). Bundled CSVs stay in repo **`data/`**.
-
-## Deploy (Docker)
+## Run it
 
 ```bash
-docker build -t day2-picks .
-docker run -e ODDS_API_KEY=your_key -e PORT=8000 -p 8000:8000 day2-picks
+pip install -r requirements-dev.txt
+python run_server.py                # http://localhost:8000
+python scripts/update_season.py     # rebuild the season file
+pytest && ruff check .
 ```
 
-Mount a volume for persistence: `-v $(pwd)/data:/app/data` so `last_picks.json` and `runs/` survive restarts.
+Set `ODDS_API_KEY` in the environment to use The Odds API. Docker works too:
+`docker build -t day2 . && docker run -p 8000:8000 day2`.
 
-## CI
-
-GitHub Actions (`.github/workflows/ci.yml`) installs dependencies, imports the app, and runs **`pytest tests/`**.
-
-## Security
-
-- **`.env`** holds `ODDS_API_KEY`. It is **gitignored**; copy from [`.env.example`](.env.example) only with empty values in the repo.
-- **Windows:** restrict the file to your user (run from the project folder in PowerShell):
-
-  ```powershell
-  icacls .env /inheritance:r /grant:r "$($env:USERNAME):(F)"
-  ```
-
-  That removes inherited ACLs and grants only your account full control, so other local OS accounts cannot read the key.
-- **macOS/Linux:** `chmod 600 .env`
-- If a key was pasted into chat, email, or a ticket, **rotate it** in The Odds API account portal and update `.env` only on your machine.
-
-## Legal
-
-For research and pool discussion only. Odds and availability depend on your Odds API plan and region.
+See [DEPLOY.md](DEPLOY.md) for Vercel. For fun and pools, not betting advice.
