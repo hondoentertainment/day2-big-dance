@@ -1,314 +1,233 @@
-let lastPayload = null;
+"use strict";
 
-function fmtTime(iso) {
-  if (!iso) return "—";
+const $ = (id) => document.getElementById(id);
+const TOP = 25;
+
+let season = null;
+let day = null;
+let games = [];
+let linesAvailable = true;
+let showAll = false;
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+const percent = (p) => `${Math.round(p * 100)}%`;
+const signed = (n) => (n === 0 ? "even" : n > 0 ? `+${n}` : `${n}`);
+const longDate = (d) =>
+  new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", {
+    weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC",
+  });
+const tipTime = (iso) =>
+  new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+const easternToday = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+
+const matches = (text, input) => text.toLowerCase().includes(input.value.trim().toLowerCase());
+const final = (g) => g.home_score !== null;
+
+function projection(g) {
+  const home = g.margin >= 0;
+  const by = Math.abs(g.margin).toFixed(1);
+  const chance = home ? g.home_chance : 1 - g.home_chance;
+  return `${home ? g.home : g.away} by ${by} (${chance > 0.99 ? "over 99%" : percent(chance)} to win)`;
+}
+
+function pickText(g) {
+  const home = g.pick === "home";
+  return `${home ? g.home : g.away} ${signed(home ? g.spread : -g.spread)}`;
+}
+
+function gameItem(g) {
+  const item = el("li", "game");
+  const top = el("p", "game-when");
+  top.append(final(g) ? "Final" : tipTime(g.tip));
+  if (g.neutral) top.append(" · neutral site");
+  if (g.note) top.append(` · ${g.note}`);
+
+  const teams = el("p", "game-teams");
+  if (final(g)) {
+    for (const [name, score, won] of [
+      [g.away, g.away_score, g.away_score > g.home_score],
+      [g.home, g.home_score, g.home_score > g.away_score],
+    ]) {
+      const line = el("span", won ? "score won" : "score");
+      line.append(el("span", "", name), el("span", "num", String(score)));
+      teams.append(line);
+    }
+  } else {
+    teams.textContent = `${g.away} ${g.neutral ? "vs." : "at"} ${g.home}`;
+  }
+
+  const calls = el("dl", "calls");
+  const add = (label, text, badge) => {
+    const value = el("dd", "", text);
+    if (badge) value.append(" ", el("span", `badge ${badge.kind}`, badge.text));
+    calls.append(el("dt", "", label), value);
+  };
+  const right = final(g) && g.margin > 0 === g.home_score > g.away_score;
+  add("Projection", projection(g), final(g) ? { kind: right ? "good" : "bad", text: right ? "Right" : "Wrong" } : null);
+  if (g.pick) {
+    const graded = { win: ["good", "Win"], loss: ["bad", "Loss"], push: ["", "Push"] }[g.result];
+    add("Pick", `${pickText(g)} (${percent(g.cover_chance)} to cover, ${g.line_source})`,
+      graded && { kind: graded[0], text: graded[1] });
+  }
+  item.append(top, teams, calls);
+  return item;
+}
+
+const orders = {
+  time: (a, b) => a.tip.localeCompare(b.tip),
+  pick: (a, b) => (b.cover_chance ?? 0) - (a.cover_chance ?? 0),
+  close: (a, b) => Math.abs(a.margin) - Math.abs(b.margin),
+};
+
+const shownGames = () =>
+  games.filter((g) => matches(`${g.away} ${g.home}`, $("find"))).sort(orders[$("order").value]);
+
+function renderGames() {
+  const shown = shownGames();
+  $("list").replaceChildren(...shown.map(gameItem));
+  const picks = games.filter((g) => g.pick).length;
+  const upcoming = games.some((g) => !final(g));
+  let notice = `${games.length} ${games.length === 1 ? "game" : "games"}.`;
+  if (!shown.length) notice = "No team by that name plays on this day.";
+  else if (upcoming && !linesAvailable) notice += " Betting lines can’t be read right now, so there are projections but no picks.";
+  else if (upcoming && !picks) notice += " No betting lines yet. They usually appear the day before.";
+  $("notice").textContent = notice;
+  $("copy").disabled = !shown.length;
+}
+
+async function showDay(next) {
+  day = next;
+  const at = season.dates.indexOf(day);
+  $("prev").disabled = at <= 0;
+  $("next").disabled = at === season.dates.length - 1;
+  $("day-heading").textContent = longDate(day);
+  $("notice").textContent = "Loading games…";
+  $("list").replaceChildren();
+  history.replaceState(null, "", `?date=${day}`);
   try {
-    const d = new Date(iso);
-    return d.toLocaleString(undefined, {
-      weekday: "short",
-      month: "short",
-      day: "numeric",
-      hour: "numeric",
-      minute: "2-digit",
-      timeZoneName: "short",
-    });
+    const res = await fetch(`/api/games/${next}`);
+    if (!res.ok) throw new Error(String(res.status));
+    const body = await res.json();
+    if (day !== next) return; // another day was chosen meanwhile
+    games = body.games;
+    linesAvailable = body.lines_available;
+    renderGames();
   } catch {
-    return iso;
+    if (day === next) $("notice").textContent = "The games couldn’t be loaded. Reload the page to try again.";
   }
 }
 
-function el(tag, attrs, children) {
-  const n = document.createElement(tag);
-  if (attrs) {
-    Object.entries(attrs).forEach(([k, v]) => {
-      if (k === "class") n.className = v;
-      else if (k === "text") n.textContent = v;
-      else if (k === "html") n.innerHTML = v;
-      else n.setAttribute(k, v);
-    });
-  }
-  (children || []).forEach((c) => {
-    if (c) n.appendChild(c);
-  });
-  return n;
-}
-
-function pickRow(p, full) {
-  const tr = document.createElement("tr");
-  const roleLabel = p.pick_role === "home" ? "Home" : "Away";
-  const badges = [el("span", { class: `badge role-${p.pick_role || "away"}`, text: roleLabel })];
-  if (!p.ratings_ok) {
-    badges.push(el("span", { class: "badge market-only", text: "Market-only" }));
-  }
-  const pickCell = el("td", null, []);
-  pickCell.appendChild(document.createTextNode(p.pick_team || "—"));
-  badges.forEach((b) => pickCell.appendChild(b));
-
-  const matchup = `${p.away_team || ""} @ ${p.home_team || ""}`;
-
-  if (!full) {
-    tr.appendChild(el("td", { class: "num", text: String(p.rank ?? "") }));
-    tr.appendChild(pickCell);
-    tr.appendChild(el("td", { class: "num", text: p.line_display || "—" }));
-    tr.appendChild(el("td", { text: matchup }));
-    tr.appendChild(el("td", { class: "num", text: fmtTime(p.commence_time) }));
-    tr.appendChild(
-      el("td", { class: "num", text: p.confidence_pct != null ? String(p.confidence_pct) : "—" }),
+function renderRecord() {
+  const r = season.record;
+  const label = `${season.season - 1}-${String(season.season).slice(2)}`;
+  const last = `${season.season - 2}-${String(season.season - 1).slice(2)}`;
+  const row = (name, a) => {
+    const tr = el("tr");
+    tr.append(
+      el("td", "", name),
+      el("td", "num", `${a.winners.toLocaleString()} of ${a.games.toLocaleString()} (${percent(a.winners / a.games)})`),
+      el("td", "num", a.average_miss.toFixed(1)),
     );
-    tr.appendChild(el("td", { class: "num", text: p.p_blend != null ? String(p.p_blend) : "—" }));
-    const dataLabel = p.ratings_ok ? "Ratings + market" : "Market only";
-    tr.appendChild(el("td", { text: dataLabel }));
     return tr;
-  }
-
-  tr.appendChild(el("td", { class: "num", text: String(p.rank ?? "") }));
-  tr.appendChild(pickCell);
-  tr.appendChild(el("td", { class: "num", text: p.line_display || "—" }));
-  tr.appendChild(el("td", { text: matchup }));
-  tr.appendChild(
-    el("td", { class: "num", text: p.confidence_pct != null ? String(p.confidence_pct) : "—" }),
+  };
+  $("record").replaceChildren(
+    ...[
+      [`${label} so far`, r.this_season],
+      [`All of ${last}`, r.last_season],
+      [`${season.season - 1} NCAA tournament`, r.last_tournament],
+    ].filter(([, a]) => a.games).map(([name, a]) => row(name, a)),
   );
-  tr.appendChild(el("td", { text: p.notes || "—" }));
-  return tr;
+  const p = r.picks;
+  const graded = p.wins + p.losses + p.pushes;
+  $("picks-record").textContent = graded
+    ? `Picks against the spread since ${longDate(p.since)}: ${p.wins} wins, ${p.losses} losses, ${p.pushes} pushes, ${p.units > 0 ? "+" : ""}${p.units} units at the usual price. Breaking even takes 52.4% wins.`
+    : "No picks against the spread have been graded yet. The record starts with the first morning’s saved picks.";
 }
 
-function renderPickCard(p) {
-  const card = el("article", { class: "pick-card" });
-  card.appendChild(el("div", { class: "rank", text: `Rank ${p.rank ?? "—"}` }));
-  card.appendChild(el("div", { class: "pick-name", text: p.pick_team || "—" }));
-  card.appendChild(el("div", { class: "line", text: p.line_display || "—" }));
-  const sub = `${p.away_team || ""} @ ${p.home_team || ""} · ${fmtTime(p.commence_time)}`;
-  card.appendChild(el("div", { class: "meta-line", text: sub }));
-  const conf =
-    p.confidence_pct != null ? `Confidence index: ${p.confidence_pct}` : "Confidence index: —";
-  card.appendChild(el("div", { class: "meta-line", text: conf }));
-  const badges = el("div", { class: "badges" });
-  badges.appendChild(el("span", { class: `badge role-${p.pick_role || "away"}`, text: p.pick_role === "home" ? "Home" : "Away" }));
-  if (!p.ratings_ok) {
-    badges.appendChild(el("span", { class: "badge market-only", text: "Market-only" }));
-  }
-  card.appendChild(badges);
-  return card;
-}
-
-function renderCards(container, picks) {
-  container.innerHTML = "";
-  picks.forEach((p) => container.appendChild(renderPickCard(p)));
-}
-
-function renderPrintBlock(topPicks, generatedAt) {
-  const block = document.getElementById("print-top16");
-  block.innerHTML = "";
-  const h = el("h2", { text: "Top 16 ATS picks" });
-  block.appendChild(h);
-  if (generatedAt) {
-    block.appendChild(el("p", { text: `Generated: ${generatedAt}` }));
-  }
-  const ol = document.createElement("ol");
-  topPicks.forEach((p) => {
-    const li = el("li", {
-      text: `${p.line_display || p.pick_team} — ${p.away_team} @ ${p.home_team} (conf. ${p.confidence_pct ?? "—"})`,
-    });
-    ol.appendChild(li);
-  });
-  block.appendChild(ol);
-}
-
-function renderLastUpdated(meta) {
-  const lu = document.getElementById("last-updated");
-  const gen = meta.generated_at ? fmtTime(meta.generated_at) : null;
-  const parts = [];
-  if (gen) parts.push(`Last updated: ${gen}`);
-  if (meta.cache_layer) parts.push(`Source: ${meta.cache_layer}`);
-  if (meta.cache_ttl_seconds != null && meta.cache_ttl_seconds > 0) {
-    parts.push(`Cache TTL ${meta.cache_ttl_seconds}s`);
-  }
-  lu.textContent = parts.join(" · ");
-}
-
-function renderMeta(meta) {
-  renderLastUpdated(meta);
-  const sec = document.getElementById("meta-section");
-  sec.classList.remove("hidden");
-  sec.innerHTML = "";
-  sec.appendChild(el("h2", { text: "Run info" }));
-  const dl = document.createElement("dl");
-  const rows = [
-    ["Generated at (UTC)", meta.generated_at],
-    ["Target date", meta.target_date],
-    ["Timezone", meta.timezone],
-    ["Events on date", meta.events_on_date],
-    ["API requests remaining", meta.remaining_requests],
-    ["Served from", meta.served_from],
-    ["Cache layer", meta.cache_layer],
-    ["Run snapshot", meta.run_saved_as],
-    ["Live error", meta.live_error],
-    ["Ratings file", meta.ratings_loaded ? "Loaded" : "Missing or empty"],
-  ];
-  rows.forEach(([k, v]) => {
-    if (v === undefined || v === null || v === "") return;
-    dl.appendChild(el("dt", { text: k }));
-    dl.appendChild(el("dd", { text: String(v) }));
-  });
-  sec.appendChild(dl);
-}
-
-function renderAlert(msg, isError) {
-  const sec = document.getElementById("alert-section");
-  if (!msg) {
-    sec.classList.add("hidden");
-    sec.innerHTML = "";
-    return;
-  }
-  sec.classList.remove("hidden");
-  sec.classList.toggle("error", !!isError);
-  sec.textContent = msg;
-}
-
-function top16Text(picks) {
-  const lines = picks.map(
-    (p) =>
-      `${p.rank}. ${p.line_display || p.pick_team} | ${p.away_team} @ ${p.home_team} | conf ${p.confidence_pct ?? "—"}`,
+function renderRatings() {
+  const searching = $("find-rating").value.trim() !== "";
+  const found = season.ratings.filter((t) => matches(t.team, $("find-rating")));
+  const rows = searching || showAll ? found : found.slice(0, TOP);
+  $("ratings").replaceChildren(
+    ...rows.map((t) => {
+      const tr = el("tr");
+      tr.append(
+        el("td", "num", String(t.rank)),
+        el("td", "", t.team),
+        el("td", "num", t.rating > 0 ? `+${t.rating.toFixed(1)}` : t.rating.toFixed(1)),
+        el("td", "num", `${t.wins}-${t.losses}`),
+      );
+      return tr;
+    }),
   );
-  return lines.join("\n");
+  if (!rows.length) {
+    const cell = el("td", "", "No team by that name.");
+    cell.colSpan = 4;
+    const tr = el("tr");
+    tr.append(cell);
+    $("ratings").append(tr);
+  }
+  $("more").hidden = searching;
+  $("more").textContent = showAll ? `Show the top ${TOP}` : `Show all ${season.ratings.length} teams`;
 }
 
-async function copyTop16() {
-  const status = document.getElementById("status");
-  if (!lastPayload || !lastPayload.picks || !lastPayload.picks.length) {
-    status.textContent = "Nothing to copy yet.";
-    return;
-  }
-  const top = lastPayload.picks.slice(0, 16);
-  const text = top16Text(top);
+async function copyPicks() {
+  const lines = shownGames().map((g, i) =>
+    `${i + 1}. ${g.pick ? `${pickText(g)} (${percent(g.cover_chance)})` : projection(g)}`);
+  const text = `${longDate(day)}\n${lines.join("\n")}`;
   try {
     await navigator.clipboard.writeText(text);
-    status.textContent = "Copied top 16 to clipboard.";
+    $("copy").textContent = "Copied";
   } catch {
-    status.textContent = "Clipboard blocked — select and copy manually.";
+    $("copy").textContent = "Copy failed";
   }
+  setTimeout(() => ($("copy").textContent = "Copy picks"), 2000);
 }
 
-function doPrint() {
-  if (!lastPayload || !lastPayload.picks || !lastPayload.picks.length) return;
-  const top = lastPayload.picks.slice(0, 16);
-  renderPrintBlock(top, lastPayload.meta?.generated_at || "");
-  window.print();
+function startingDay() {
+  const asked = new URLSearchParams(location.search).get("date");
+  if (season.dates.includes(asked)) return asked;
+  const today = easternToday();
+  return season.dates.find((d) => d >= today) ?? season.dates.at(-1);
 }
 
-async function fetchPicks(url, options) {
-  const r = await fetch(url, options);
-  const ct = r.headers.get("content-type") || "";
-  if (!ct.includes("application/json")) {
-    const t = await r.text();
-    throw new Error(t.slice(0, 200) || `HTTP ${r.status}`);
-  }
-  const data = await r.json();
-  if (!r.ok) {
-    let detail = data.detail ?? data.message ?? data;
-    if (Array.isArray(detail)) {
-      detail = detail.map((x) => (typeof x === "object" && x.msg ? x.msg : JSON.stringify(x))).join("; ");
-    }
-    throw new Error(typeof detail === "string" ? detail : JSON.stringify(detail));
-  }
-  return data;
-}
-
-function applyPicksData(data) {
-  lastPayload = data;
-  const meta = data.meta || {};
-  renderMeta(meta);
-
-  const status = document.getElementById("status");
-  if (meta.served_from && meta.served_from !== "the-odds-api") {
-    status.textContent = `Showing file/example fallback (${meta.served_from}).`;
-  } else if (meta.remaining_requests != null) {
-    status.textContent = `Odds API requests remaining: ${meta.remaining_requests}`;
-  } else {
-    status.textContent = "";
-  }
-
-  const err = meta.error || meta.live_error;
-  if (err && (!data.picks || data.picks.length === 0)) {
-    renderAlert(err, true);
-  } else if (err) {
-    renderAlert(`Note: ${err}`, false);
-  } else {
-    renderAlert("", false);
-  }
-
-  const body = document.getElementById("picks-body");
-  const allBody = document.getElementById("picks-all-body");
-  const cards = document.getElementById("mobile-cards-top16");
-  body.innerHTML = "";
-  allBody.innerHTML = "";
-
-  const picks = data.picks || [];
-  if (!picks.length) {
-    body.appendChild(
-      el("tr", null, [
-        el("td", {
-          colspan: "8",
-          class: "empty",
-          text: "No picks for this date. Set ODDS_API_KEY, check TARGET_DATE / TIMEZONE, or use Refresh live odds.",
-        }),
-      ]),
-    );
-    cards.innerHTML = "";
+async function start() {
+  try {
+    const res = await fetch("/api/season");
+    if (!res.ok) throw new Error(String(res.status));
+    season = await res.json();
+  } catch {
+    $("day-heading").textContent = "The projections couldn’t be loaded";
+    $("notice").textContent = "Reload the page to try again.";
     return;
   }
-
-  const top = picks.slice(0, 16);
-  renderCards(cards, top);
-  top.forEach((p) => body.appendChild(pickRow(p, false)));
-  picks.forEach((p) => allBody.appendChild(pickRow(p, true)));
-  renderPrintBlock(top, meta.generated_at || "");
-}
-
-async function loadPicks() {
-  const status = document.getElementById("status");
-  const body = document.getElementById("picks-body");
-  status.textContent = "Loading…";
-  body.innerHTML = "";
-  body.appendChild(el("tr", null, [el("td", { colspan: "8", class: "loading", text: "Loading picks…" })]));
-
-  try {
-    const data = await fetchPicks("/api/picks");
-    applyPicksData(data);
-  } catch (e) {
-    status.textContent = "";
-    body.innerHTML = "";
-    body.appendChild(
-      el("tr", null, [
-        el("td", {
-          colspan: "8",
-          class: "empty",
-          text: "Could not reach the server. Run python run_server.py from the project folder.",
-        }),
-      ]),
-    );
-    renderAlert(String(e), true);
+  $("updated").textContent = season.results_through
+    ? `Includes results through ${longDate(season.results_through)}.`
+    : "No games have been played yet this season.";
+  $("ratings-hint").textContent =
+    `Points better or worse than an average Division I team. Home court is worth ${season.home_edge} points.`;
+  renderRecord();
+  renderRatings();
+  if (season.dates.length) showDay(startingDay());
+  else {
+    $("day-heading").textContent = "No games this week";
+    $("notice").textContent = "Games come back when the next season starts in November.";
   }
+
+  const step = (by) => showDay(season.dates[season.dates.indexOf(day) + by]);
+  $("prev").addEventListener("click", () => step(-1));
+  $("next").addEventListener("click", () => step(1));
+  $("find").addEventListener("input", renderGames);
+  $("order").addEventListener("change", renderGames);
+  $("copy").addEventListener("click", copyPicks);
+  $("find-rating").addEventListener("input", renderRatings);
+  $("more").addEventListener("click", () => { showAll = !showAll; renderRatings(); });
 }
 
-async function refreshLive() {
-  const status = document.getElementById("status");
-  const secret = document.getElementById("refresh-secret").value.trim();
-  const headers = { Accept: "application/json" };
-  if (secret) headers["X-Refresh-Secret"] = secret;
-  status.textContent = "Refreshing live odds…";
-  try {
-    const data = await fetchPicks("/api/picks/refresh", { method: "POST", headers });
-    applyPicksData(data);
-    status.textContent = "Live refresh complete.";
-  } catch (e) {
-    status.textContent = "";
-    renderAlert(String(e), true);
-  }
-}
-
-document.getElementById("btn-refresh").addEventListener("click", () => refreshLive());
-document.getElementById("btn-copy").addEventListener("click", () => copyTop16());
-document.getElementById("btn-print").addEventListener("click", () => doPrint());
-
-loadPicks();
+start();

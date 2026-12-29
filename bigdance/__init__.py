@@ -1,3 +1,1 @@
-"""NCAA men's basketball Day 2 ATS pipeline."""
-
-__version__ = "0.1.0"
+"""Projections and against-the-spread picks for men's college basketball."""

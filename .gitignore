@@ -7,10 +7,5 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-data/last_picks.json
-data/picks_export.csv
-data/graded_picks.json
-data/results.csv
-data/runs/*.json
-!data/runs/.gitkeep
 .vercel
+public/

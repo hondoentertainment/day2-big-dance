@@ -1,10 +1,16 @@
 [project]
 name = "day2-bigdance"
-version = "0.2.0"
-description = "NCAA Day 2 ATS picks — FastAPI + static UI"
+version = "1.0.0"
+description = "Projections and picks for every men's college basketball game"
 requires-python = ">=3.12"
 readme = "README.md"
 
 # Vercel resolves the FastAPI ASGI instance from this entry (see Vercel FastAPI docs).
 [project.scripts]
 app = "app.main:app"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
