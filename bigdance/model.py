@@ -34,6 +34,10 @@ class Game:
     note: str
     home_score: int | None = None
     away_score: int | None = None
+    home_conference: str = ""
+    away_conference: str = ""
+    home_rank: int = 0  # poll rank, or the seed in an NCAA tournament game
+    away_rank: int = 0
 
     @property
     def margin(self) -> int | None:

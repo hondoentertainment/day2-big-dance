@@ -6,7 +6,8 @@ from bigdance import schedule, season
 
 HEADER = (
     "id,game_date,date,neutral_site,status_type_name,status_type_completed,home_id,away_id,"
-    "home_display_name,away_display_name,home_score,away_score,notes_headline\n"
+    "home_display_name,away_display_name,home_score,away_score,notes_headline,"
+    "home_conference_id,away_conference_id,home_current_rank,away_current_rank\n"
 )
 
 
@@ -33,14 +34,15 @@ def test_parse_schedule():
     games = schedule.parse(
         (
             HEADER
-            + "2,2027-01-05,2027-01-06T00:00Z,TRUE,STATUS_SCHEDULED,FALSE,1,2,Home,Away,0,0,NA\n"
-            + "1,2027-01-04,2027-01-05T00:00Z,false,STATUS_FINAL,true,1,2,Home,Away,70,65,Cup Final\n"
-            + "3,2027-01-04,2027-01-05T00:00Z,false,STATUS_CANCELED,false,1,2,Home,Away,NA,NA,NA\n"
-            + "4,2027-01-04,2027-01-05T00:00Z,false,STATUS_IN_PROGRESS,false,1,2,Home,Away,30,20,NA\n"
+            + "2,2027-01-05,2027-01-06T00:00Z,TRUE,STATUS_SCHEDULED,FALSE,1,2,Home,Away,0,0,NA,4,7,3.0,NA\n"
+            + "1,2027-01-04,2027-01-05T00:00Z,false,STATUS_FINAL,true,1,2,Home,Away,70,65,Cup Final,4,7,3.0,NA\n"
+            + "3,2027-01-04,2027-01-05T00:00Z,false,STATUS_CANCELED,false,1,2,Home,Away,NA,NA,NA,4,7,3.0,NA\n"
+            + "4,2027-01-04,2027-01-05T00:00Z,false,STATUS_IN_PROGRESS,false,1,2,Home,Away,30,20,NA,4,7,3.0,NA\n"
         ).splitlines()
     )
     assert [g.id for g in games] == ["1", "4", "2"]
     assert (games[0].margin, games[0].neutral, games[0].note) == (5, False, "Cup Final")
+    assert (games[0].home_conference, games[0].home_rank, games[0].away_rank) == ("4", 3, 0)
     assert games[1].margin is None  # still being played
     assert (games[2].margin, games[2].neutral, games[2].note) == (None, True, "")
 

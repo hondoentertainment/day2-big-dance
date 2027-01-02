@@ -13,6 +13,8 @@ PUBLIC = ROOT / "public"
 def main() -> None:
     PUBLIC.mkdir(parents=True, exist_ok=True)
     shutil.copy2(WEB / "index.html", PUBLIC / "index.html")
+    (PUBLIC / "bracket").mkdir(exist_ok=True)
+    shutil.copy2(WEB / "bracket.html", PUBLIC / "bracket" / "index.html")
     assets_dst = PUBLIC / "assets"
     if assets_dst.exists():
         shutil.rmtree(assets_dst)

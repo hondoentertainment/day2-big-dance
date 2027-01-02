@@ -29,6 +29,13 @@ def _score(row: dict[str, str], side: str) -> int | None:
         return None
 
 
+def _whole(value: str) -> int:
+    try:
+        return int(float(value))
+    except ValueError:
+        return 0
+
+
 def parse(lines: Iterable[str]) -> list[Game]:
     games: dict[str, Game] = {}
     for row in csv.DictReader(lines):
@@ -54,6 +61,10 @@ def parse(lines: Iterable[str]) -> list[Game]:
             note="" if note in ("NA", "nan") else note,
             home_score=home_score,
             away_score=away_score,
+            home_conference=row["home_conference_id"],
+            away_conference=row["away_conference_id"],
+            home_rank=_whole(row["home_current_rank"]),
+            away_rank=_whole(row["away_current_rank"]),
         )
     return sorted(games.values(), key=lambda g: (g.date, g.tip, g.id))
 

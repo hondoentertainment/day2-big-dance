@@ -1,7 +1,7 @@
 """Daily update: results, ratings, projections, and today's picks saved before tip-off.
 
 Usage: python scripts/update_season.py
-Writes data/season.json and appends to data/picks.csv.
+Writes data/season.json and data/bracket.json, and appends to data/picks.csv.
 """
 
 from __future__ import annotations
@@ -22,6 +22,7 @@ from bigdance import lines, schedule, season
 from bigdance.model import pick_against_spread
 
 SEASON = ROOT / "data" / "season.json"
+BRACKET = ROOT / "data" / "bracket.json"
 PICKS = ROOT / "data" / "picks.csv"
 FIELDS = ["date", "game_id", "side", "spread", "chance", "source"]
 
@@ -98,7 +99,8 @@ def main() -> int:
             writer.writerows(added)
         data = season.build(today, year, games, *past, log + added)
 
-    SEASON.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    for path, content in ((BRACKET, data.pop("bracket")), (SEASON, data)):
+        path.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(
         f"{year}: results through {data['results_through']}, {len(data['ratings'])} teams, "
         f"{len(data['games'])} games shown, {len(added)} picks saved"
