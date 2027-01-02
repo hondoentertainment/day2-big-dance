@@ -102,3 +102,15 @@ def test_page_and_assets():
     assert "Day 2 Big Dance" in client.get("/").text
     assert client.get("/assets/app.js").status_code == 200
     assert client.get("/api/health").json()["status"] == "ok"
+
+
+def test_bracket_page_and_data():
+    assert "Win your bracket pool" in client.get("/bracket").text
+    body = client.get("/api/bracket").json()
+    assert len(body["places"]) == 64
+    assert sorted(t for p in body["places"] for t in p) == list(range(len(body["teams"])))
+
+
+def test_no_bracket_yet(monkeypatch):
+    monkeypatch.setattr(main, "BRACKET", None)
+    assert client.get("/api/bracket").status_code == 404

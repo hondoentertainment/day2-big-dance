@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0c0f14" />
+  <meta name="description" content="Build the March Madness bracket most likely to win a pool of your size, and see every team's title odds." />
+  <title>Bracket builder: Day 2 Big Dance</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏀</text></svg>" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#builder">Skip to the bracket</a>
+  <header class="site-header">
+    <div class="wrap wide">
+      <nav class="tabs" aria-label="Pages"><a href="/">Games</a><a href="/bracket" aria-current="page">Bracket</a></nav>
+      <h1>Win your bracket pool</h1>
+      <p class="tagline">The bracket that scores the most is not always the one that wins. Say how many people are in your pool and get the picks most likely to finish first.</p>
+      <p id="updated" class="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap wide">
+    <section class="panel" id="builder" aria-labelledby="builder-heading">
+      <h2 id="builder-heading">Your bracket</h2>
+      <div class="controls">
+        <label>People in your pool
+          <input type="number" id="people" min="2" max="10000" value="20" inputmode="numeric" />
+        </label>
+        <button type="button" class="btn primary" id="best">Build my best bracket</button>
+        <button type="button" class="btn" id="likely">Most points on average</button>
+        <button type="button" class="btn" id="clear">Clear</button>
+        <button type="button" class="btn" id="link">Copy link</button>
+      </div>
+      <div class="verdict" role="status">
+        <p id="verdict">Loading the bracket…</p>
+        <p class="hint" id="notice"></p>
+      </div>
+      <div id="bracket"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="odds-heading">
+      <h2 id="odds-heading">Chance to get that far</h2>
+      <p class="hint">From playing the tournament 3,000 times.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Team</th><th scope="col">Seed</th><th scope="col">Sweet 16</th><th scope="col">Final Four</th><th scope="col">Final</th><th scope="col">Title</th></tr></thead>
+          <tbody id="odds"></tbody>
+        </table>
+      </div>
+      <button type="button" class="btn" id="more">Show all 64 places</button>
+    </section>
+
+    <section class="panel" aria-labelledby="how-heading">
+      <h2 id="how-heading">How it works</h2>
+      <ul>
+        <li><strong>The field:</strong> until Selection Sunday it is a guess, redrawn every morning. Conference champions come first, then the best résumés. On Selection Sunday this method named 64, 67 and 67 of the 68 teams in 2024, 2025 and 2026. Regions are dealt out by seed alone, so expect those to change.</li>
+        <li><strong>The games:</strong> win chances come from the same ratings as the daily projections. Once games are played, results replace chances.</li>
+        <li><strong>Your pool:</strong> it makes up 1,000 rival brackets that favor seeds the way the public does, then counts how often yours beats all of them. Scoring is 1, 2, 4, 8, 16 and 32 points by round.</li>
+        <li><strong>Take it with salt:</strong> the chance shown assumes the ratings are right and your rivals pick like the public. They are close to right, not right, so treat it as a way to compare brackets.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap wide">
+    <p>Schedules and results: <a href="https://github.com/sportsdataverse/sportsdataverse-data">SportsDataverse</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. For fun and pools, not betting advice. Not affiliated with the NCAA.</p>
+  </footer>
+
+  <script src="/assets/bracket.js" type="module"></script>
+</body>
+</html>

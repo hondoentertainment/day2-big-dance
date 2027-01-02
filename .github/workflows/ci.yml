@@ -19,5 +19,7 @@ jobs:
         run: python scripts/sync_public.py
       - name: Lint
         run: ruff check .
+      - name: Bracket engine tests
+        run: node --test tests/engine.test.mjs
       - name: Tests
         run: python -m pytest tests/ -q

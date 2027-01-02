@@ -26,6 +26,9 @@ ROOT = Path(__file__).resolve().parent.parent
 WEB = ROOT / "web"
 
 DATA: dict[str, Any] = json.loads((ROOT / "data" / "season.json").read_text(encoding="utf-8"))
+BRACKET: dict[str, Any] | None = json.loads(
+    (ROOT / "data" / "bracket.json").read_text(encoding="utf-8")
+)
 DATES = sorted({g["date"] for g in DATA["games"]})
 
 ESPN_CACHE_SECONDS = 600
@@ -84,6 +87,16 @@ def season() -> JSONResponse:
     )
 
 
+@app.get("/api/bracket")
+def bracket() -> JSONResponse:
+    if not BRACKET:
+        raise HTTPException(404, "There is no bracket yet.")
+    return JSONResponse(
+        BRACKET,
+        headers={"Cache-Control": "public, max-age=0, s-maxage=600"},
+    )
+
+
 @app.get("/api/games/{day}")
 def games(day: str) -> JSONResponse:
     if day not in DATES:
@@ -107,6 +120,11 @@ def games(day: str) -> JSONResponse:
 @app.get("/")
 def index() -> FileResponse:
     return FileResponse(WEB / "index.html")
+
+
+@app.get("/bracket")
+def bracket_page() -> FileResponse:
+    return FileResponse(WEB / "bracket.html")
 
 
 # On Vercel these come from public/, which the build copies from web/.

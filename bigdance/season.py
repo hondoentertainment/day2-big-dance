@@ -8,10 +8,11 @@ from datetime import date, timedelta
 from itertools import groupby
 from typing import Any
 
+from bigdance import bracket
+from bigdance.bracket import is_tournament
 from bigdance.model import Game, Ratings, division_one, grade, normal_cdf, rate
 
 DAYS_SHOWN = 7  # each way
-TOURNAMENT = "Men's Basketball Championship"
 
 
 @dataclass(frozen=True)
@@ -48,10 +49,6 @@ def accuracy(projected: list[Projected]) -> dict[str, Any]:
         "average_miss": round(sum(map(abs, errors)) / len(errors), 1),
         "sigma": round(math.sqrt(sum(e * e for e in errors) / len(errors)), 2),
     }
-
-
-def is_tournament(game: Game) -> bool:
-    return TOURNAMENT in game.note
 
 
 def grade_picks(log: list[dict[str, str]], games: list[Game]) -> dict[str, Any]:
@@ -155,4 +152,7 @@ def build(
             "picks": grade_picks(log, games),
         },
         "games": shown,
+        "bracket": {"season": season} | bracket.build(season, games, ratings, sigma, names)
+        if len(ratings.teams) >= bracket.SLOTS * 2
+        else None,
     }
