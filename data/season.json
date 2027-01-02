@@ -1,8 +1,8 @@
 {
  "season": 2027,
- "built_on": "2027-01-01",
- "results_through": "2026-12-31",
- "sigma": 12.56,
+ "built_on": "2027-01-02",
+ "results_through": "2027-01-01",
+ "sigma": 12.55,
  "home_edge": 3.6,
  "ratings": [
   {
@@ -22,7 +22,7 @@
   {
    "rank": 3,
    "team": "Arizona Wildcats",
-   "rating": 22.5,
+   "rating": 22.4,
    "wins": 12,
    "losses": 2
   },
@@ -49,24 +49,24 @@
   },
   {
    "rank": 7,
-   "team": "Utah State Aggies",
-   "rating": 21.0,
-   "wins": 12,
-   "losses": 2
-  },
-  {
-   "rank": 8,
    "team": "Nebraska Cornhuskers",
    "rating": 20.9,
    "wins": 13,
    "losses": 1
   },
   {
-   "rank": 9,
+   "rank": 8,
    "team": "Indiana Hoosiers",
    "rating": 20.4,
    "wins": 14,
    "losses": 0
+  },
+  {
+   "rank": 9,
+   "team": "Virginia Cavaliers",
+   "rating": 20.3,
+   "wins": 13,
+   "losses": 1
   },
   {
    "rank": 10,
@@ -77,31 +77,31 @@
   },
   {
    "rank": 11,
-   "team": "Virginia Cavaliers",
-   "rating": 20.3,
-   "wins": 13,
-   "losses": 1
-  },
-  {
-   "rank": 12,
    "team": "Ole Miss Rebels",
    "rating": 20.0,
    "wins": 13,
    "losses": 1
   },
   {
-   "rank": 13,
+   "rank": 12,
    "team": "Michigan State Spartans",
    "rating": 19.9,
    "wins": 13,
    "losses": 1
   },
   {
-   "rank": 14,
+   "rank": 13,
    "team": "UConn Huskies",
-   "rating": 19.9,
+   "rating": 19.8,
    "wins": 10,
    "losses": 4
+  },
+  {
+   "rank": 14,
+   "team": "Utah State Aggies",
+   "rating": 19.3,
+   "wins": 13,
+   "losses": 2
   },
   {
    "rank": 15,
@@ -113,7 +113,7 @@
   {
    "rank": 16,
    "team": "LSU Tigers",
-   "rating": 19.3,
+   "rating": 19.2,
    "wins": 14,
    "losses": 0
   },
@@ -140,17 +140,17 @@
   },
   {
    "rank": 20,
-   "team": "BYU Cougars",
-   "rating": 18.7,
-   "wins": 11,
-   "losses": 3
-  },
-  {
-   "rank": 21,
    "team": "West Virginia Mountaineers",
    "rating": 18.7,
    "wins": 12,
    "losses": 2
+  },
+  {
+   "rank": 21,
+   "team": "BYU Cougars",
+   "rating": 18.6,
+   "wins": 11,
+   "losses": 3
   },
   {
    "rank": 22,
@@ -183,7 +183,7 @@
   {
    "rank": 26,
    "team": "Auburn Tigers",
-   "rating": 16.6,
+   "rating": 16.5,
    "wins": 10,
    "losses": 4
   },
@@ -196,37 +196,37 @@
   },
   {
    "rank": 28,
-   "team": "USC Trojans",
-   "rating": 16.2,
-   "wins": 13,
-   "losses": 2
-  },
-  {
-   "rank": 29,
    "team": "Texas A&M Aggies",
    "rating": 16.2,
    "wins": 13,
    "losses": 1
   },
   {
-   "rank": 30,
-   "team": "Michigan Wolverines",
-   "rating": 15.6,
-   "wins": 9,
-   "losses": 5
+   "rank": 29,
+   "team": "USC Trojans",
+   "rating": 16.1,
+   "wins": 13,
+   "losses": 2
   },
   {
-   "rank": 31,
+   "rank": 30,
    "team": "Cincinnati Bearcats",
    "rating": 15.6,
    "wins": 13,
    "losses": 1
   },
   {
+   "rank": 31,
+   "team": "Michigan Wolverines",
+   "rating": 15.6,
+   "wins": 9,
+   "losses": 5
+  },
+  {
    "rank": 32,
    "team": "Murray State Racers",
    "rating": 15.5,
-   "wins": 14,
+   "wins": 15,
    "losses": 1
   },
   {
@@ -246,7 +246,7 @@
   {
    "rank": 35,
    "team": "Tennessee Volunteers",
-   "rating": 14.8,
+   "rating": 14.9,
    "wins": 11,
    "losses": 3
   },
@@ -281,7 +281,7 @@
   {
    "rank": 40,
    "team": "Purdue Boilermakers",
-   "rating": 14.1,
+   "rating": 14.0,
    "wins": 9,
    "losses": 6
   },
@@ -302,7 +302,7 @@
   {
    "rank": 43,
    "team": "Creighton Bluejays",
-   "rating": 13.7,
+   "rating": 13.6,
    "wins": 11,
    "losses": 4
   },
@@ -316,7 +316,7 @@
   {
    "rank": 45,
    "team": "Minnesota Golden Gophers",
-   "rating": 13.4,
+   "rating": 13.3,
    "wins": 10,
    "losses": 4
   },
@@ -378,45 +378,45 @@
   },
   {
    "rank": 54,
-   "team": "SMU Mustangs",
-   "rating": 12.1,
-   "wins": 12,
-   "losses": 2
-  },
-  {
-   "rank": 55,
    "team": "Providence Friars",
-   "rating": 11.9,
+   "rating": 12.0,
    "wins": 9,
    "losses": 6
   },
   {
-   "rank": 56,
-   "team": "DePaul Blue Demons",
-   "rating": 11.7,
-   "wins": 10,
-   "losses": 4
+   "rank": 55,
+   "team": "SMU Mustangs",
+   "rating": 12.0,
+   "wins": 12,
+   "losses": 2
   },
   {
-   "rank": 57,
+   "rank": 56,
    "team": "Notre Dame Fighting Irish",
    "rating": 11.6,
    "wins": 12,
    "losses": 3
   },
   {
-   "rank": 58,
-   "team": "Xavier Musketeers",
+   "rank": 57,
+   "team": "DePaul Blue Demons",
    "rating": 11.6,
    "wins": 10,
-   "losses": 5
+   "losses": 4
+  },
+  {
+   "rank": 58,
+   "team": "Rutgers Scarlet Knights",
+   "rating": 11.6,
+   "wins": 9,
+   "losses": 4
   },
   {
    "rank": 59,
-   "team": "Rutgers Scarlet Knights",
+   "team": "Xavier Musketeers",
    "rating": 11.5,
-   "wins": 9,
-   "losses": 4
+   "wins": 10,
+   "losses": 5
   },
   {
    "rank": 60,
@@ -427,29 +427,29 @@
   },
   {
    "rank": 61,
-   "team": "Florida State Seminoles",
-   "rating": 11.1,
-   "wins": 11,
-   "losses": 4
-  },
-  {
-   "rank": 62,
    "team": "Grand Canyon Lopes",
    "rating": 11.1,
    "wins": 12,
    "losses": 2
   },
   {
+   "rank": 62,
+   "team": "Florida State Seminoles",
+   "rating": 11.1,
+   "wins": 11,
+   "losses": 4
+  },
+  {
    "rank": 63,
    "team": "Villanova Wildcats",
-   "rating": 11.1,
+   "rating": 11.0,
    "wins": 10,
    "losses": 4
   },
   {
    "rank": 64,
    "team": "Wisconsin Badgers",
-   "rating": 10.5,
+   "rating": 10.6,
    "wins": 9,
    "losses": 5
   },
@@ -463,14 +463,14 @@
   {
    "rank": 66,
    "team": "Arizona State Sun Devils",
-   "rating": 10.5,
+   "rating": 10.4,
    "wins": 11,
    "losses": 3
   },
   {
    "rank": 67,
    "team": "George Washington Revolutionaries",
-   "rating": 10.3,
+   "rating": 10.2,
    "wins": 13,
    "losses": 2
   },
@@ -483,17 +483,17 @@
   },
   {
    "rank": 69,
-   "team": "New Mexico Lobos",
-   "rating": 9.8,
-   "wins": 11,
-   "losses": 3
+   "team": "Missouri Tigers",
+   "rating": 9.7,
+   "wins": 8,
+   "losses": 6
   },
   {
    "rank": 70,
-   "team": "Missouri Tigers",
-   "rating": 9.8,
-   "wins": 8,
-   "losses": 6
+   "team": "New Mexico Lobos",
+   "rating": 9.7,
+   "wins": 11,
+   "losses": 3
   },
   {
    "rank": 71,
@@ -505,14 +505,14 @@
   {
    "rank": 72,
    "team": "Memphis Tigers",
-   "rating": 9.7,
+   "rating": 9.6,
    "wins": 9,
    "losses": 5
   },
   {
    "rank": 73,
    "team": "South Carolina Gamecocks",
-   "rating": 9.7,
+   "rating": 9.6,
    "wins": 12,
    "losses": 2
   },
@@ -582,7 +582,7 @@
   {
    "rank": 83,
    "team": "Oregon State Beavers",
-   "rating": 8.2,
+   "rating": 8.1,
    "wins": 14,
    "losses": 2
   },
@@ -596,7 +596,7 @@
   {
    "rank": 85,
    "team": "Texas State Bobcats",
-   "rating": 7.7,
+   "rating": 7.8,
    "wins": 14,
    "losses": 2
   },
@@ -624,23 +624,23 @@
   {
    "rank": 89,
    "team": "Tulsa Golden Hurricane",
-   "rating": 7.1,
+   "rating": 7.0,
    "wins": 10,
    "losses": 5
   },
   {
    "rank": 90,
-   "team": "Oklahoma Sooners",
-   "rating": 7.0,
-   "wins": 9,
-   "losses": 5
+   "team": "Seattle U Redhawks",
+   "rating": 6.9,
+   "wins": 11,
+   "losses": 4
   },
   {
    "rank": 91,
-   "team": "Seattle U Redhawks",
-   "rating": 7.0,
-   "wins": 11,
-   "losses": 4
+   "team": "Oklahoma Sooners",
+   "rating": 6.9,
+   "wins": 9,
+   "losses": 5
   },
   {
    "rank": 92,
@@ -652,7 +652,7 @@
   {
    "rank": 93,
    "team": "Wyoming Cowboys",
-   "rating": 6.7,
+   "rating": 6.8,
    "wins": 10,
    "losses": 4
   },
@@ -666,7 +666,7 @@
   {
    "rank": 95,
    "team": "Boston College Eagles",
-   "rating": 6.3,
+   "rating": 6.4,
    "wins": 11,
    "losses": 3
   },
@@ -708,7 +708,7 @@
   {
    "rank": 101,
    "team": "Akron Zips",
-   "rating": 5.2,
+   "rating": 5.3,
    "wins": 10,
    "losses": 3
   },
@@ -722,7 +722,7 @@
   {
    "rank": 103,
    "team": "Penn State Nittany Lions",
-   "rating": 4.9,
+   "rating": 4.8,
    "wins": 9,
    "losses": 5
   },
@@ -757,7 +757,7 @@
   {
    "rank": 108,
    "team": "UNC Wilmington Seahawks",
-   "rating": 4.3,
+   "rating": 4.4,
    "wins": 14,
    "losses": 1
   },
@@ -806,7 +806,7 @@
   {
    "rank": 115,
    "team": "James Madison Dukes",
-   "rating": 2.8,
+   "rating": 2.9,
    "wins": 12,
    "losses": 4
   },
@@ -876,21 +876,21 @@
   {
    "rank": 125,
    "team": "Siena Saints",
-   "rating": 1.7,
-   "wins": 11,
+   "rating": 1.9,
+   "wins": 12,
    "losses": 4
   },
   {
    "rank": 126,
    "team": "Tennessee State Tigers",
-   "rating": 1.6,
+   "rating": 1.7,
    "wins": 8,
    "losses": 4
   },
   {
    "rank": 127,
    "team": "Kennesaw State Owls",
-   "rating": 1.5,
+   "rating": 1.6,
    "wins": 10,
    "losses": 4
   },
@@ -917,17 +917,17 @@
   },
   {
    "rank": 131,
-   "team": "Northwestern Wildcats",
-   "rating": 1.2,
-   "wins": 7,
-   "losses": 7
-  },
-  {
-   "rank": 132,
    "team": "App State Mountaineers",
    "rating": 1.2,
    "wins": 9,
    "losses": 6
+  },
+  {
+   "rank": 132,
+   "team": "Northwestern Wildcats",
+   "rating": 1.2,
+   "wins": 7,
+   "losses": 7
   },
   {
    "rank": 133,
@@ -945,17 +945,17 @@
   },
   {
    "rank": 135,
-   "team": "Pacific Tigers",
-   "rating": 0.7,
-   "wins": 10,
-   "losses": 6
-  },
-  {
-   "rank": 136,
    "team": "Stephen F. Austin Lumberjacks",
    "rating": 0.7,
    "wins": 8,
    "losses": 6
+  },
+  {
+   "rank": 136,
+   "team": "UT Martin Skyhawks",
+   "rating": 0.7,
+   "wins": 10,
+   "losses": 7
   },
   {
    "rank": 137,
@@ -966,23 +966,23 @@
   },
   {
    "rank": 138,
-   "team": "UT Martin Skyhawks",
-   "rating": 0.7,
-   "wins": 10,
-   "losses": 7
-  },
-  {
-   "rank": 139,
    "team": "Western Michigan Broncos",
-   "rating": 0.6,
+   "rating": 0.7,
    "wins": 9,
    "losses": 4
   },
   {
-   "rank": 140,
+   "rank": 139,
    "team": "Portland State Vikings",
    "rating": 0.6,
    "wins": 9,
+   "losses": 6
+  },
+  {
+   "rank": 140,
+   "team": "Pacific Tigers",
+   "rating": 0.6,
+   "wins": 10,
    "losses": 6
   },
   {
@@ -1044,7 +1044,7 @@
   {
    "rank": 149,
    "team": "Columbia Lions",
-   "rating": 0.1,
+   "rating": 0.2,
    "wins": 11,
    "losses": 4
   },
@@ -1057,36 +1057,36 @@
   },
   {
    "rank": 151,
+   "team": "Belmont Bruins",
+   "rating": 0.1,
+   "wins": 10,
+   "losses": 6
+  },
+  {
+   "rank": 152,
    "team": "Campbell Fighting Camels",
    "rating": 0.1,
    "wins": 6,
    "losses": 9
   },
   {
-   "rank": 152,
+   "rank": 153,
    "team": "Sam Houston Bearkats",
-   "rating": -0.0,
+   "rating": 0.0,
    "wins": 8,
    "losses": 7
   },
   {
-   "rank": 153,
+   "rank": 154,
    "team": "Valparaiso Beacons",
    "rating": -0.1,
    "wins": 9,
    "losses": 5
   },
   {
-   "rank": 154,
-   "team": "UIC Flames",
-   "rating": -0.1,
-   "wins": 10,
-   "losses": 5
-  },
-  {
    "rank": 155,
    "team": "Boston University Terriers",
-   "rating": -0.2,
+   "rating": -0.1,
    "wins": 10,
    "losses": 4
   },
@@ -1100,72 +1100,72 @@
   {
    "rank": 157,
    "team": "Georgia Tech Yellow Jackets",
-   "rating": -0.2,
+   "rating": -0.3,
    "wins": 8,
    "losses": 7
   },
   {
    "rank": 158,
-   "team": "Cal State Fullerton Titans",
-   "rating": -0.3,
-   "wins": 8,
-   "losses": 5
-  },
-  {
-   "rank": 159,
    "team": "Northern Illinois Huskies",
    "rating": -0.3,
    "wins": 10,
    "losses": 5
   },
   {
-   "rank": 160,
+   "rank": 159,
    "team": "Stony Brook Seawolves",
    "rating": -0.3,
    "wins": 11,
    "losses": 4
   },
   {
-   "rank": 161,
-   "team": "Belmont Bruins",
-   "rating": -0.4,
-   "wins": 9,
-   "losses": 6
+   "rank": 160,
+   "team": "Cal State Fullerton Titans",
+   "rating": -0.3,
+   "wins": 8,
+   "losses": 5
   },
   {
-   "rank": 162,
+   "rank": 161,
    "team": "Lamar Cardinals",
    "rating": -0.4,
    "wins": 7,
    "losses": 7
   },
   {
-   "rank": 163,
+   "rank": 162,
    "team": "Pepperdine Waves",
    "rating": -0.5,
    "wins": 11,
    "losses": 5
   },
   {
+   "rank": 163,
+   "team": "UIC Flames",
+   "rating": -0.6,
+   "wins": 10,
+   "losses": 6
+  },
+  {
    "rank": 164,
    "team": "Eastern Michigan Eagles",
-   "rating": -0.7,
+   "rating": -0.6,
    "wins": 8,
    "losses": 5
   },
   {
    "rank": 165,
-   "team": "Bowling Green Falcons",
-   "rating": -0.8,
-   "wins": 7,
-   "losses": 6
-  },
-  {
-   "rank": 166,
    "team": "Washington State Cougars",
    "rating": -0.8,
    "wins": 6,
    "losses": 10
+  },
+  {
+   "rank": 166,
+   "team": "Bowling Green Falcons",
+   "rating": -0.8,
+   "wins": 7,
+   "losses": 6
   },
   {
    "rank": 167,
@@ -1176,24 +1176,24 @@
   },
   {
    "rank": 168,
-   "team": "Pennsylvania Quakers",
+   "team": "Middle Tennessee Blue Raiders",
    "rating": -1.0,
-   "wins": 10,
-   "losses": 5
+   "wins": 9,
+   "losses": 6
   },
   {
    "rank": 169,
    "team": "Queens University Royals",
-   "rating": -1.1,
+   "rating": -1.0,
    "wins": 9,
    "losses": 8
   },
   {
    "rank": 170,
-   "team": "Middle Tennessee Blue Raiders",
-   "rating": -1.1,
-   "wins": 9,
-   "losses": 6
+   "team": "Pennsylvania Quakers",
+   "rating": -1.0,
+   "wins": 10,
+   "losses": 5
   },
   {
    "rank": 171,
@@ -1212,9 +1212,9 @@
   {
    "rank": 173,
    "team": "Drake Bulldogs",
-   "rating": -1.1,
+   "rating": -1.2,
    "wins": 8,
-   "losses": 7
+   "losses": 8
   },
   {
    "rank": 174,
@@ -1239,44 +1239,44 @@
   },
   {
    "rank": 177,
+   "team": "Princeton Tigers",
+   "rating": -1.4,
+   "wins": 8,
+   "losses": 7
+  },
+  {
+   "rank": 178,
    "team": "Cal State Northridge Matadors",
-   "rating": -1.5,
+   "rating": -1.4,
    "wins": 8,
    "losses": 5
   },
   {
-   "rank": 178,
-   "team": "Princeton Tigers",
-   "rating": -1.5,
-   "wins": 8,
-   "losses": 7
-  },
-  {
    "rank": 179,
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "rating": -1.7,
-   "wins": 7,
-   "losses": 7
-  },
-  {
-   "rank": 180,
    "team": "Mercer Bears",
    "rating": -1.7,
    "wins": 7,
    "losses": 9
   },
   {
-   "rank": 181,
-   "team": "Toledo Rockets",
+   "rank": 180,
+   "team": "Texas A&M-Corpus Christi Islanders",
    "rating": -1.7,
-   "wins": 6,
+   "wins": 7,
+   "losses": 7
+  },
+  {
+   "rank": 181,
+   "team": "Yale Bulldogs",
+   "rating": -1.7,
+   "wins": 8,
    "losses": 7
   },
   {
    "rank": 182,
-   "team": "Yale Bulldogs",
-   "rating": -1.8,
-   "wins": 8,
+   "team": "Toledo Rockets",
+   "rating": -1.7,
+   "wins": 6,
    "losses": 7
   },
   {
@@ -1352,50 +1352,50 @@
   {
    "rank": 193,
    "team": "American University Eagles",
-   "rating": -2.4,
+   "rating": -2.3,
    "wins": 8,
    "losses": 7
   },
   {
    "rank": 194,
-   "team": "Buffalo Bulls",
-   "rating": -2.4,
-   "wins": 5,
-   "losses": 8
-  },
-  {
-   "rank": 195,
    "team": "Florida Atlantic Owls",
    "rating": -2.4,
    "wins": 9,
    "losses": 6
   },
   {
-   "rank": 196,
-   "team": "Hofstra Pride",
+   "rank": 195,
+   "team": "Buffalo Bulls",
    "rating": -2.5,
    "wins": 5,
-   "losses": 9
+   "losses": 8
   },
   {
-   "rank": 197,
+   "rank": 196,
    "team": "Western Carolina Catamounts",
    "rating": -2.5,
    "wins": 8,
    "losses": 7
   },
   {
+   "rank": 197,
+   "team": "Hofstra Pride",
+   "rating": -2.5,
+   "wins": 5,
+   "losses": 9
+  },
+  {
    "rank": 198,
-   "team": "Loyola Marymount Lions",
-   "rating": -2.6,
-   "wins": 8,
+   "team": "Merrimack Warriors",
+   "rating": -2.5,
+   "wins": 7,
    "losses": 8
   },
   {
    "rank": 199,
-   "team": "Merrimack Warriors",
-   "rating": -2.7,
-   "wins": 6,
+   "team": "Loyola Marymount Lions",
+   "rating": -2.6,
+   "wins": 8,
    "losses": 8
   },
   {
@@ -1456,30 +1456,30 @@
   },
   {
    "rank": 208,
-   "team": "Jacksonville State Gamecocks",
-   "rating": -3.3,
-   "wins": 9,
-   "losses": 6
-  },
-  {
-   "rank": 209,
    "team": "Denver Pioneers",
    "rating": -3.3,
    "wins": 6,
    "losses": 10
   },
   {
+   "rank": 209,
+   "team": "Jacksonville State Gamecocks",
+   "rating": -3.3,
+   "wins": 9,
+   "losses": 6
+  },
+  {
    "rank": 210,
-   "team": "Utah Utes",
+   "team": "Cornell Big Red",
    "rating": -3.4,
-   "wins": 7,
+   "wins": 8,
    "losses": 7
   },
   {
    "rank": 211,
-   "team": "Cornell Big Red",
+   "team": "Utah Utes",
    "rating": -3.4,
-   "wins": 8,
+   "wins": 7,
    "losses": 7
   },
   {
@@ -1498,99 +1498,99 @@
   },
   {
    "rank": 214,
+   "team": "Radford Highlanders",
+   "rating": -3.6,
+   "wins": 8,
+   "losses": 9
+  },
+  {
+   "rank": 215,
+   "team": "UMass Lowell River Hawks",
+   "rating": -3.6,
+   "wins": 9,
+   "losses": 7
+  },
+  {
+   "rank": 216,
    "team": "Portland Pilots",
    "rating": -3.7,
    "wins": 8,
    "losses": 8
   },
   {
-   "rank": 215,
-   "team": "Presbyterian Blue Hose",
-   "rating": -3.7,
-   "wins": 7,
-   "losses": 8
-  },
-  {
-   "rank": 216,
-   "team": "UMass Lowell River Hawks",
-   "rating": -3.8,
-   "wins": 9,
-   "losses": 7
-  },
-  {
    "rank": 217,
    "team": "Dartmouth Big Green",
-   "rating": -3.8,
+   "rating": -3.7,
    "wins": 7,
    "losses": 7
   },
   {
    "rank": 218,
-   "team": "Radford Highlanders",
+   "team": "Presbyterian Blue Hose",
    "rating": -3.9,
    "wins": 7,
    "losses": 9
   },
   {
    "rank": 219,
-   "team": "Longwood Lancers",
-   "rating": -3.9,
-   "wins": 9,
-   "losses": 7
-  },
-  {
-   "rank": 220,
    "team": "Vermont Catamounts",
-   "rating": -4.2,
+   "rating": -4.1,
    "wins": 6,
    "losses": 10
   },
   {
-   "rank": 221,
-   "team": "IU Indianapolis Jaguars",
-   "rating": -4.3,
-   "wins": 9,
-   "losses": 6
+   "rank": 220,
+   "team": "Charleston Southern Buccaneers",
+   "rating": -4.2,
+   "wins": 8,
+   "losses": 9
   },
   {
-   "rank": 222,
+   "rank": 221,
    "team": "Coastal Carolina Chanticleers",
-   "rating": -4.3,
+   "rating": -4.2,
    "wins": 8,
    "losses": 8
   },
   {
+   "rank": 222,
+   "team": "IU Indianapolis Jaguars",
+   "rating": -4.2,
+   "wins": 9,
+   "losses": 6
+  },
+  {
    "rank": 223,
+   "team": "Longwood Lancers",
+   "rating": -4.3,
+   "wins": 9,
+   "losses": 8
+  },
+  {
+   "rank": 224,
    "team": "Youngstown State Penguins",
    "rating": -4.4,
    "wins": 8,
    "losses": 7
   },
   {
-   "rank": 224,
+   "rank": 225,
    "team": "Northeastern Huskies",
    "rating": -4.4,
    "wins": 5,
    "losses": 10
   },
   {
-   "rank": 225,
+   "rank": 226,
    "team": "Jacksonville Dolphins",
    "rating": -4.5,
    "wins": 6,
    "losses": 10
   },
   {
-   "rank": 226,
-   "team": "Charleston Southern Buccaneers",
-   "rating": -4.7,
-   "wins": 7,
-   "losses": 9
-  },
-  {
    "rank": 227,
    "team": "Montana Grizzlies",
-   "rating": -4.7,
+   "rating": -4.8,
    "wins": 7,
    "losses": 7
   },
@@ -1603,17 +1603,17 @@
   },
   {
    "rank": 229,
-   "team": "Iona Gaels",
-   "rating": -4.9,
-   "wins": 6,
-   "losses": 9
-  },
-  {
-   "rank": 230,
    "team": "UC Davis Aggies",
    "rating": -4.9,
    "wins": 9,
    "losses": 5
+  },
+  {
+   "rank": 230,
+   "team": "Iona Gaels",
+   "rating": -5.0,
+   "wins": 6,
+   "losses": 10
   },
   {
    "rank": 231,
@@ -1631,14 +1631,14 @@
   },
   {
    "rank": 233,
-   "team": "Drexel Dragons",
+   "team": "UT Arlington Mavericks",
    "rating": -5.1,
    "wins": 8,
    "losses": 7
   },
   {
    "rank": 234,
-   "team": "UT Arlington Mavericks",
+   "team": "Drexel Dragons",
    "rating": -5.1,
    "wins": 8,
    "losses": 7
@@ -1652,52 +1652,52 @@
   },
   {
    "rank": 236,
+   "team": "Fairfield Stags",
+   "rating": -5.1,
+   "wins": 10,
+   "losses": 5
+  },
+  {
+   "rank": 237,
    "team": "South Alabama Jaguars",
    "rating": -5.1,
    "wins": 9,
    "losses": 7
   },
   {
-   "rank": 237,
+   "rank": 238,
    "team": "Wofford Terriers",
-   "rating": -5.3,
+   "rating": -5.2,
    "wins": 7,
    "losses": 9
   },
   {
-   "rank": 238,
+   "rank": 239,
    "team": "Fairleigh Dickinson Knights",
    "rating": -5.3,
    "wins": 9,
    "losses": 7
   },
   {
-   "rank": 239,
+   "rank": 240,
    "team": "La Salle Explorers",
    "rating": -5.3,
    "wins": 8,
    "losses": 7
   },
   {
-   "rank": 240,
+   "rank": 241,
    "team": "Indiana State Sycamores",
    "rating": -5.4,
    "wins": 6,
    "losses": 9
   },
   {
-   "rank": 241,
+   "rank": 242,
    "team": "Cal Poly Mustangs",
-   "rating": -5.5,
+   "rating": -5.4,
    "wins": 4,
    "losses": 8
-  },
-  {
-   "rank": 242,
-   "team": "Duquesne Dukes",
-   "rating": -5.5,
-   "wins": 9,
-   "losses": 6
   },
   {
    "rank": 243,
@@ -1708,66 +1708,66 @@
   },
   {
    "rank": 244,
+   "team": "Duquesne Dukes",
+   "rating": -5.6,
+   "wins": 9,
+   "losses": 6
+  },
+  {
+   "rank": 245,
    "team": "Bellarmine Knights",
-   "rating": -5.7,
+   "rating": -5.6,
    "wins": 9,
    "losses": 8
   },
   {
-   "rank": 245,
+   "rank": 246,
+   "team": "Winthrop Eagles",
+   "rating": -5.8,
+   "wins": 6,
+   "losses": 11
+  },
+  {
+   "rank": 247,
    "team": "Northern Arizona Lumberjacks",
    "rating": -5.8,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 246,
+   "rank": 248,
    "team": "Bradley Braves",
-   "rating": -5.9,
+   "rating": -5.8,
    "wins": 5,
    "losses": 9
   },
   {
-   "rank": 247,
-   "team": "Fairfield Stags",
-   "rating": -5.9,
-   "wins": 9,
-   "losses": 5
-  },
-  {
-   "rank": 248,
-   "team": "Utah Tech Trailblazers",
+   "rank": 249,
+   "team": "Stonehill Skyhawks",
    "rating": -5.9,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 249,
+   "rank": 250,
    "team": "Evansville Purple Aces",
    "rating": -5.9,
    "wins": 7,
    "losses": 7
   },
   {
-   "rank": 250,
-   "team": "Stonehill Skyhawks",
+   "rank": 251,
+   "team": "Utah Tech Trailblazers",
    "rating": -6.0,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 251,
+   "rank": 252,
    "team": "Milwaukee Panthers",
    "rating": -6.2,
    "wins": 3,
    "losses": 12
-  },
-  {
-   "rank": 252,
-   "team": "Winthrop Eagles",
-   "rating": -6.2,
-   "wins": 5,
-   "losses": 11
   },
   {
    "rank": 253,
@@ -1799,24 +1799,24 @@
   },
   {
    "rank": 257,
-   "team": "Fresno State Bulldogs",
-   "rating": -6.4,
-   "wins": 9,
-   "losses": 6
-  },
-  {
-   "rank": 258,
    "team": "Northern Kentucky Norse",
-   "rating": -6.4,
+   "rating": -6.3,
    "wins": 8,
    "losses": 7
   },
   {
-   "rank": 259,
+   "rank": 258,
    "team": "Northern Colorado Bears",
    "rating": -6.4,
    "wins": 7,
    "losses": 8
+  },
+  {
+   "rank": 259,
+   "team": "Fresno State Bulldogs",
+   "rating": -6.4,
+   "wins": 9,
+   "losses": 6
   },
   {
    "rank": 260,
@@ -1827,24 +1827,24 @@
   },
   {
    "rank": 261,
-   "team": "UC San Diego Tritons",
-   "rating": -6.5,
-   "wins": 6,
-   "losses": 7
-  },
-  {
-   "rank": 262,
    "team": "Oakland Golden Grizzlies",
    "rating": -6.5,
    "wins": 2,
    "losses": 13
   },
   {
-   "rank": 263,
+   "rank": 262,
    "team": "SIU Edwardsville Cougars",
    "rating": -6.6,
    "wins": 8,
    "losses": 8
+  },
+  {
+   "rank": 263,
+   "team": "UC San Diego Tritons",
+   "rating": -6.6,
+   "wins": 6,
+   "losses": 7
   },
   {
    "rank": 264,
@@ -1884,37 +1884,37 @@
   {
    "rank": 269,
    "team": "Morehead State Eagles",
-   "rating": -6.8,
+   "rating": -6.7,
    "wins": 7,
    "losses": 9
   },
   {
    "rank": 270,
    "team": "Lindenwood Lions",
-   "rating": -6.8,
+   "rating": -6.7,
    "wins": 6,
    "losses": 10
   },
   {
    "rank": 271,
+   "team": "East Carolina Pirates",
+   "rating": -6.7,
+   "wins": 5,
+   "losses": 9
+  },
+  {
+   "rank": 272,
    "team": "Eastern Kentucky Colonels",
    "rating": -6.8,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 272,
-   "team": "East Carolina Pirates",
-   "rating": -6.8,
-   "wins": 5,
-   "losses": 9
-  },
-  {
    "rank": 273,
-   "team": "TBD",
+   "team": "Georgia Southern Eagles",
    "rating": -6.8,
-   "wins": 0,
-   "losses": 0
+   "wins": 6,
+   "losses": 10
   },
   {
    "rank": 274,
@@ -1925,129 +1925,129 @@
   },
   {
    "rank": 275,
-   "team": "Georgia Southern Eagles",
+   "team": "TBD",
    "rating": -6.8,
-   "wins": 6,
-   "losses": 10
+   "wins": 0,
+   "losses": 0
   },
   {
    "rank": 276,
-   "team": "Lafayette Leopards",
-   "rating": -6.9,
-   "wins": 5,
-   "losses": 10
-  },
-  {
-   "rank": 277,
    "team": "North Dakota State Bison",
    "rating": -6.9,
    "wins": 6,
    "losses": 12
   },
   {
+   "rank": 277,
+   "team": "Lafayette Leopards",
+   "rating": -6.9,
+   "wins": 5,
+   "losses": 10
+  },
+  {
    "rank": 278,
+   "team": "Marist Red Foxes",
+   "rating": -7.1,
+   "wins": 5,
+   "losses": 9
+  },
+  {
+   "rank": 279,
    "team": "VMI Keydets",
    "rating": -7.1,
    "wins": 8,
    "losses": 7
   },
   {
-   "rank": 279,
+   "rank": 280,
    "team": "Troy Trojans",
    "rating": -7.3,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 280,
+   "rank": 281,
    "team": "Little Rock Trojans",
    "rating": -7.3,
    "wins": 6,
    "losses": 9
   },
   {
-   "rank": 281,
+   "rank": 282,
    "team": "UNC Greensboro Spartans",
    "rating": -7.3,
    "wins": 6,
    "losses": 9
   },
   {
-   "rank": 282,
+   "rank": 283,
    "team": "Mercyhurst Lakers",
    "rating": -7.4,
    "wins": 8,
    "losses": 8
   },
   {
-   "rank": 283,
+   "rank": 284,
    "team": "Central Michigan Chippewas",
    "rating": -7.5,
    "wins": 5,
    "losses": 8
   },
   {
-   "rank": 284,
+   "rank": 285,
    "team": "Tarleton State Texans",
-   "rating": -7.6,
+   "rating": -7.5,
    "wins": 10,
    "losses": 5
   },
   {
-   "rank": 285,
+   "rank": 286,
    "team": "Austin Peay Governors",
    "rating": -7.6,
    "wins": 6,
    "losses": 9
   },
   {
-   "rank": 286,
+   "rank": 287,
    "team": "Stetson Hatters",
    "rating": -7.6,
    "wins": 4,
    "losses": 12
   },
   {
-   "rank": 287,
+   "rank": 288,
    "team": "North Dakota Fighting Hawks",
    "rating": -7.6,
    "wins": 9,
    "losses": 8
   },
   {
-   "rank": 288,
+   "rank": 289,
    "team": "Lipscomb Bisons",
    "rating": -7.6,
    "wins": 6,
    "losses": 11
   },
   {
-   "rank": 289,
+   "rank": 290,
+   "team": "Central Connecticut Blue Devils",
+   "rating": -7.8,
+   "wins": 7,
+   "losses": 7
+  },
+  {
+   "rank": 291,
    "team": "Grambling Tigers",
    "rating": -7.8,
    "wins": 8,
    "losses": 6
   },
   {
-   "rank": 290,
-   "team": "Central Connecticut Blue Devils",
-   "rating": -7.9,
-   "wins": 7,
-   "losses": 7
-  },
-  {
-   "rank": 291,
+   "rank": 292,
    "team": "Lehigh Mountain Hawks",
-   "rating": -8.0,
+   "rating": -7.9,
    "wins": 6,
    "losses": 8
-  },
-  {
-   "rank": 292,
-   "team": "UNC Asheville Bulldogs",
-   "rating": -8.0,
-   "wins": 6,
-   "losses": 10
   },
   {
    "rank": 293,
@@ -2058,38 +2058,38 @@
   },
   {
    "rank": 294,
-   "team": "Marist Red Foxes",
-   "rating": -8.0,
-   "wins": 4,
-   "losses": 9
-  },
-  {
-   "rank": 295,
    "team": "California Baptist Lancers",
    "rating": -8.1,
    "wins": 5,
    "losses": 8
   },
   {
-   "rank": 296,
+   "rank": 295,
    "team": "Manhattan Jaspers",
    "rating": -8.2,
    "wins": 7,
-   "losses": 7
+   "losses": 8
   },
   {
-   "rank": 297,
+   "rank": 296,
    "team": "Southeast Missouri State Redhawks",
    "rating": -8.3,
    "wins": 8,
    "losses": 8
   },
   {
-   "rank": 298,
+   "rank": 297,
    "team": "Southern Miss Golden Eagles",
-   "rating": -8.4,
+   "rating": -8.3,
    "wins": 6,
    "losses": 10
+  },
+  {
+   "rank": 298,
+   "team": "UNC Asheville Bulldogs",
+   "rating": -8.3,
+   "wins": 6,
+   "losses": 11
   },
   {
    "rank": 299,
@@ -2101,29 +2101,29 @@
   {
    "rank": 300,
    "team": "New Hampshire Wildcats",
-   "rating": -8.7,
+   "rating": -8.6,
    "wins": 6,
    "losses": 10
   },
   {
    "rank": 301,
+   "team": "Sacred Heart Pioneers",
+   "rating": -8.6,
+   "wins": 5,
+   "losses": 10
+  },
+  {
+   "rank": 302,
    "team": "Army Black Knights",
    "rating": -8.7,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 302,
+   "rank": 303,
    "team": "SE Louisiana Lions",
    "rating": -8.7,
    "wins": 6,
-   "losses": 9
-  },
-  {
-   "rank": 303,
-   "team": "Quinnipiac Bobcats",
-   "rating": -8.7,
-   "wins": 5,
    "losses": 9
   },
   {
@@ -2135,50 +2135,50 @@
   },
   {
    "rank": 305,
+   "team": "Long Island University Sharks",
+   "rating": -8.8,
+   "wins": 2,
+   "losses": 13
+  },
+  {
+   "rank": 306,
    "team": "Southern Utah Thunderbirds",
    "rating": -8.8,
    "wins": 3,
    "losses": 12
   },
   {
-   "rank": 306,
-   "team": "Long Island University Sharks",
-   "rating": -8.9,
-   "wins": 2,
-   "losses": 13
-  },
-  {
    "rank": 307,
-   "team": "West Georgia Wolves",
-   "rating": -9.0,
+   "team": "Quinnipiac Bobcats",
+   "rating": -8.9,
    "wins": 6,
    "losses": 9
   },
   {
    "rank": 308,
+   "team": "West Georgia Wolves",
+   "rating": -8.9,
+   "wins": 6,
+   "losses": 9
+  },
+  {
+   "rank": 309,
    "team": "Le Moyne Dolphins",
    "rating": -9.0,
    "wins": 6,
    "losses": 10
   },
   {
-   "rank": 309,
-   "team": "The Citadel Bulldogs",
-   "rating": -9.1,
-   "wins": 6,
-   "losses": 9
-  },
-  {
    "rank": 310,
-   "team": "Idaho State Bengals",
-   "rating": -9.1,
-   "wins": 5,
+   "team": "The Citadel Bulldogs",
+   "rating": -9.0,
+   "wins": 6,
    "losses": 9
   },
   {
    "rank": 311,
    "team": "Wagner Seahawks",
-   "rating": -9.1,
+   "rating": -9.0,
    "wins": 4,
    "losses": 9
   },
@@ -2191,94 +2191,94 @@
   },
   {
    "rank": 313,
+   "team": "Idaho State Bengals",
+   "rating": -9.1,
+   "wins": 5,
+   "losses": 9
+  },
+  {
+   "rank": 314,
+   "team": "Bryant Bulldogs",
+   "rating": -9.2,
+   "wins": 6,
+   "losses": 10
+  },
+  {
+   "rank": 315,
    "team": "East Texas A&M Lions",
-   "rating": -9.3,
+   "rating": -9.2,
    "wins": 4,
    "losses": 10
   },
   {
-   "rank": 314,
+   "rank": 316,
    "team": "West Florida Argonauts",
-   "rating": -9.3,
+   "rating": -9.2,
    "wins": 4,
    "losses": 13
   },
   {
-   "rank": 315,
+   "rank": 317,
    "team": "UTSA Roadrunners",
    "rating": -9.3,
    "wins": 6,
    "losses": 8
   },
   {
-   "rank": 316,
-   "team": "Sacred Heart Pioneers",
-   "rating": -9.3,
-   "wins": 4,
-   "losses": 10
-  },
-  {
-   "rank": 317,
+   "rank": 318,
    "team": "UL Monroe Warhawks",
    "rating": -9.3,
    "wins": 3,
    "losses": 13
   },
   {
-   "rank": 318,
+   "rank": 319,
    "team": "Purdue Fort Wayne Mastodons",
    "rating": -9.3,
    "wins": 7,
    "losses": 8
   },
   {
-   "rank": 319,
-   "team": "Bryant Bulldogs",
-   "rating": -9.3,
-   "wins": 6,
+   "rank": 320,
+   "team": "Saint Peter's Peacocks",
+   "rating": -9.5,
+   "wins": 3,
    "losses": 10
   },
   {
-   "rank": 320,
+   "rank": 321,
    "team": "Missouri State Bears",
    "rating": -9.5,
    "wins": 6,
    "losses": 7
   },
   {
-   "rank": 321,
+   "rank": 322,
    "team": "Incarnate Word Cardinals",
    "rating": -9.7,
    "wins": 2,
    "losses": 13
   },
   {
-   "rank": 322,
+   "rank": 323,
    "team": "North Alabama Lions",
    "rating": -9.7,
    "wins": 8,
    "losses": 7
   },
   {
-   "rank": 323,
-   "team": "Navy Midshipmen",
-   "rating": -9.8,
-   "wins": 8,
-   "losses": 7
-  },
-  {
    "rank": 324,
    "team": "Southern Indiana Screaming Eagles",
-   "rating": -9.8,
+   "rating": -9.7,
    "wins": 6,
    "losses": 10
   },
   {
    "rank": 325,
-   "team": "Saint Peter's Peacocks",
+   "team": "Navy Midshipmen",
    "rating": -9.8,
-   "wins": 3,
-   "losses": 9
+   "wins": 8,
+   "losses": 7
   },
   {
    "rank": 326,
@@ -2311,7 +2311,7 @@
   {
    "rank": 330,
    "team": "Omaha Mavericks",
-   "rating": -10.3,
+   "rating": -10.4,
    "wins": 7,
    "losses": 10
   },
@@ -2345,24 +2345,24 @@
   },
   {
    "rank": 335,
+   "team": "South Carolina Upstate Spartans",
+   "rating": -11.0,
+   "wins": 6,
+   "losses": 10
+  },
+  {
+   "rank": 336,
    "team": "New Haven Chargers",
    "rating": -11.2,
    "wins": 6,
    "losses": 9
   },
   {
-   "rank": 336,
+   "rank": 337,
    "team": "Binghamton Bearcats",
-   "rating": -11.3,
+   "rating": -11.4,
    "wins": 9,
    "losses": 6
-  },
-  {
-   "rank": 337,
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "rating": -11.4,
-   "wins": 4,
-   "losses": 11
   },
   {
    "rank": 338,
@@ -2373,24 +2373,24 @@
   },
   {
    "rank": 339,
-   "team": "South Carolina Upstate Spartans",
-   "rating": -11.4,
-   "wins": 5,
-   "losses": 10
-  },
-  {
-   "rank": 340,
    "team": "LSU New Orleans Privateers",
    "rating": -11.4,
    "wins": 3,
    "losses": 11
   },
   {
-   "rank": 341,
+   "rank": 340,
    "team": "South Carolina State Bulldogs",
-   "rating": -11.8,
+   "rating": -11.7,
    "wins": 4,
    "losses": 11
+  },
+  {
+   "rank": 341,
+   "team": "UMBC Retrievers",
+   "rating": -11.8,
+   "wins": 6,
+   "losses": 10
   },
   {
    "rank": 342,
@@ -2401,17 +2401,17 @@
   },
   {
    "rank": 343,
-   "team": "UMBC Retrievers",
-   "rating": -11.8,
-   "wins": 6,
-   "losses": 10
-  },
-  {
-   "rank": 344,
    "team": "Maine Black Bears",
    "rating": -11.8,
    "wins": 5,
    "losses": 11
+  },
+  {
+   "rank": 344,
+   "team": "Gardner-Webb Runnin' Bulldogs",
+   "rating": -11.8,
+   "wins": 4,
+   "losses": 12
   },
   {
    "rank": 345,
@@ -2422,45 +2422,45 @@
   },
   {
    "rank": 346,
-   "team": "Weber State Wildcats",
-   "rating": -12.1,
-   "wins": 4,
-   "losses": 10
-  },
-  {
-   "rank": 347,
    "team": "Cleveland State Vikings",
    "rating": -12.1,
    "wins": 6,
    "losses": 8
   },
   {
+   "rank": 347,
+   "team": "Eastern Illinois Panthers",
+   "rating": -12.1,
+   "wins": 4,
+   "losses": 12
+  },
+  {
    "rank": 348,
    "team": "Mount St. Mary's Mountaineers",
-   "rating": -12.1,
+   "rating": -12.2,
    "wins": 5,
    "losses": 9
   },
   {
    "rank": 349,
-   "team": "Eastern Illinois Panthers",
+   "team": "Weber State Wildcats",
    "rating": -12.2,
    "wins": 4,
-   "losses": 12
+   "losses": 10
   },
   {
    "rank": 350,
-   "team": "Niagara Purple Eagles",
-   "rating": -12.4,
-   "wins": 6,
-   "losses": 7
+   "team": "Jackson State Tigers",
+   "rating": -12.5,
+   "wins": 2,
+   "losses": 12
   },
   {
    "rank": 351,
-   "team": "Jackson State Tigers",
-   "rating": -12.6,
-   "wins": 2,
-   "losses": 12
+   "team": "Niagara Purple Eagles",
+   "rating": -13.0,
+   "wins": 6,
+   "losses": 8
   },
   {
    "rank": 352,
@@ -2472,14 +2472,14 @@
   {
    "rank": 353,
    "team": "Texas Southern Tigers",
-   "rating": -13.2,
+   "rating": -13.1,
    "wins": 3,
    "losses": 11
   },
   {
    "rank": 354,
    "team": "NJIT Highlanders",
-   "rating": -13.3,
+   "rating": -13.2,
    "wins": 4,
    "losses": 12
   },
@@ -2492,17 +2492,17 @@
   },
   {
    "rank": 356,
-   "team": "Delaware State Hornets",
+   "team": "Mississippi Valley State Delta Devils",
    "rating": -13.4,
-   "wins": 6,
-   "losses": 9
+   "wins": 0,
+   "losses": 14
   },
   {
    "rank": 357,
-   "team": "Mississippi Valley State Delta Devils",
+   "team": "Delaware State Hornets",
    "rating": -13.5,
-   "wins": 0,
-   "losses": 14
+   "wins": 6,
+   "losses": 9
   },
   {
    "rank": 358,
@@ -2520,50 +2520,50 @@
   },
   {
    "rank": 360,
-   "team": "Rider Broncs",
-   "rating": -15.7,
-   "wins": 3,
+   "team": "Morgan State Bears",
+   "rating": -16.0,
+   "wins": 4,
    "losses": 11
   },
   {
    "rank": 361,
-   "team": "Morgan State Bears",
-   "rating": -15.9,
-   "wins": 4,
-   "losses": 11
+   "team": "Rider Broncs",
+   "rating": -16.5,
+   "wins": 3,
+   "losses": 12
   },
   {
    "rank": 362,
-   "team": "Canisius Golden Griffins",
-   "rating": -17.3,
-   "wins": 4,
-   "losses": 10
-  },
-  {
-   "rank": 363,
    "team": "Arkansas-Pine Bluff Golden Lions",
    "rating": -17.8,
    "wins": 2,
    "losses": 12
   },
   {
-   "rank": 364,
+   "rank": 363,
    "team": "Alcorn State Braves",
-   "rating": -18.0,
+   "rating": -17.9,
    "wins": 0,
    "losses": 14
   },
   {
+   "rank": 364,
+   "team": "Canisius Golden Griffins",
+   "rating": -18.2,
+   "wins": 4,
+   "losses": 11
+  },
+  {
    "rank": 365,
    "team": "Maryland Eastern Shore Hawks",
-   "rating": -18.6,
+   "rating": -18.5,
    "wins": 2,
    "losses": 15
   },
   {
    "rank": 366,
    "team": "Alabama State Hornets",
-   "rating": -18.8,
+   "rating": -18.7,
    "wins": 5,
    "losses": 10
   },
@@ -2577,10 +2577,10 @@
  ],
  "record": {
   "this_season": {
-   "games": 2384,
-   "winners": 1794,
+   "games": 2396,
+   "winners": 1805,
    "average_miss": 9.9,
-   "sigma": 12.56
+   "sigma": 12.55
   },
   "last_season": {
    "games": 5752,
@@ -2596,10 +2596,10 @@
   },
   "picks": {
    "since": "2026-12-29",
-   "wins": 58,
-   "losses": 81,
+   "wins": 66,
+   "losses": 85,
    "pushes": 0,
-   "units": -28.27
+   "units": -25.0
   }
  },
  "games": [
@@ -2881,7 +2881,7 @@
    "neutral": false,
    "note": "",
    "margin": 8.3,
-   "home_chance": 0.744,
+   "home_chance": 0.745,
    "home_score": 62,
    "away_score": 46,
    "spread": -9.5,
@@ -3493,7 +3493,7 @@
    "neutral": false,
    "note": "",
    "margin": 23.7,
-   "home_chance": 0.97,
+   "home_chance": 0.971,
    "home_score": 72,
    "away_score": 45,
    "spread": -22.5,
@@ -3745,7 +3745,7 @@
    "neutral": false,
    "note": "",
    "margin": 20.5,
-   "home_chance": 0.948,
+   "home_chance": 0.949,
    "home_score": 86,
    "away_score": 61,
    "spread": -24.5,
@@ -3871,7 +3871,7 @@
    "neutral": false,
    "note": "",
    "margin": 7.5,
-   "home_chance": 0.724,
+   "home_chance": 0.725,
    "home_score": 79,
    "away_score": 62,
    "spread": -5.5,
@@ -4051,7 +4051,7 @@
    "neutral": false,
    "note": "",
    "margin": -6.2,
-   "home_chance": 0.31,
+   "home_chance": 0.309,
    "home_score": 79,
    "away_score": 58,
    "spread": 3.5,
@@ -4159,7 +4159,7 @@
    "neutral": false,
    "note": "",
    "margin": -11.0,
-   "home_chance": 0.19,
+   "home_chance": 0.189,
    "home_score": 66,
    "away_score": 100,
    "spread": 11.5,
@@ -4231,7 +4231,7 @@
    "neutral": false,
    "note": "",
    "margin": 12.5,
-   "home_chance": 0.839,
+   "home_chance": 0.84,
    "home_score": 81,
    "away_score": 66,
    "spread": -10.5,
@@ -4321,7 +4321,7 @@
    "neutral": false,
    "note": "",
    "margin": 4.4,
-   "home_chance": 0.637,
+   "home_chance": 0.638,
    "home_score": 80,
    "away_score": 81,
    "spread": -4.5,
@@ -4771,7 +4771,7 @@
    "neutral": false,
    "note": "",
    "margin": 4.8,
-   "home_chance": 0.648,
+   "home_chance": 0.649,
    "home_score": 65,
    "away_score": 76,
    "spread": -3.5,
@@ -4897,7 +4897,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.6,
-   "home_chance": 0.612,
+   "home_chance": 0.613,
    "home_score": 77,
    "away_score": 64,
    "spread": -5.5,
@@ -5203,7 +5203,7 @@
    "neutral": false,
    "note": "",
    "margin": -7.0,
-   "home_chance": 0.29,
+   "home_chance": 0.289,
    "home_score": 67,
    "away_score": 80,
    "spread": 8.5,
@@ -5258,12 +5258,13 @@
    "note": "",
    "margin": 12.9,
    "home_chance": 0.847,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 82,
+   "away_score": 54,
    "spread": -12.5,
    "pick": "home",
    "cover_chance": 0.51,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401924032",
@@ -5274,13 +5275,14 @@
    "neutral": false,
    "note": "",
    "margin": 8.8,
-   "home_chance": 0.757,
-   "home_score": null,
-   "away_score": null,
+   "home_chance": 0.758,
+   "home_score": 90,
+   "away_score": 72,
    "spread": -5.5,
    "pick": "home",
    "cover_chance": 0.549,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401924034",
@@ -5292,12 +5294,13 @@
    "note": "",
    "margin": 0.2,
    "home_chance": 0.505,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 76,
+   "away_score": 68,
    "spread": -1.5,
    "pick": "away",
    "cover_chance": 0.525,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "loss"
   },
   {
    "id": "401924783",
@@ -5309,12 +5312,13 @@
    "note": "",
    "margin": -1.9,
    "home_chance": 0.438,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 68,
+   "away_score": 72,
    "spread": 4.5,
    "pick": "home",
    "cover_chance": 0.545,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401924849",
@@ -5326,12 +5330,13 @@
    "note": "",
    "margin": 6.6,
    "home_chance": 0.701,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 89,
+   "away_score": 72,
    "spread": -5.5,
    "pick": "home",
    "cover_chance": 0.511,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401924865",
@@ -5342,13 +5347,14 @@
    "neutral": false,
    "note": "",
    "margin": 4.6,
-   "home_chance": 0.643,
-   "home_score": null,
-   "away_score": null,
+   "home_chance": 0.644,
+   "home_score": 61,
+   "away_score": 60,
    "spread": -3.5,
    "pick": "home",
    "cover_chance": 0.516,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "loss"
   },
   {
    "id": "401921197",
@@ -5360,12 +5366,13 @@
    "note": "",
    "margin": 10.1,
    "home_chance": 0.789,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 84,
+   "away_score": 71,
    "spread": -8.5,
    "pick": "home",
    "cover_chance": 0.522,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401922526",
@@ -5377,12 +5384,13 @@
    "note": "",
    "margin": 20.2,
    "home_chance": 0.946,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 88,
+   "away_score": 67,
    "spread": -15.5,
    "pick": "home",
    "cover_chance": 0.573,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401924033",
@@ -5394,12 +5402,13 @@
    "note": "",
    "margin": 3.4,
    "home_chance": 0.607,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 77,
+   "away_score": 69,
    "spread": -1.5,
    "pick": "home",
    "cover_chance": 0.527,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401922527",
@@ -5411,12 +5420,13 @@
    "note": "",
    "margin": 3.3,
    "home_chance": 0.605,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 78,
+   "away_score": 66,
    "spread": 1.5,
    "pick": "home",
    "cover_chance": 0.572,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "win"
   },
   {
    "id": "401924031",
@@ -5428,12 +5438,13 @@
    "note": "",
    "margin": 4.3,
    "home_chance": 0.634,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 71,
+   "away_score": 75,
    "spread": -2.5,
    "pick": "home",
    "cover_chance": 0.521,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "loss"
   },
   {
    "id": "401924768",
@@ -5445,12 +5456,13 @@
    "note": "",
    "margin": -6.3,
    "home_chance": 0.308,
-   "home_score": null,
-   "away_score": null,
+   "home_score": 67,
+   "away_score": 87,
    "spread": 9.5,
    "pick": "home",
    "cover_chance": 0.549,
-   "line_source": "DraftKings"
+   "line_source": "DraftKings",
+   "result": "loss"
   },
   {
    "id": "401905219",
@@ -5461,9 +5473,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.9,
-   "home_chance": 0.681,
+   "home_chance": 0.682,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.55,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913273",
@@ -5473,10 +5489,14 @@
    "away": "New Hampshire Wildcats",
    "neutral": false,
    "note": "Holiday Hoops Classic",
-   "margin": 8.4,
-   "home_chance": 0.749,
+   "margin": 8.5,
+   "home_chance": 0.752,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -4.5,
+   "pick": "home",
+   "cover_chance": 0.56,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918105",
@@ -5489,7 +5509,11 @@
    "margin": 16.1,
    "home_chance": 0.9,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -16.5,
+   "pick": "away",
+   "cover_chance": 0.515,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920585",
@@ -5502,7 +5526,11 @@
    "margin": 3.8,
    "home_chance": 0.619,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.552,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921893",
@@ -5512,10 +5540,14 @@
    "away": "Ohio State Buckeyes",
    "neutral": false,
    "note": "",
-   "margin": 4.8,
-   "home_chance": 0.65,
+   "margin": 4.9,
+   "home_chance": 0.651,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -3.5,
+   "pick": "home",
+   "cover_chance": 0.516,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921898",
@@ -5525,10 +5557,14 @@
    "away": "Rutgers Scarlet Knights",
    "neutral": false,
    "note": "",
-   "margin": 6.1,
-   "home_chance": 0.686,
+   "margin": 6.0,
+   "home_chance": 0.685,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "away",
+   "cover_chance": 0.527,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922769",
@@ -5541,7 +5577,11 @@
    "margin": -0.7,
    "home_chance": 0.478,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -3.5,
+   "pick": "away",
+   "cover_chance": 0.564,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922772",
@@ -5551,10 +5591,14 @@
    "away": "Kansas State Wildcats",
    "neutral": false,
    "note": "",
-   "margin": 14.1,
-   "home_chance": 0.87,
+   "margin": 14.2,
+   "home_chance": 0.871,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -14.5,
+   "pick": "away",
+   "cover_chance": 0.501,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922774",
@@ -5564,10 +5608,14 @@
    "away": "Texas Tech Red Raiders",
    "neutral": false,
    "note": "",
-   "margin": 1.5,
-   "home_chance": 0.547,
+   "margin": 1.6,
+   "home_chance": 0.55,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "away",
+   "cover_chance": 0.503,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927217",
@@ -5577,10 +5625,14 @@
    "away": "Duquesne Dukes",
    "neutral": false,
    "note": "",
-   "margin": 19.6,
-   "home_chance": 0.94,
+   "margin": 19.7,
+   "home_chance": 0.942,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -14.5,
+   "pick": "home",
+   "cover_chance": 0.575,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902308",
@@ -5590,10 +5642,14 @@
    "away": "Georgia Bulldogs",
    "neutral": false,
    "note": "",
-   "margin": 11.1,
-   "home_chance": 0.812,
+   "margin": 11.2,
+   "home_chance": 0.814,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "home",
+   "cover_chance": 0.529,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911839",
@@ -5603,10 +5659,14 @@
    "away": "Chattanooga Mocs",
    "neutral": false,
    "note": "",
-   "margin": -2.3,
-   "home_chance": 0.429,
+   "margin": -2.2,
+   "home_chance": 0.431,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 6.5,
+   "pick": "home",
+   "cover_chance": 0.556,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911843",
@@ -5616,10 +5676,14 @@
    "away": "VMI Keydets",
    "neutral": false,
    "note": "",
-   "margin": 8.2,
-   "home_chance": 0.743,
+   "margin": 8.3,
+   "home_chance": 0.745,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "away",
+   "cover_chance": 0.504,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911964",
@@ -5629,10 +5693,14 @@
    "away": "South Alabama Jaguars",
    "neutral": false,
    "note": "",
-   "margin": 9.9,
-   "home_chance": 0.784,
+   "margin": 10.0,
+   "home_chance": 0.786,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "home",
+   "cover_chance": 0.565,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911965",
@@ -5642,10 +5710,14 @@
    "away": "UL Monroe Warhawks",
    "neutral": false,
    "note": "",
-   "margin": 8.6,
-   "home_chance": 0.753,
+   "margin": 8.7,
+   "home_chance": 0.755,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.513,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911967",
@@ -5656,9 +5728,13 @@
    "neutral": false,
    "note": "",
    "margin": 8.0,
-   "home_chance": 0.737,
+   "home_chance": 0.738,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -6.5,
+   "pick": "home",
+   "cover_chance": 0.518,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913274",
@@ -5669,9 +5745,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.1,
-   "home_chance": 0.657,
+   "home_chance": 0.656,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -4.5,
+   "pick": "home",
+   "cover_chance": 0.506,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918104",
@@ -5681,10 +5761,31 @@
    "away": "Clemson Tigers",
    "neutral": false,
    "note": "",
-   "margin": 11.1,
+   "margin": 11.2,
    "home_chance": 0.813,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "home",
+   "cover_chance": 0.557,
+   "line_source": "DraftKings"
+  },
+  {
+   "id": "401919793",
+   "date": "2027-01-02",
+   "tip": "2027-01-02T18:00Z",
+   "home": "Long Island University Sharks",
+   "away": "Le Moyne Dolphins",
+   "neutral": false,
+   "note": "",
+   "margin": 3.8,
+   "home_chance": 0.618,
+   "home_score": null,
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "home",
+   "cover_chance": 0.539,
+   "line_source": "DraftKings"
   },
   {
    "id": "401919835",
@@ -5694,10 +5795,14 @@
    "away": "Mercyhurst Lakers",
    "neutral": false,
    "note": "",
-   "margin": -0.3,
-   "home_chance": 0.492,
+   "margin": -0.2,
+   "home_chance": 0.494,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 4.5,
+   "pick": "home",
+   "cover_chance": 0.565,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920781",
@@ -5708,9 +5813,13 @@
    "neutral": false,
    "note": "",
    "margin": -3.5,
-   "home_chance": 0.391,
+   "home_chance": 0.39,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 3.5,
+   "pick": "away",
+   "cover_chance": 0.506,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922776",
@@ -5720,10 +5829,14 @@
    "away": "West Virginia Mountaineers",
    "neutral": false,
    "note": "",
-   "margin": 7.0,
-   "home_chance": 0.712,
+   "margin": 7.1,
+   "home_chance": 0.714,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "away",
+   "cover_chance": 0.518,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905217",
@@ -5734,9 +5847,13 @@
    "neutral": false,
    "note": "",
    "margin": 1.4,
-   "home_chance": 0.545,
+   "home_chance": 0.546,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 3.5,
+   "pick": "home",
+   "cover_chance": 0.562,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905218",
@@ -5746,10 +5863,14 @@
    "away": "Drexel Dragons",
    "neutral": false,
    "note": "",
-   "margin": -3.4,
-   "home_chance": 0.393,
+   "margin": -3.3,
+   "home_chance": 0.395,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "away",
+   "cover_chance": 0.521,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905221",
@@ -5760,9 +5881,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.5,
-   "home_chance": 0.668,
+   "home_chance": 0.67,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.561,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905610",
@@ -5772,10 +5897,14 @@
    "away": "Middle Tennessee Blue Raiders",
    "neutral": false,
    "note": "",
-   "margin": 6.1,
-   "home_chance": 0.688,
+   "margin": 6.2,
+   "home_chance": 0.689,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -4.5,
+   "pick": "home",
+   "cover_chance": 0.529,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911069",
@@ -5785,10 +5914,14 @@
    "away": "Ball State Cardinals",
    "neutral": false,
    "note": "",
-   "margin": 10.1,
-   "home_chance": 0.79,
+   "margin": 10.2,
+   "home_chance": 0.791,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "home",
+   "cover_chance": 0.527,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911070",
@@ -5798,10 +5931,14 @@
    "away": "Buffalo Bulls",
    "neutral": false,
    "note": "",
-   "margin": 6.2,
-   "home_chance": 0.689,
+   "margin": 6.3,
+   "home_chance": 0.692,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.522,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911071",
@@ -5814,7 +5951,11 @@
    "margin": 7.5,
    "home_chance": 0.726,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "away",
+   "cover_chance": 0.524,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911072",
@@ -5824,10 +5965,14 @@
    "away": "Western Michigan Broncos",
    "neutral": false,
    "note": "",
-   "margin": 8.1,
-   "home_chance": 0.741,
+   "margin": 8.2,
+   "home_chance": 0.743,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.517,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911073",
@@ -5837,10 +5982,14 @@
    "away": "Ohio Bobcats",
    "neutral": false,
    "note": "",
-   "margin": 2.5,
-   "home_chance": 0.578,
+   "margin": 2.4,
+   "home_chance": 0.577,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "home",
+   "cover_chance": 0.506,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911842",
@@ -5851,9 +6000,13 @@
    "neutral": false,
    "note": "",
    "margin": 1.5,
-   "home_chance": 0.548,
+   "home_chance": 0.546,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "away",
+   "cover_chance": 0.511,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911968",
@@ -5866,7 +6019,11 @@
    "margin": 13.7,
    "home_chance": 0.862,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "home",
+   "cover_chance": 0.561,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911970",
@@ -5877,9 +6034,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.1,
-   "home_chance": 0.657,
+   "home_chance": 0.658,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.541,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913272",
@@ -5889,10 +6050,14 @@
    "away": "Vermont Catamounts",
    "neutral": false,
    "note": "",
-   "margin": -3.6,
-   "home_chance": 0.388,
+   "margin": -3.7,
+   "home_chance": 0.385,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 8.5,
+   "pick": "home",
+   "cover_chance": 0.567,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917912",
@@ -5903,7 +6068,7 @@
    "neutral": false,
    "note": "",
    "margin": 6.9,
-   "home_chance": 0.708,
+   "home_chance": 0.709,
    "home_score": null,
    "away_score": null
   },
@@ -5916,9 +6081,13 @@
    "neutral": false,
    "note": "",
    "margin": 1.9,
-   "home_chance": 0.559,
+   "home_chance": 0.56,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 2.5,
+   "pick": "home",
+   "cover_chance": 0.566,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918103",
@@ -5929,9 +6098,13 @@
    "neutral": false,
    "note": "",
    "margin": -3.8,
-   "home_chance": 0.381,
+   "home_chance": 0.38,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 5.5,
+   "pick": "home",
+   "cover_chance": 0.517,
+   "line_source": "DraftKings"
   },
   {
    "id": "401919596",
@@ -5941,23 +6114,14 @@
    "away": "Central Connecticut Blue Devils",
    "neutral": false,
    "note": "",
-   "margin": 0.0,
-   "home_chance": 0.501,
+   "margin": -0.0,
+   "home_chance": 0.499,
    "home_score": null,
-   "away_score": null
-  },
-  {
-   "id": "401919793",
-   "date": "2027-01-02",
-   "tip": "2027-01-02T19:00Z",
-   "home": "Long Island University Sharks",
-   "away": "Le Moyne Dolphins",
-   "neutral": false,
-   "note": "",
-   "margin": 3.7,
-   "home_chance": 0.616,
-   "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.527,
+   "line_source": "DraftKings"
   },
   {
    "id": "401919856",
@@ -5967,10 +6131,14 @@
    "away": "Wagner Seahawks",
    "neutral": false,
    "note": "",
-   "margin": 6.6,
-   "home_chance": 0.702,
+   "margin": 6.7,
+   "home_chance": 0.704,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "home",
+   "cover_chance": 0.575,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920584",
@@ -5980,10 +6148,14 @@
    "away": "Providence Friars",
    "neutral": false,
    "note": "",
-   "margin": 3.3,
-   "home_chance": 0.604,
+   "margin": 3.2,
+   "home_chance": 0.602,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "home",
+   "cover_chance": 0.523,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921249",
@@ -5996,7 +6168,11 @@
    "margin": 4.0,
    "home_chance": 0.625,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.515,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921292",
@@ -6006,10 +6182,14 @@
    "away": "Holy Cross Crusaders",
    "neutral": false,
    "note": "",
-   "margin": 15.3,
-   "home_chance": 0.889,
+   "margin": 15.4,
+   "home_chance": 0.89,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -15.5,
+   "pick": "home",
+   "cover_chance": 0.506,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921782",
@@ -6019,10 +6199,14 @@
    "away": "USC Trojans",
    "neutral": false,
    "note": "",
-   "margin": 7.8,
-   "home_chance": 0.732,
+   "margin": 7.9,
+   "home_chance": 0.735,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -6.5,
+   "pick": "home",
+   "cover_chance": 0.526,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921895",
@@ -6033,9 +6217,13 @@
    "neutral": false,
    "note": "",
    "margin": 13.5,
-   "home_chance": 0.858,
+   "home_chance": 0.859,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "home",
+   "cover_chance": 0.519,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921897",
@@ -6046,9 +6234,13 @@
    "neutral": false,
    "note": "",
    "margin": 1.1,
-   "home_chance": 0.536,
+   "home_chance": 0.535,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 2.5,
+   "pick": "home",
+   "cover_chance": 0.558,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922238",
@@ -6059,9 +6251,13 @@
    "neutral": false,
    "note": "",
    "margin": 9.3,
-   "home_chance": 0.77,
+   "home_chance": 0.771,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -11.5,
+   "pick": "away",
+   "cover_chance": 0.527,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922246",
@@ -6071,10 +6267,14 @@
    "away": "UT Arlington Mavericks",
    "neutral": false,
    "note": "",
-   "margin": 1.0,
-   "home_chance": 0.533,
+   "margin": 1.1,
+   "home_chance": 0.534,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "away",
+   "cover_chance": 0.508,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922528",
@@ -6085,9 +6285,13 @@
    "neutral": false,
    "note": "",
    "margin": 6.6,
-   "home_chance": 0.699,
+   "home_chance": 0.701,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "home",
+   "cover_chance": 0.511,
+   "line_source": "DraftKings"
   },
   {
    "id": "401923405",
@@ -6098,9 +6302,13 @@
    "neutral": false,
    "note": "",
    "margin": -4.2,
-   "home_chance": 0.369,
+   "home_chance": 0.37,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 4.5,
+   "pick": "home",
+   "cover_chance": 0.508,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925904",
@@ -6110,10 +6318,14 @@
    "away": "North Carolina Central Eagles",
    "neutral": false,
    "note": "",
-   "margin": 2.0,
-   "home_chance": 0.564,
+   "margin": 2.1,
+   "home_chance": 0.566,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.567,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927637",
@@ -6124,9 +6336,13 @@
    "neutral": false,
    "note": "",
    "margin": 6.7,
-   "home_chance": 0.704,
+   "home_chance": 0.705,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.521,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927638",
@@ -6137,9 +6353,13 @@
    "neutral": false,
    "note": "",
    "margin": 13.3,
-   "home_chance": 0.854,
+   "home_chance": 0.856,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -11.5,
+   "pick": "home",
+   "cover_chance": 0.528,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918100",
@@ -6149,10 +6369,14 @@
    "away": "California Golden Bears",
    "neutral": false,
    "note": "",
-   "margin": 18.4,
+   "margin": 18.5,
    "home_chance": 0.929,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -16.5,
+   "pick": "home",
+   "cover_chance": 0.528,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927216",
@@ -6163,9 +6387,13 @@
    "neutral": false,
    "note": "",
    "margin": 8.5,
-   "home_chance": 0.75,
+   "home_chance": 0.751,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "home",
+   "cover_chance": 0.538,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911074",
@@ -6176,9 +6404,13 @@
    "neutral": false,
    "note": "",
    "margin": -2.2,
-   "home_chance": 0.43,
+   "home_chance": 0.431,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 3.5,
+   "pick": "home",
+   "cover_chance": 0.511,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911966",
@@ -6189,9 +6421,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.1,
-   "home_chance": 0.657,
+   "home_chance": 0.659,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -3.5,
+   "pick": "home",
+   "cover_chance": 0.519,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922530",
@@ -6204,20 +6440,11 @@
    "margin": 3.4,
    "home_chance": 0.607,
    "home_score": null,
-   "away_score": null
-  },
-  {
-   "id": "401925668",
-   "date": "2027-01-02",
-   "tip": "2027-01-02T20:00Z",
-   "home": "Alabama State Hornets",
-   "away": "Mississippi Valley State Delta Devils",
-   "neutral": false,
-   "note": "",
-   "margin": -1.7,
-   "home_chance": 0.445,
-   "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "away",
+   "cover_chance": 0.529,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902304",
@@ -6228,9 +6455,13 @@
    "neutral": false,
    "note": "",
    "margin": 13.2,
-   "home_chance": 0.852,
+   "home_chance": 0.853,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "home",
+   "cover_chance": 0.504,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905608",
@@ -6241,22 +6472,13 @@
    "neutral": false,
    "note": "",
    "margin": 3.3,
-   "home_chance": 0.603,
+   "home_chance": 0.604,
    "home_score": null,
-   "away_score": null
-  },
-  {
-   "id": "401918106",
-   "date": "2027-01-02",
-   "tip": "2027-01-02T20:30Z",
-   "home": "Wake Forest Demon Deacons",
-   "away": "Virginia Tech Hokies",
-   "neutral": false,
-   "note": "",
-   "margin": 3.5,
-   "home_chance": 0.61,
-   "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.513,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925719",
@@ -6269,7 +6491,11 @@
    "margin": -19.0,
    "home_chance": 0.065,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 15.5,
+   "pick": "away",
+   "cover_chance": 0.552,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921896",
@@ -6280,9 +6506,13 @@
    "neutral": false,
    "note": "",
    "margin": 4.6,
-   "home_chance": 0.642,
+   "home_chance": 0.643,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -4.5,
+   "pick": "away",
+   "cover_chance": 0.503,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902303",
@@ -6293,9 +6523,13 @@
    "neutral": false,
    "note": "",
    "margin": 8.5,
-   "home_chance": 0.75,
+   "home_chance": 0.751,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "home",
+   "cover_chance": 0.52,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902306",
@@ -6308,7 +6542,11 @@
    "margin": -1.7,
    "home_chance": 0.447,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "away",
+   "cover_chance": 0.5,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905220",
@@ -6319,9 +6557,13 @@
    "neutral": false,
    "note": "",
    "margin": 10.7,
-   "home_chance": 0.802,
+   "home_chance": 0.803,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -11.5,
+   "pick": "away",
+   "cover_chance": 0.507,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905611",
@@ -6332,9 +6574,13 @@
    "neutral": false,
    "note": "",
    "margin": 8.3,
-   "home_chance": 0.745,
+   "home_chance": 0.746,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -10.5,
+   "pick": "away",
+   "cover_chance": 0.534,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911841",
@@ -6344,10 +6590,14 @@
    "away": "Tennessee Tech Golden Eagles",
    "neutral": false,
    "note": "",
-   "margin": -0.3,
-   "home_chance": 0.492,
+   "margin": -0.2,
+   "home_chance": 0.494,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.521,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911969",
@@ -6358,9 +6608,13 @@
    "neutral": false,
    "note": "",
    "margin": 2.1,
-   "home_chance": 0.565,
+   "home_chance": 0.566,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.554,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913271",
@@ -6370,10 +6624,14 @@
    "away": "Maine Black Bears",
    "neutral": false,
    "note": "",
-   "margin": 6.0,
-   "home_chance": 0.684,
+   "margin": 6.2,
+   "home_chance": 0.688,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.515,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913434",
@@ -6383,10 +6641,14 @@
    "away": "Portland State Vikings",
    "neutral": false,
    "note": "",
-   "margin": -1.7,
-   "home_chance": 0.445,
+   "margin": -1.8,
+   "home_chance": 0.443,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "away",
+   "cover_chance": 0.507,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917395",
@@ -6396,10 +6658,14 @@
    "away": "UC Santa Barbara Gauchos",
    "neutral": false,
    "note": "",
-   "margin": -7.5,
-   "home_chance": 0.276,
+   "margin": -7.4,
+   "home_chance": 0.277,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 7.5,
+   "pick": "home",
+   "cover_chance": 0.501,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917397",
@@ -6410,9 +6676,13 @@
    "neutral": false,
    "note": "",
    "margin": 2.7,
-   "home_chance": 0.585,
+   "home_chance": 0.586,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.503,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918107",
@@ -6423,9 +6693,13 @@
    "neutral": false,
    "note": "",
    "margin": -2.5,
-   "home_chance": 0.42,
+   "home_chance": 0.422,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "away",
+   "cover_chance": 0.57,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921042",
@@ -6438,7 +6712,11 @@
    "margin": -1.8,
    "home_chance": 0.442,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 5.5,
+   "pick": "home",
+   "cover_chance": 0.56,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922775",
@@ -6451,7 +6729,28 @@
    "margin": 17.0,
    "home_chance": 0.912,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -10.5,
+   "pick": "home",
+   "cover_chance": 0.589,
+   "line_source": "DraftKings"
+  },
+  {
+   "id": "401925668",
+   "date": "2027-01-02",
+   "tip": "2027-01-02T21:00Z",
+   "home": "Alabama State Hornets",
+   "away": "Mississippi Valley State Delta Devils",
+   "neutral": false,
+   "note": "",
+   "margin": -1.7,
+   "home_chance": 0.447,
+   "home_score": null,
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "away",
+   "cover_chance": 0.551,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925845",
@@ -6464,7 +6763,11 @@
    "margin": 6.2,
    "home_chance": 0.688,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.519,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927218",
@@ -6475,9 +6778,13 @@
    "neutral": false,
    "note": "",
    "margin": -4.4,
-   "home_chance": 0.363,
+   "home_chance": 0.364,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 4.5,
+   "pick": "home",
+   "cover_chance": 0.511,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927221",
@@ -6490,7 +6797,11 @@
    "margin": 9.2,
    "home_chance": 0.768,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "home",
+   "cover_chance": 0.505,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927222",
@@ -6500,10 +6811,14 @@
    "away": "St. Bonaventure Bonnies",
    "neutral": false,
    "note": "",
-   "margin": 8.6,
-   "home_chance": 0.754,
+   "margin": 8.7,
+   "home_chance": 0.755,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.505,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911548",
@@ -6513,10 +6828,14 @@
    "away": "Tennessee State Tigers",
    "neutral": false,
    "note": "",
-   "margin": -10.3,
+   "margin": -10.2,
    "home_chance": 0.207,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 12.5,
+   "pick": "home",
+   "cover_chance": 0.542,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911564",
@@ -6526,10 +6845,14 @@
    "away": "UT Martin Skyhawks",
    "neutral": false,
    "note": "",
-   "margin": -3.9,
-   "home_chance": 0.379,
+   "margin": -3.8,
+   "home_chance": 0.38,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 6.5,
+   "pick": "home",
+   "cover_chance": 0.543,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911689",
@@ -6542,7 +6865,11 @@
    "margin": 0.2,
    "home_chance": 0.507,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 5.5,
+   "pick": "home",
+   "cover_chance": 0.59,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911699",
@@ -6553,9 +6880,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.0,
-   "home_chance": 0.655,
+   "home_chance": 0.656,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "away",
+   "cover_chance": 0.53,
+   "line_source": "DraftKings"
   },
   {
    "id": "401924959",
@@ -6565,10 +6896,14 @@
    "away": "Incarnate Word Cardinals",
    "neutral": false,
    "note": "",
-   "margin": 11.2,
+   "margin": 11.3,
    "home_chance": 0.815,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -7.5,
+   "pick": "home",
+   "cover_chance": 0.557,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925054",
@@ -6579,9 +6914,30 @@
    "neutral": false,
    "note": "",
    "margin": 12.3,
-   "home_chance": 0.836,
+   "home_chance": 0.837,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "home",
+   "cover_chance": 0.554,
+   "line_source": "DraftKings"
+  },
+  {
+   "id": "401925636",
+   "date": "2027-01-02",
+   "tip": "2027-01-02T21:30Z",
+   "home": "Coppin State Eagles",
+   "away": "Delaware State Hornets",
+   "neutral": false,
+   "note": "",
+   "margin": 6.3,
+   "home_chance": 0.693,
+   "home_score": null,
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.545,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925929",
@@ -6591,10 +6947,14 @@
    "away": "South Carolina State Bulldogs",
    "neutral": false,
    "note": "",
-   "margin": 10.3,
-   "home_chance": 0.793,
+   "margin": 10.2,
+   "home_chance": 0.792,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "away",
+   "cover_chance": 0.534,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927219",
@@ -6607,7 +6967,11 @@
    "margin": -1.9,
    "home_chance": 0.441,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 4.5,
+   "pick": "home",
+   "cover_chance": 0.529,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905609",
@@ -6620,7 +6984,11 @@
    "margin": -2.3,
    "home_chance": 0.426,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 6.5,
+   "pick": "home",
+   "cover_chance": 0.555,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911422",
@@ -6633,7 +7001,11 @@
    "margin": 4.6,
    "home_chance": 0.643,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.523,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911840",
@@ -6644,9 +7016,13 @@
    "neutral": false,
    "note": "",
    "margin": 0.6,
-   "home_chance": 0.518,
+   "home_chance": 0.52,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "away",
+   "cover_chance": 0.523,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913431",
@@ -6656,10 +7032,14 @@
    "away": "Utah Tech Trailblazers",
    "neutral": false,
    "note": "",
-   "margin": 3.0,
-   "home_chance": 0.596,
+   "margin": 3.2,
+   "home_chance": 0.6,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -4.5,
+   "pick": "away",
+   "cover_chance": 0.518,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913432",
@@ -6670,9 +7050,13 @@
    "neutral": false,
    "note": "",
    "margin": 11.5,
-   "home_chance": 0.82,
+   "home_chance": 0.821,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -8.5,
+   "pick": "home",
+   "cover_chance": 0.543,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920715",
@@ -6683,9 +7067,13 @@
    "neutral": false,
    "note": "",
    "margin": 5.7,
-   "home_chance": 0.674,
+   "home_chance": 0.675,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "away",
+   "cover_chance": 0.505,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921272",
@@ -6695,10 +7083,14 @@
    "away": "Army Black Knights",
    "neutral": false,
    "note": "",
-   "margin": -1.1,
-   "home_chance": 0.464,
+   "margin": -1.2,
+   "home_chance": 0.463,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 2.5,
+   "pick": "home",
+   "cover_chance": 0.521,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922229",
@@ -6711,7 +7103,11 @@
    "margin": 2.7,
    "home_chance": 0.585,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -3.5,
+   "pick": "away",
+   "cover_chance": 0.502,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922529",
@@ -6721,23 +7117,14 @@
    "away": "Indiana State Sycamores",
    "neutral": false,
    "note": "",
-   "margin": 13.9,
-   "home_chance": 0.866,
+   "margin": 14.0,
+   "home_chance": 0.868,
    "home_score": null,
-   "away_score": null
-  },
-  {
-   "id": "401925636",
-   "date": "2027-01-02",
-   "tip": "2027-01-02T22:00Z",
-   "home": "Coppin State Eagles",
-   "away": "Delaware State Hornets",
-   "neutral": false,
-   "note": "",
-   "margin": 6.2,
-   "home_chance": 0.691,
-   "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "home",
+   "cover_chance": 0.52,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925645",
@@ -6748,9 +7135,13 @@
    "neutral": false,
    "note": "",
    "margin": 10.7,
-   "home_chance": 0.803,
+   "home_chance": 0.804,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "away",
+   "cover_chance": 0.526,
+   "line_source": "DraftKings"
   },
   {
    "id": "401928364",
@@ -6761,9 +7152,13 @@
    "neutral": false,
    "note": "",
    "margin": -0.5,
-   "home_chance": 0.484,
+   "home_chance": 0.485,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -3.5,
+   "pick": "away",
+   "cover_chance": 0.556,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920824",
@@ -6776,7 +7171,11 @@
    "margin": 13.0,
    "home_chance": 0.849,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -11.5,
+   "pick": "home",
+   "cover_chance": 0.529,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925103",
@@ -6787,9 +7186,13 @@
    "neutral": false,
    "note": "",
    "margin": 2.6,
-   "home_chance": 0.582,
+   "home_chance": 0.583,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "home",
+   "cover_chance": 0.507,
+   "line_source": "DraftKings"
   },
   {
    "id": "401926122",
@@ -6799,10 +7202,14 @@
    "away": "Grambling Tigers",
    "neutral": false,
    "note": "",
-   "margin": 1.1,
-   "home_chance": 0.536,
+   "margin": 1.2,
+   "home_chance": 0.537,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 3.5,
+   "pick": "home",
+   "cover_chance": 0.563,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902305",
@@ -6813,9 +7220,13 @@
    "neutral": false,
    "note": "",
    "margin": 0.3,
-   "home_chance": 0.51,
+   "home_chance": 0.511,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.527,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902310",
@@ -6828,7 +7239,11 @@
    "margin": 3.7,
    "home_chance": 0.615,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "home",
+   "cover_chance": 0.527,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905607",
@@ -6839,9 +7254,13 @@
    "neutral": false,
    "note": "",
    "margin": 7.6,
-   "home_chance": 0.727,
+   "home_chance": 0.728,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.516,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913433",
@@ -6851,10 +7270,14 @@
    "away": "Northern Arizona Lumberjacks",
    "neutral": false,
    "note": "",
-   "margin": 0.3,
-   "home_chance": 0.509,
+   "margin": 0.2,
+   "home_chance": 0.508,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.529,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918101",
@@ -6865,9 +7288,13 @@
    "neutral": false,
    "note": "",
    "margin": 11.5,
-   "home_chance": 0.82,
+   "home_chance": 0.821,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -13.5,
+   "pick": "away",
+   "cover_chance": 0.532,
+   "line_source": "DraftKings"
   },
   {
    "id": "401918102",
@@ -6877,10 +7304,14 @@
    "away": "SMU Mustangs",
    "neutral": false,
    "note": "",
-   "margin": 11.8,
-   "home_chance": 0.826,
+   "margin": 11.9,
+   "home_chance": 0.829,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "away",
+   "cover_chance": 0.504,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920988",
@@ -6890,10 +7321,14 @@
    "away": "Nicholls Colonels",
    "neutral": false,
    "note": "",
-   "margin": 5.1,
-   "home_chance": 0.659,
+   "margin": 5.2,
+   "home_chance": 0.66,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "away",
+   "cover_chance": 0.507,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921894",
@@ -6903,10 +7338,14 @@
    "away": "UCLA Bruins",
    "neutral": false,
    "note": "",
-   "margin": -8.0,
-   "home_chance": 0.263,
+   "margin": -7.9,
+   "home_chance": 0.265,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 5.5,
+   "pick": "away",
+   "cover_chance": 0.534,
+   "line_source": "DraftKings"
   },
   {
    "id": "401927220",
@@ -6917,9 +7356,13 @@
    "neutral": false,
    "note": "",
    "margin": 2.7,
-   "home_chance": 0.585,
+   "home_chance": 0.586,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.569,
+   "line_source": "DraftKings"
   },
   {
    "id": "401905216",
@@ -6930,9 +7373,13 @@
    "neutral": false,
    "note": "",
    "margin": 12.3,
-   "home_chance": 0.836,
+   "home_chance": 0.837,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -11.5,
+   "pick": "home",
+   "cover_chance": 0.519,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917394",
@@ -6942,10 +7389,14 @@
    "away": "UC Irvine Anteaters",
    "neutral": false,
    "note": "",
-   "margin": -1.6,
+   "margin": -1.5,
    "home_chance": 0.451,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 2.5,
+   "pick": "home",
+   "cover_chance": 0.511,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917597",
@@ -6956,9 +7407,13 @@
    "neutral": false,
    "note": "",
    "margin": -3.8,
-   "home_chance": 0.381,
+   "home_chance": 0.38,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 7.5,
+   "pick": "home",
+   "cover_chance": 0.552,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917599",
@@ -6971,7 +7426,11 @@
    "margin": 7.5,
    "home_chance": 0.726,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.534,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917976",
@@ -6981,10 +7440,14 @@
    "away": "Jacksonville Dolphins",
    "neutral": false,
    "note": "",
-   "margin": 1.3,
-   "home_chance": 0.542,
+   "margin": 1.4,
+   "home_chance": 0.543,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -5.5,
+   "pick": "away",
+   "cover_chance": 0.555,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902309",
@@ -6994,10 +7457,14 @@
    "away": "Vanderbilt Commodores",
    "neutral": false,
    "note": "",
-   "margin": -3.9,
-   "home_chance": 0.378,
+   "margin": -3.8,
+   "home_chance": 0.381,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 2.5,
+   "pick": "away",
+   "cover_chance": 0.526,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911403",
@@ -7007,10 +7474,14 @@
    "away": "Grand Canyon Lopes",
    "neutral": false,
    "note": "",
-   "margin": -12.5,
-   "home_chance": 0.16,
+   "margin": -12.4,
+   "home_chance": 0.161,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 13.5,
+   "pick": "home",
+   "cover_chance": 0.524,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911537",
@@ -7020,10 +7491,14 @@
    "away": "New Mexico Lobos",
    "neutral": false,
    "note": "",
-   "margin": -8.4,
-   "home_chance": 0.252,
+   "margin": -8.3,
+   "home_chance": 0.255,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 11.5,
+   "pick": "home",
+   "cover_chance": 0.551,
+   "line_source": "DraftKings"
   },
   {
    "id": "401913435",
@@ -7033,10 +7508,14 @@
    "away": "Northern Colorado Bears",
    "neutral": false,
    "note": "",
-   "margin": 12.7,
-   "home_chance": 0.844,
+   "margin": 12.8,
+   "home_chance": 0.845,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -13.5,
+   "pick": "away",
+   "cover_chance": 0.51,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917393",
@@ -7049,7 +7528,11 @@
    "margin": 0.9,
    "home_chance": 0.528,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.535,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917598",
@@ -7060,9 +7543,13 @@
    "neutral": false,
    "note": "",
    "margin": 0.4,
-   "home_chance": 0.513,
+   "home_chance": 0.514,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 5.5,
+   "pick": "home",
+   "cover_chance": 0.591,
+   "line_source": "DraftKings"
   },
   {
    "id": "401921836",
@@ -7073,9 +7560,13 @@
    "neutral": false,
    "note": "",
    "margin": -14.7,
-   "home_chance": 0.12,
+   "home_chance": 0.121,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 13.5,
+   "pick": "away",
+   "cover_chance": 0.526,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922217",
@@ -7086,9 +7577,13 @@
    "neutral": false,
    "note": "",
    "margin": -0.9,
-   "home_chance": 0.471,
+   "home_chance": 0.472,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -2.5,
+   "pick": "away",
+   "cover_chance": 0.542,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922771",
@@ -7098,10 +7593,14 @@
    "away": "Colorado Buffaloes",
    "neutral": false,
    "note": "",
-   "margin": 12.3,
-   "home_chance": 0.837,
+   "margin": 12.4,
+   "home_chance": 0.838,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -12.5,
+   "pick": "home",
+   "cover_chance": 0.505,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922773",
@@ -7112,9 +7611,13 @@
    "neutral": false,
    "note": "",
    "margin": 14.6,
-   "home_chance": 0.877,
+   "home_chance": 0.878,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -13.5,
+   "pick": "home",
+   "cover_chance": 0.509,
+   "line_source": "DraftKings"
   },
   {
    "id": "401924917",
@@ -7125,9 +7628,13 @@
    "neutral": false,
    "note": "",
    "margin": 13.5,
-   "home_chance": 0.859,
+   "home_chance": 0.858,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -16.5,
+   "pick": "away",
+   "cover_chance": 0.543,
+   "line_source": "DraftKings"
   },
   {
    "id": "401925020",
@@ -7138,9 +7645,13 @@
    "neutral": false,
    "note": "",
    "margin": 7.1,
-   "home_chance": 0.714,
+   "home_chance": 0.715,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -9.5,
+   "pick": "away",
+   "cover_chance": 0.526,
+   "line_source": "DraftKings"
   },
   {
    "id": "401911438",
@@ -7150,10 +7661,14 @@
    "away": "Nevada Wolf Pack",
    "neutral": false,
    "note": "",
-   "margin": 1.2,
-   "home_chance": 0.539,
+   "margin": 1.3,
+   "home_chance": 0.541,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "home",
+   "cover_chance": 0.55,
+   "line_source": "DraftKings"
   },
   {
    "id": "401902307",
@@ -7164,9 +7679,30 @@
    "neutral": false,
    "note": "",
    "margin": 3.2,
-   "home_chance": 0.601,
+   "home_chance": 0.602,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -4.5,
+   "pick": "away",
+   "cover_chance": 0.525,
+   "line_source": "DraftKings"
+  },
+  {
+   "id": "401918106",
+   "date": "2027-01-02",
+   "tip": "2027-01-03T01:30Z",
+   "home": "Wake Forest Demon Deacons",
+   "away": "Virginia Tech Hokies",
+   "neutral": false,
+   "note": "",
+   "margin": 3.5,
+   "home_chance": 0.611,
+   "home_score": null,
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "home",
+   "cover_chance": 0.525,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917396",
@@ -7176,10 +7712,14 @@
    "away": "UC San Diego Tritons",
    "neutral": false,
    "note": "",
-   "margin": 3.8,
-   "home_chance": 0.619,
+   "margin": 3.9,
+   "home_chance": 0.623,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 2.5,
+   "pick": "home",
+   "cover_chance": 0.594,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917392",
@@ -7192,7 +7732,11 @@
    "margin": -2.0,
    "home_chance": 0.436,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -1.5,
+   "pick": "away",
+   "cover_chance": 0.543,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917595",
@@ -7205,7 +7749,11 @@
    "margin": 12.7,
    "home_chance": 0.844,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -13.5,
+   "pick": "away",
+   "cover_chance": 0.515,
+   "line_source": "DraftKings"
   },
   {
    "id": "401917596",
@@ -7216,9 +7764,13 @@
    "neutral": false,
    "note": "",
    "margin": 13.1,
-   "home_chance": 0.851,
+   "home_chance": 0.852,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": -11.5,
+   "pick": "home",
+   "cover_chance": 0.519,
+   "line_source": "DraftKings"
   },
   {
    "id": "401922770",
@@ -7228,10 +7780,14 @@
    "away": "BYU Cougars",
    "neutral": false,
    "note": "",
-   "margin": -4.7,
-   "home_chance": 0.353,
+   "margin": -4.6,
+   "home_chance": 0.357,
    "home_score": null,
-   "away_score": null
+   "away_score": null,
+   "spread": 1.5,
+   "pick": "away",
+   "cover_chance": 0.54,
+   "line_source": "DraftKings"
   },
   {
    "id": "401920588",
@@ -7241,8 +7797,8 @@
    "away": "Villanova Wildcats",
    "neutral": false,
    "note": "",
-   "margin": -0.6,
-   "home_chance": 0.482,
+   "margin": -0.5,
+   "home_chance": 0.483,
    "home_score": null,
    "away_score": null
   },
@@ -7267,8 +7823,8 @@
    "away": "Fairfield Stags",
    "neutral": false,
    "note": "",
-   "margin": 4.5,
-   "home_chance": 0.641,
+   "margin": 3.7,
+   "home_chance": 0.617,
    "home_score": null,
    "away_score": null
   },
@@ -7280,8 +7836,8 @@
    "away": "Quinnipiac Bobcats",
    "neutral": false,
    "note": "",
-   "margin": 9.6,
-   "home_chance": 0.778,
+   "margin": 10.0,
+   "home_chance": 0.788,
    "home_score": null,
    "away_score": null
   },
@@ -7293,8 +7849,8 @@
    "away": "Memphis Tigers",
    "neutral": false,
    "note": "",
-   "margin": 2.4,
-   "home_chance": 0.576,
+   "margin": 2.5,
+   "home_chance": 0.578,
    "home_score": null,
    "away_score": null
   },
@@ -7320,7 +7876,7 @@
    "neutral": false,
    "note": "",
    "margin": 18.3,
-   "home_chance": 0.927,
+   "home_chance": 0.928,
    "home_score": null,
    "away_score": null
   },
@@ -7332,8 +7888,8 @@
    "away": "Cleveland State Vikings",
    "neutral": false,
    "note": "",
-   "margin": 9.3,
-   "home_chance": 0.771,
+   "margin": 9.4,
+   "home_chance": 0.772,
    "home_score": null,
    "away_score": null
   },
@@ -7345,8 +7901,8 @@
    "away": "Canisius Golden Griffins",
    "neutral": false,
    "note": "",
-   "margin": 11.6,
-   "home_chance": 0.822,
+   "margin": 13.1,
+   "home_chance": 0.853,
    "home_score": null,
    "away_score": null
   },
@@ -7358,8 +7914,8 @@
    "away": "UConn Huskies",
    "neutral": false,
    "note": "",
-   "margin": -2.7,
-   "home_chance": 0.416,
+   "margin": -2.5,
+   "home_chance": 0.42,
    "home_score": null,
    "away_score": null
   },
@@ -7372,7 +7928,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.4,
-   "home_chance": 0.487,
+   "home_chance": 0.488,
    "home_score": null,
    "away_score": null
   },
@@ -7384,8 +7940,8 @@
    "away": "South Carolina Upstate Spartans",
    "neutral": false,
    "note": "",
-   "margin": 23.3,
-   "home_chance": 0.968,
+   "margin": 22.9,
+   "home_chance": 0.966,
    "home_score": null,
    "away_score": null
   },
@@ -7397,8 +7953,8 @@
    "away": "Winthrop Eagles",
    "neutral": false,
    "note": "",
-   "margin": 1.7,
-   "home_chance": 0.555,
+   "margin": 1.0,
+   "home_chance": 0.532,
    "home_score": null,
    "away_score": null
   },
@@ -7410,8 +7966,8 @@
    "away": "Niagara Purple Eagles",
    "neutral": false,
    "note": "",
-   "margin": 7.9,
-   "home_chance": 0.735,
+   "margin": 9.5,
+   "home_chance": 0.775,
    "home_score": null,
    "away_score": null
   },
@@ -7423,8 +7979,8 @@
    "away": "Rider Broncs",
    "neutral": false,
    "note": "",
-   "margin": 9.5,
-   "home_chance": 0.775,
+   "margin": 10.6,
+   "home_chance": 0.802,
    "home_score": null,
    "away_score": null
   },
@@ -7437,7 +7993,7 @@
    "neutral": false,
    "note": "",
    "margin": 13.1,
-   "home_chance": 0.852,
+   "home_chance": 0.851,
    "home_score": null,
    "away_score": null
   },
@@ -7449,8 +8005,8 @@
    "away": "Milwaukee Panthers",
    "neutral": false,
    "note": "",
-   "margin": 3.2,
-   "home_chance": 0.6,
+   "margin": 3.3,
+   "home_chance": 0.602,
    "home_score": null,
    "away_score": null
   },
@@ -7463,7 +8019,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.7,
-   "home_chance": 0.615,
+   "home_chance": 0.616,
    "home_score": null,
    "away_score": null
   },
@@ -7475,8 +8031,8 @@
    "away": "Presbyterian Blue Hose",
    "neutral": false,
    "note": "",
-   "margin": 3.4,
-   "home_chance": 0.606,
+   "margin": 3.2,
+   "home_chance": 0.602,
    "home_score": null,
    "away_score": null
   },
@@ -7489,7 +8045,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.1,
-   "home_chance": 0.464,
+   "home_chance": 0.465,
    "home_score": null,
    "away_score": null
   },
@@ -7501,8 +8057,8 @@
    "away": "Charleston Southern Buccaneers",
    "neutral": false,
    "note": "",
-   "margin": 4.4,
-   "home_chance": 0.636,
+   "margin": 4.2,
+   "home_chance": 0.631,
    "home_score": null,
    "away_score": null
   },
@@ -7515,7 +8071,7 @@
    "neutral": false,
    "note": "",
    "margin": -2.0,
-   "home_chance": 0.437,
+   "home_chance": 0.438,
    "home_score": null,
    "away_score": null
   },
@@ -7541,7 +8097,7 @@
    "neutral": false,
    "note": "",
    "margin": 2.2,
-   "home_chance": 0.569,
+   "home_chance": 0.571,
    "home_score": null,
    "away_score": null
   },
@@ -7553,8 +8109,8 @@
    "away": "Minnesota Golden Gophers",
    "neutral": false,
    "note": "",
-   "margin": -8.6,
-   "home_chance": 0.247,
+   "margin": -8.5,
+   "home_chance": 0.248,
    "home_score": null,
    "away_score": null
   },
@@ -7566,8 +8122,8 @@
    "away": "Pennsylvania Quakers",
    "neutral": false,
    "note": "",
-   "margin": 3.1,
-   "home_chance": 0.598,
+   "margin": 3.2,
+   "home_chance": 0.6,
    "home_score": null,
    "away_score": null
   },
@@ -7579,8 +8135,8 @@
    "away": "Harvard Crimson",
    "neutral": false,
    "note": "",
-   "margin": 4.8,
-   "home_chance": 0.647,
+   "margin": 4.9,
+   "home_chance": 0.651,
    "home_score": null,
    "away_score": null
   },
@@ -7592,8 +8148,8 @@
    "away": "Brown Bears",
    "neutral": false,
    "note": "",
-   "margin": 8.4,
-   "home_chance": 0.749,
+   "margin": 8.5,
+   "home_chance": 0.751,
    "home_score": null,
    "away_score": null
   },
@@ -7605,8 +8161,8 @@
    "away": "Wagner Seahawks",
    "neutral": false,
    "note": "",
-   "margin": 4.7,
-   "home_chance": 0.647,
+   "margin": 4.9,
+   "home_chance": 0.651,
    "home_score": null,
    "away_score": null
   },
@@ -7619,7 +8175,7 @@
    "neutral": false,
    "note": "",
    "margin": 2.9,
-   "home_chance": 0.591,
+   "home_chance": 0.593,
    "home_score": null,
    "away_score": null
   },
@@ -7631,8 +8187,8 @@
    "away": "Mercyhurst Lakers",
    "neutral": false,
    "note": "",
-   "margin": 1.9,
-   "home_chance": 0.561,
+   "margin": 2.0,
+   "home_chance": 0.564,
    "home_score": null,
    "away_score": null
   },
@@ -7658,7 +8214,7 @@
    "neutral": false,
    "note": "",
    "margin": 11.9,
-   "home_chance": 0.828,
+   "home_chance": 0.829,
    "home_score": null,
    "away_score": null
   },
@@ -7670,8 +8226,8 @@
    "away": "UT Rio Grande Valley Vaqueros",
    "neutral": false,
    "note": "",
-   "margin": -3.5,
-   "home_chance": 0.392,
+   "margin": -3.4,
+   "home_chance": 0.393,
    "home_score": null,
    "away_score": null
   },
@@ -7683,8 +8239,8 @@
    "away": "Arkansas-Pine Bluff Golden Lions",
    "neutral": false,
    "note": "",
-   "margin": 2.6,
-   "home_chance": 0.583,
+   "margin": 2.7,
+   "home_chance": 0.584,
    "home_score": null,
    "away_score": null
   },
@@ -7696,8 +8252,8 @@
    "away": "LSU New Orleans Privateers",
    "neutral": false,
    "note": "",
-   "margin": 5.7,
-   "home_chance": 0.676,
+   "margin": 5.8,
+   "home_chance": 0.677,
    "home_score": null,
    "away_score": null
   },
@@ -7709,7 +8265,7 @@
    "away": "Murray State Racers",
    "neutral": false,
    "note": "",
-   "margin": -17.8,
+   "margin": -17.7,
    "home_chance": 0.079,
    "home_score": null,
    "away_score": null
@@ -7722,8 +8278,8 @@
    "away": "Northwestern State Demons",
    "neutral": false,
    "note": "",
-   "margin": -4.6,
-   "home_chance": 0.358,
+   "margin": -4.5,
+   "home_chance": 0.359,
    "home_score": null,
    "away_score": null
   },
@@ -7735,8 +8291,8 @@
    "away": "Houston Christian Huskies",
    "neutral": false,
    "note": "",
-   "margin": 3.8,
-   "home_chance": 0.62,
+   "margin": 3.9,
+   "home_chance": 0.621,
    "home_score": null,
    "away_score": null
   },
@@ -7748,8 +8304,8 @@
    "away": "Southern Jaguars",
    "neutral": false,
    "note": "",
-   "margin": 2.4,
-   "home_chance": 0.577,
+   "margin": 2.5,
+   "home_chance": 0.578,
    "home_score": null,
    "away_score": null
   },
@@ -7761,8 +8317,8 @@
    "away": "Mississippi Valley State Delta Devils",
    "neutral": false,
    "note": "",
-   "margin": 6.3,
-   "home_chance": 0.692,
+   "margin": 6.4,
+   "home_chance": 0.694,
    "home_score": null,
    "away_score": null
   },
@@ -7775,7 +8331,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.8,
-   "home_chance": 0.443,
+   "home_chance": 0.444,
    "home_score": null,
    "away_score": null
   },
@@ -7788,7 +8344,7 @@
    "neutral": false,
    "note": "",
    "margin": 6.0,
-   "home_chance": 0.684,
+   "home_chance": 0.685,
    "home_score": null,
    "away_score": null
   },
@@ -7800,8 +8356,8 @@
    "away": "UCLA Bruins",
    "neutral": false,
    "note": "",
-   "margin": -3.7,
-   "home_chance": 0.383,
+   "margin": -3.6,
+   "home_chance": 0.386,
    "home_score": null,
    "away_score": null
   },
@@ -7826,8 +8382,8 @@
    "away": "Massachusetts Minutemen",
    "neutral": false,
    "note": "",
-   "margin": 2.6,
-   "home_chance": 0.581,
+   "margin": 2.5,
+   "home_chance": 0.58,
    "home_score": null,
    "away_score": null
   },
@@ -7853,7 +8409,7 @@
    "neutral": false,
    "note": "",
    "margin": 7.6,
-   "home_chance": 0.727,
+   "home_chance": 0.728,
    "home_score": null,
    "away_score": null
   },
@@ -7866,7 +8422,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.3,
-   "home_chance": 0.49,
+   "home_chance": 0.491,
    "home_score": null,
    "away_score": null
   },
@@ -7879,7 +8435,7 @@
    "neutral": false,
    "note": "",
    "margin": -4.2,
-   "home_chance": 0.369,
+   "home_chance": 0.37,
    "home_score": null,
    "away_score": null
   },
@@ -7904,8 +8460,8 @@
    "away": "Kent State Golden Flashes",
    "neutral": false,
    "note": "",
-   "margin": -4.7,
-   "home_chance": 0.355,
+   "margin": -4.6,
+   "home_chance": 0.356,
    "home_score": null,
    "away_score": null
   },
@@ -7918,7 +8474,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.5,
-   "home_chance": 0.452,
+   "home_chance": 0.454,
    "home_score": null,
    "away_score": null
   },
@@ -7943,8 +8499,8 @@
    "away": "Bowling Green Falcons",
    "neutral": false,
    "note": "",
-   "margin": -3.2,
-   "home_chance": 0.4,
+   "margin": -3.1,
+   "home_chance": 0.403,
    "home_score": null,
    "away_score": null
   },
@@ -7957,7 +8513,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.4,
-   "home_chance": 0.608,
+   "home_chance": 0.606,
    "home_score": null,
    "away_score": null
   },
@@ -7969,7 +8525,7 @@
    "away": "Miami Hurricanes",
    "neutral": false,
    "note": "",
-   "margin": -17.0,
+   "margin": -16.9,
    "home_chance": 0.088,
    "home_score": null,
    "away_score": null
@@ -7983,7 +8539,7 @@
    "neutral": false,
    "note": "",
    "margin": -6.4,
-   "home_chance": 0.305,
+   "home_chance": 0.304,
    "home_score": null,
    "away_score": null
   },
@@ -7996,7 +8552,7 @@
    "neutral": false,
    "note": "",
    "margin": 8.9,
-   "home_chance": 0.76,
+   "home_chance": 0.761,
    "home_score": null,
    "away_score": null
   },
@@ -8009,7 +8565,7 @@
    "neutral": false,
    "note": "",
    "margin": 5.8,
-   "home_chance": 0.678,
+   "home_chance": 0.679,
    "home_score": null,
    "away_score": null
   },
@@ -8021,8 +8577,8 @@
    "away": "Southern Illinois Salukis",
    "neutral": false,
    "note": "",
-   "margin": 3.3,
-   "home_chance": 0.604,
+   "margin": 2.8,
+   "home_chance": 0.59,
    "home_score": null,
    "away_score": null
   },
@@ -8034,8 +8590,8 @@
    "away": "Valparaiso Beacons",
    "neutral": false,
    "note": "",
-   "margin": 0.7,
-   "home_chance": 0.521,
+   "margin": 0.8,
+   "home_chance": 0.524,
    "home_score": null,
    "away_score": null
   },
@@ -8047,8 +8603,8 @@
    "away": "Cornell Big Red",
    "neutral": false,
    "note": "",
-   "margin": 7.1,
-   "home_chance": 0.714,
+   "margin": 7.2,
+   "home_chance": 0.716,
    "home_score": null,
    "away_score": null
   },
@@ -8060,8 +8616,8 @@
    "away": "Belmont Bruins",
    "neutral": false,
    "note": "",
-   "margin": 2.8,
-   "home_chance": 0.588,
+   "margin": 2.3,
+   "home_chance": 0.573,
    "home_score": null,
    "away_score": null
   },
@@ -8074,7 +8630,7 @@
    "neutral": false,
    "note": "",
    "margin": 8.1,
-   "home_chance": 0.741,
+   "home_chance": 0.74,
    "home_score": null,
    "away_score": null
   },
@@ -8086,8 +8642,8 @@
    "away": "USC Trojans",
    "neutral": false,
    "note": "",
-   "margin": -5.3,
-   "home_chance": 0.336,
+   "margin": -5.2,
+   "home_chance": 0.34,
    "home_score": null,
    "away_score": null
   },
@@ -8100,7 +8656,7 @@
    "neutral": false,
    "note": "",
    "margin": 7.2,
-   "home_chance": 0.717,
+   "home_chance": 0.718,
    "home_score": null,
    "away_score": null
   },
@@ -8113,7 +8669,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.5,
-   "home_chance": 0.451,
+   "home_chance": 0.453,
    "home_score": null,
    "away_score": null
   },
@@ -8139,7 +8695,7 @@
    "neutral": false,
    "note": "",
    "margin": -2.9,
-   "home_chance": 0.409,
+   "home_chance": 0.41,
    "home_score": null,
    "away_score": null
   },
@@ -8178,7 +8734,7 @@
    "neutral": false,
    "note": "",
    "margin": -5.3,
-   "home_chance": 0.335,
+   "home_chance": 0.336,
    "home_score": null,
    "away_score": null
   },
@@ -8191,7 +8747,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.7,
-   "home_chance": 0.616,
+   "home_chance": 0.617,
    "home_score": null,
    "away_score": null
   },
@@ -8204,7 +8760,7 @@
    "neutral": false,
    "note": "",
    "margin": 5.4,
-   "home_chance": 0.666,
+   "home_chance": 0.668,
    "home_score": null,
    "away_score": null
   },
@@ -8216,8 +8772,8 @@
    "away": "Purdue Boilermakers",
    "neutral": false,
    "note": "",
-   "margin": 18.3,
-   "home_chance": 0.928,
+   "margin": 18.4,
+   "home_chance": 0.929,
    "home_score": null,
    "away_score": null
   },
@@ -8229,8 +8785,8 @@
    "away": "Indiana State Sycamores",
    "neutral": false,
    "note": "",
-   "margin": 3.0,
-   "home_chance": 0.595,
+   "margin": 3.1,
+   "home_chance": 0.597,
    "home_score": null,
    "away_score": null
   },
@@ -8242,8 +8798,8 @@
    "away": "Nevada Wolf Pack",
    "neutral": false,
    "note": "",
-   "margin": 4.3,
-   "home_chance": 0.633,
+   "margin": 4.2,
+   "home_chance": 0.631,
    "home_score": null,
    "away_score": null
   },
@@ -8255,8 +8811,8 @@
    "away": "UNLV Rebels",
    "neutral": false,
    "note": "",
-   "margin": 12.3,
-   "home_chance": 0.837,
+   "margin": 12.4,
+   "home_chance": 0.838,
    "home_score": null,
    "away_score": null
   },
@@ -8268,8 +8824,8 @@
    "away": "Iowa State Cyclones",
    "neutral": false,
    "note": "",
-   "margin": -6.2,
-   "home_chance": 0.311,
+   "margin": -6.1,
+   "home_chance": 0.313,
    "home_score": null,
    "away_score": null
   },
@@ -8281,8 +8837,8 @@
    "away": "Gardner-Webb Runnin' Bulldogs",
    "neutral": false,
    "note": "",
-   "margin": 10.3,
-   "home_chance": 0.793,
+   "margin": 11.2,
+   "home_chance": 0.814,
    "home_score": null,
    "away_score": null
   },
@@ -8295,7 +8851,7 @@
    "neutral": false,
    "note": "",
    "margin": 4.3,
-   "home_chance": 0.634,
+   "home_chance": 0.635,
    "home_score": null,
    "away_score": null
   },
@@ -8307,8 +8863,8 @@
    "away": "Creighton Bluejays",
    "neutral": false,
    "note": "",
-   "margin": 1.2,
-   "home_chance": 0.538,
+   "margin": 1.3,
+   "home_chance": 0.54,
    "home_score": null,
    "away_score": null
   },
@@ -8321,7 +8877,7 @@
    "neutral": false,
    "note": "",
    "margin": 13.6,
-   "home_chance": 0.86,
+   "home_chance": 0.861,
    "home_score": null,
    "away_score": null
   },
@@ -8347,7 +8903,7 @@
    "neutral": false,
    "note": "",
    "margin": 5.4,
-   "home_chance": 0.665,
+   "home_chance": 0.666,
    "home_score": null,
    "away_score": null
   },
@@ -8359,8 +8915,8 @@
    "away": "Samford Bulldogs",
    "neutral": false,
    "note": "",
-   "margin": 8.9,
-   "home_chance": 0.761,
+   "margin": 9.0,
+   "home_chance": 0.762,
    "home_score": null,
    "away_score": null
   },
@@ -8373,7 +8929,7 @@
    "neutral": false,
    "note": "",
    "margin": 5.7,
-   "home_chance": 0.675,
+   "home_chance": 0.676,
    "home_score": null,
    "away_score": null
   },
@@ -8386,7 +8942,7 @@
    "neutral": false,
    "note": "",
    "margin": 11.8,
-   "home_chance": 0.825,
+   "home_chance": 0.826,
    "home_score": null,
    "away_score": null
   },
@@ -8398,8 +8954,8 @@
    "away": "Northwestern Wildcats",
    "neutral": false,
    "note": "",
-   "margin": 15.9,
-   "home_chance": 0.897,
+   "margin": 16.0,
+   "home_chance": 0.898,
    "home_score": null,
    "away_score": null
   },
@@ -8411,8 +8967,8 @@
    "away": "Longwood Lancers",
    "neutral": false,
    "note": "",
-   "margin": 1.3,
-   "home_chance": 0.541,
+   "margin": 2.1,
+   "home_chance": 0.567,
    "home_score": null,
    "away_score": null
   },
@@ -8424,8 +8980,8 @@
    "away": "Radford Highlanders",
    "neutral": false,
    "note": "",
-   "margin": -4.0,
-   "home_chance": 0.376,
+   "margin": -3.8,
+   "home_chance": 0.381,
    "home_score": null,
    "away_score": null
   },
@@ -8438,7 +8994,7 @@
    "neutral": false,
    "note": "",
    "margin": 5.3,
-   "home_chance": 0.664,
+   "home_chance": 0.663,
    "home_score": null,
    "away_score": null
   },
@@ -8451,7 +9007,7 @@
    "neutral": false,
    "note": "",
    "margin": 13.7,
-   "home_chance": 0.862,
+   "home_chance": 0.863,
    "home_score": null,
    "away_score": null
   },
@@ -8463,8 +9019,8 @@
    "away": "North Alabama Lions",
    "neutral": false,
    "note": "",
-   "margin": 4.3,
-   "home_chance": 0.634,
+   "margin": 4.4,
+   "home_chance": 0.636,
    "home_score": null,
    "away_score": null
   },
@@ -8477,7 +9033,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.2,
-   "home_chance": 0.493,
+   "home_chance": 0.494,
    "home_score": null,
    "away_score": null
   },
@@ -8490,7 +9046,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.4,
-   "home_chance": 0.456,
+   "home_chance": 0.457,
    "home_score": null,
    "away_score": null
   },
@@ -8502,8 +9058,8 @@
    "away": "Pittsburgh Panthers",
    "neutral": false,
    "note": "",
-   "margin": 4.4,
-   "home_chance": 0.637,
+   "margin": 4.5,
+   "home_chance": 0.64,
    "home_score": null,
    "away_score": null
   },
@@ -8516,7 +9072,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.0,
-   "home_chance": 0.593,
+   "home_chance": 0.594,
    "home_score": null,
    "away_score": null
   },
@@ -8528,8 +9084,8 @@
    "away": "IU Indianapolis Jaguars",
    "neutral": false,
    "note": "",
-   "margin": 13.2,
-   "home_chance": 0.854,
+   "margin": 13.3,
+   "home_chance": 0.855,
    "home_score": null,
    "away_score": null
   },
@@ -8555,7 +9111,7 @@
    "neutral": false,
    "note": "",
    "margin": 15.7,
-   "home_chance": 0.894,
+   "home_chance": 0.895,
    "home_score": null,
    "away_score": null
   },
@@ -8568,7 +9124,7 @@
    "neutral": false,
    "note": "",
    "margin": 4.1,
-   "home_chance": 0.627,
+   "home_chance": 0.629,
    "home_score": null,
    "away_score": null
   },
@@ -8581,7 +9137,7 @@
    "neutral": false,
    "note": "",
    "margin": 6.1,
-   "home_chance": 0.686,
+   "home_chance": 0.688,
    "home_score": null,
    "away_score": null
   },
@@ -8594,7 +9150,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.8,
-   "home_chance": 0.474,
+   "home_chance": 0.476,
    "home_score": null,
    "away_score": null
   },
@@ -8606,8 +9162,8 @@
    "away": "Loyola Maryland Greyhounds",
    "neutral": false,
    "note": "",
-   "margin": 10.1,
-   "home_chance": 0.79,
+   "margin": 10.2,
+   "home_chance": 0.791,
    "home_score": null,
    "away_score": null
   },
@@ -8619,8 +9175,8 @@
    "away": "High Point Panthers",
    "neutral": false,
    "note": "",
-   "margin": -8.6,
-   "home_chance": 0.248,
+   "margin": -8.7,
+   "home_chance": 0.243,
    "home_score": null,
    "away_score": null
   },
@@ -8633,7 +9189,7 @@
    "neutral": false,
    "note": "",
    "margin": 7.7,
-   "home_chance": 0.729,
+   "home_chance": 0.73,
    "home_score": null,
    "away_score": null
   },
@@ -8645,8 +9201,8 @@
    "away": "George Washington Revolutionaries",
    "neutral": false,
    "note": "",
-   "margin": -12.1,
-   "home_chance": 0.169,
+   "margin": -11.9,
+   "home_chance": 0.171,
    "home_score": null,
    "away_score": null
   },
@@ -8658,8 +9214,8 @@
    "away": "Loyola Chicago Ramblers",
    "neutral": false,
    "note": "",
-   "margin": 4.6,
-   "home_chance": 0.643,
+   "margin": 4.7,
+   "home_chance": 0.645,
    "home_score": null,
    "away_score": null
   },
@@ -8671,8 +9227,8 @@
    "away": "Rhode Island Rams",
    "neutral": false,
    "note": "",
-   "margin": -3.2,
-   "home_chance": 0.398,
+   "margin": -3.3,
+   "home_chance": 0.397,
    "home_score": null,
    "away_score": null
   },
@@ -8685,7 +9241,7 @@
    "neutral": false,
    "note": "",
    "margin": 2.9,
-   "home_chance": 0.59,
+   "home_chance": 0.591,
    "home_score": null,
    "away_score": null
   },
@@ -8698,7 +9254,7 @@
    "neutral": false,
    "note": "",
    "margin": 4.2,
-   "home_chance": 0.63,
+   "home_chance": 0.631,
    "home_score": null,
    "away_score": null
   },
@@ -8711,7 +9267,7 @@
    "neutral": false,
    "note": "",
    "margin": -5.3,
-   "home_chance": 0.336,
+   "home_chance": 0.337,
    "home_score": null,
    "away_score": null
   },
@@ -8724,7 +9280,7 @@
    "neutral": false,
    "note": "",
    "margin": 7.0,
-   "home_chance": 0.712,
+   "home_chance": 0.713,
    "home_score": null,
    "away_score": null
   },
@@ -8736,8 +9292,8 @@
    "away": "Saint Louis Billikens",
    "neutral": false,
    "note": "",
-   "margin": -3.6,
-   "home_chance": 0.388,
+   "margin": -3.5,
+   "home_chance": 0.389,
    "home_score": null,
    "away_score": null
   },
@@ -8750,7 +9306,7 @@
    "neutral": false,
    "note": "",
    "margin": 6.8,
-   "home_chance": 0.706,
+   "home_chance": 0.707,
    "home_score": null,
    "away_score": null
   },
@@ -8763,7 +9319,7 @@
    "neutral": false,
    "note": "",
    "margin": 15.4,
-   "home_chance": 0.89,
+   "home_chance": 0.891,
    "home_score": null,
    "away_score": null
   },
@@ -8788,8 +9344,8 @@
    "away": "Eastern Kentucky Colonels",
    "neutral": false,
    "note": "",
-   "margin": 2.7,
-   "home_chance": 0.587,
+   "margin": 2.8,
+   "home_chance": 0.588,
    "home_score": null,
    "away_score": null
   },
@@ -8814,8 +9370,8 @@
    "away": "Penn State Nittany Lions",
    "neutral": false,
    "note": "",
-   "margin": 12.0,
-   "home_chance": 0.831,
+   "margin": 12.1,
+   "home_chance": 0.833,
    "home_score": null,
    "away_score": null
   },
@@ -8828,7 +9384,7 @@
    "neutral": false,
    "note": "",
    "margin": 15.8,
-   "home_chance": 0.896,
+   "home_chance": 0.897,
    "home_score": null,
    "away_score": null
   },
@@ -8841,7 +9397,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.5,
-   "home_chance": 0.453,
+   "home_chance": 0.454,
    "home_score": null,
    "away_score": null
   },
@@ -8853,8 +9409,8 @@
    "away": "Saint Mary's Gaels",
    "neutral": false,
    "note": "",
-   "margin": -9.5,
-   "home_chance": 0.226,
+   "margin": -9.4,
+   "home_chance": 0.228,
    "home_score": null,
    "away_score": null
   },
@@ -8867,7 +9423,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.1,
-   "home_chance": 0.496,
+   "home_chance": 0.497,
    "home_score": null,
    "away_score": null
   },
@@ -8880,7 +9436,7 @@
    "neutral": false,
    "note": "",
    "margin": -10.4,
-   "home_chance": 0.203,
+   "home_chance": 0.204,
    "home_score": null,
    "away_score": null
   },
@@ -8905,7 +9461,7 @@
    "away": "Gonzaga Bulldogs",
    "neutral": false,
    "note": "",
-   "margin": -15.8,
+   "margin": -15.7,
    "home_chance": 0.105,
    "home_score": null,
    "away_score": null
@@ -8918,8 +9474,8 @@
    "away": "Pepperdine Waves",
    "neutral": false,
    "note": "",
-   "margin": 11.0,
-   "home_chance": 0.81,
+   "margin": 11.1,
+   "home_chance": 0.811,
    "home_score": null,
    "away_score": null
   },
@@ -8931,8 +9487,8 @@
    "away": "Pacific Tigers",
    "neutral": false,
    "note": "",
-   "margin": -0.8,
-   "home_chance": 0.474,
+   "margin": -0.7,
+   "home_chance": 0.478,
    "home_score": null,
    "away_score": null
   },
@@ -8945,7 +9501,7 @@
    "neutral": false,
    "note": "",
    "margin": 0.4,
-   "home_chance": 0.513,
+   "home_chance": 0.514,
    "home_score": null,
    "away_score": null
   },
@@ -8957,8 +9513,8 @@
    "away": "Boise State Broncos",
    "neutral": false,
    "note": "",
-   "margin": 16.3,
-   "home_chance": 0.902,
+   "margin": 14.6,
+   "home_chance": 0.878,
    "home_score": null,
    "away_score": null
   },
@@ -8984,7 +9540,7 @@
    "neutral": false,
    "note": "",
    "margin": -9.5,
-   "home_chance": 0.224,
+   "home_chance": 0.225,
    "home_score": null,
    "away_score": null
   },
@@ -8996,8 +9552,8 @@
    "away": "Cincinnati Bearcats",
    "neutral": false,
    "note": "",
-   "margin": 6.7,
-   "home_chance": 0.703,
+   "margin": 6.6,
+   "home_chance": 0.699,
    "home_score": null,
    "away_score": null
   },
@@ -9023,7 +9579,7 @@
    "neutral": false,
    "note": "",
    "margin": -1.9,
-   "home_chance": 0.439,
+   "home_chance": 0.44,
    "home_score": null,
    "away_score": null
   },
@@ -9035,8 +9591,8 @@
    "away": "NJIT Highlanders",
    "neutral": false,
    "note": "",
-   "margin": 5.1,
-   "home_chance": 0.657,
+   "margin": 5.0,
+   "home_chance": 0.655,
    "home_score": null,
    "away_score": null
   },
@@ -9048,8 +9604,8 @@
    "away": "UMBC Retrievers",
    "neutral": false,
    "note": "",
-   "margin": 6.7,
-   "home_chance": 0.704,
+   "margin": 6.8,
+   "home_chance": 0.705,
    "home_score": null,
    "away_score": null
   },
@@ -9061,8 +9617,8 @@
    "away": "Bryant Bulldogs",
    "neutral": false,
    "note": "",
-   "margin": -0.9,
-   "home_chance": 0.471,
+   "margin": -1.0,
+   "home_chance": 0.468,
    "home_score": null,
    "away_score": null
   },
@@ -9074,8 +9630,8 @@
    "away": "Hofstra Pride",
    "neutral": false,
    "note": "",
-   "margin": 3.7,
-   "home_chance": 0.617,
+   "margin": 3.8,
+   "home_chance": 0.618,
    "home_score": null,
    "away_score": null
   },
@@ -9088,7 +9644,7 @@
    "neutral": false,
    "note": "",
    "margin": 0.3,
-   "home_chance": 0.508,
+   "home_chance": 0.509,
    "home_score": null,
    "away_score": null
   },
@@ -9113,8 +9669,8 @@
    "away": "Elon Phoenix",
    "neutral": false,
    "note": "",
-   "margin": 6.6,
-   "home_chance": 0.701,
+   "margin": 6.7,
+   "home_chance": 0.702,
    "home_score": null,
    "away_score": null
   },
@@ -9139,8 +9695,8 @@
    "away": "Bellarmine Knights",
    "neutral": false,
    "note": "",
-   "margin": 2.5,
-   "home_chance": 0.579,
+   "margin": 2.6,
+   "home_chance": 0.581,
    "home_score": null,
    "away_score": null
   },
@@ -9153,7 +9709,7 @@
    "neutral": false,
    "note": "",
    "margin": 6.7,
-   "home_chance": 0.703,
+   "home_chance": 0.704,
    "home_score": null,
    "away_score": null
   },
@@ -9166,7 +9722,20 @@
    "neutral": false,
    "note": "",
    "margin": 7.7,
-   "home_chance": 0.729,
+   "home_chance": 0.731,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911972",
+   "date": "2027-01-07",
+   "tip": "2027-01-08T00:00Z",
+   "home": "Arkansas State Red Wolves",
+   "away": "App State Mountaineers",
+   "neutral": false,
+   "note": "",
+   "margin": 4.8,
+   "home_chance": 0.649,
    "home_score": null,
    "away_score": null
   },
@@ -9179,7 +9748,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.1,
-   "home_chance": 0.599,
+   "home_chance": 0.598,
    "home_score": null,
    "away_score": null
   },
@@ -9192,7 +9761,7 @@
    "neutral": false,
    "note": "",
    "margin": 8.5,
-   "home_chance": 0.75,
+   "home_chance": 0.752,
    "home_score": null,
    "away_score": null
   },
@@ -9205,7 +9774,7 @@
    "neutral": false,
    "note": "",
    "margin": 0.4,
-   "home_chance": 0.511,
+   "home_chance": 0.513,
    "home_score": null,
    "away_score": null
   },
@@ -9217,8 +9786,8 @@
    "away": "Sam Houston Bearkats",
    "neutral": false,
    "note": "",
-   "margin": 2.5,
-   "home_chance": 0.579,
+   "margin": 2.6,
+   "home_chance": 0.581,
    "home_score": null,
    "away_score": null
   },
@@ -9230,8 +9799,8 @@
    "away": "New Mexico State Aggies",
    "neutral": false,
    "note": "",
-   "margin": 10.9,
-   "home_chance": 0.808,
+   "margin": 11.0,
+   "home_chance": 0.81,
    "home_score": null,
    "away_score": null
   },
@@ -9243,8 +9812,8 @@
    "away": "VMI Keydets",
    "neutral": false,
    "note": "",
-   "margin": 16.6,
-   "home_chance": 0.907,
+   "margin": 16.7,
+   "home_chance": 0.908,
    "home_score": null,
    "away_score": null
   },
@@ -9257,7 +9826,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.4,
-   "home_chance": 0.487,
+   "home_chance": 0.488,
    "home_score": null,
    "away_score": null
   },
@@ -9269,8 +9838,8 @@
    "away": "Marshall Thundering Herd",
    "neutral": false,
    "note": "",
-   "margin": -6.7,
-   "home_chance": 0.297,
+   "margin": -6.6,
+   "home_chance": 0.299,
    "home_score": null,
    "away_score": null
   },
@@ -9282,8 +9851,8 @@
    "away": "Northern Kentucky Norse",
    "neutral": false,
    "note": "",
-   "margin": 4.8,
-   "home_chance": 0.649,
+   "margin": 4.9,
+   "home_chance": 0.651,
    "home_score": null,
    "away_score": null
   },
@@ -9296,7 +9865,7 @@
    "neutral": false,
    "note": "",
    "margin": 9.0,
-   "home_chance": 0.762,
+   "home_chance": 0.763,
    "home_score": null,
    "away_score": null
   },
@@ -9321,8 +9890,8 @@
    "away": "North Dakota Fighting Hawks",
    "neutral": false,
    "note": "",
-   "margin": 0.9,
-   "home_chance": 0.528,
+   "margin": 0.8,
+   "home_chance": 0.525,
    "home_score": null,
    "away_score": null
   },
@@ -9335,7 +9904,7 @@
    "neutral": false,
    "note": "",
    "margin": 11.9,
-   "home_chance": 0.827,
+   "home_chance": 0.828,
    "home_score": null,
    "away_score": null
   },
@@ -9348,7 +9917,7 @@
    "neutral": false,
    "note": "",
    "margin": 7.1,
-   "home_chance": 0.713,
+   "home_chance": 0.714,
    "home_score": null,
    "away_score": null
   },
@@ -9361,20 +9930,7 @@
    "neutral": false,
    "note": "",
    "margin": -2.6,
-   "home_chance": 0.418,
-   "home_score": null,
-   "away_score": null
-  },
-  {
-   "id": "401911972",
-   "date": "2027-01-07",
-   "tip": "2027-01-08T01:00Z",
-   "home": "Arkansas State Red Wolves",
-   "away": "App State Mountaineers",
-   "neutral": false,
-   "note": "",
-   "margin": 4.8,
-   "home_chance": 0.649,
+   "home_chance": 0.419,
    "home_score": null,
    "away_score": null
   },
@@ -9387,7 +9943,7 @@
    "neutral": false,
    "note": "",
    "margin": -0.5,
-   "home_chance": 0.484,
+   "home_chance": 0.483,
    "home_score": null,
    "away_score": null
   },
@@ -9400,7 +9956,7 @@
    "neutral": false,
    "note": "",
    "margin": 5.2,
-   "home_chance": 0.661,
+   "home_chance": 0.662,
    "home_score": null,
    "away_score": null
   },
@@ -9412,7 +9968,7 @@
    "away": "Old Dominion Monarchs",
    "neutral": false,
    "note": "",
-   "margin": -3.6,
+   "margin": -3.5,
    "home_chance": 0.389,
    "home_score": null,
    "away_score": null
@@ -9451,8 +10007,8 @@
    "away": "Tulsa Golden Hurricane",
    "neutral": false,
    "note": "",
-   "margin": -12.9,
-   "home_chance": 0.153,
+   "margin": -12.7,
+   "home_chance": 0.155,
    "home_score": null,
    "away_score": null
   },
@@ -9464,8 +10020,8 @@
    "away": "Lindenwood Lions",
    "neutral": false,
    "note": "",
-   "margin": 0.5,
-   "home_chance": 0.517,
+   "margin": 0.6,
+   "home_chance": 0.519,
    "home_score": null,
    "away_score": null
   },
@@ -9477,8 +10033,8 @@
    "away": "Western Illinois Leathernecks",
    "neutral": false,
    "note": "",
-   "margin": 15.1,
-   "home_chance": 0.886,
+   "margin": 15.2,
+   "home_chance": 0.887,
    "home_score": null,
    "away_score": null
   },
@@ -9491,7 +10047,7 @@
    "neutral": false,
    "note": "",
    "margin": 1.1,
-   "home_chance": 0.534,
+   "home_chance": 0.535,
    "home_score": null,
    "away_score": null
   },
@@ -9503,8 +10059,8 @@
    "away": "Liberty Flames",
    "neutral": false,
    "note": "",
-   "margin": 1.1,
-   "home_chance": 0.535,
+   "margin": 1.2,
+   "home_chance": 0.537,
    "home_score": null,
    "away_score": null
   },
@@ -9516,8 +10072,8 @@
    "away": "Southeast Missouri State Redhawks",
    "neutral": false,
    "note": "",
-   "margin": 12.5,
-   "home_chance": 0.841,
+   "margin": 12.6,
+   "home_chance": 0.842,
    "home_score": null,
    "away_score": null
   },
@@ -9530,7 +10086,7 @@
    "neutral": false,
    "note": "",
    "margin": 3.0,
-   "home_chance": 0.593,
+   "home_chance": 0.595,
    "home_score": null,
    "away_score": null
   },
@@ -9542,8 +10098,8 @@
    "away": "Montana State Bobcats",
    "neutral": false,
    "note": "",
-   "margin": -8.3,
-   "home_chance": 0.255,
+   "margin": -8.4,
+   "home_chance": 0.253,
    "home_score": null,
    "away_score": null
   },
@@ -9555,8 +10111,8 @@
    "away": "Portland State Vikings",
    "neutral": false,
    "note": "",
-   "margin": -2.9,
-   "home_chance": 0.408,
+   "margin": -3.0,
+   "home_chance": 0.405,
    "home_score": null,
    "away_score": null
   },
@@ -9569,7 +10125,7 @@
    "neutral": false,
    "note": "",
    "margin": 8.6,
-   "home_chance": 0.753,
+   "home_chance": 0.754,
    "home_score": null,
    "away_score": null
   },
@@ -9582,7 +10138,7 @@
    "neutral": false,
    "note": "",
    "margin": 4.4,
-   "home_chance": 0.636,
+   "home_chance": 0.638,
    "home_score": null,
    "away_score": null
   },
@@ -9595,7 +10151,7 @@
    "neutral": false,
    "note": "",
    "margin": 15.4,
-   "home_chance": 0.889,
+   "home_chance": 0.89,
    "home_score": null,
    "away_score": null
   },
@@ -9608,7 +10164,7 @@
    "neutral": false,
    "note": "",
    "margin": 6.7,
-   "home_chance": 0.702,
+   "home_chance": 0.704,
    "home_score": null,
    "away_score": null
   },
@@ -9620,8 +10176,8 @@
    "away": "Sacramento State Hornets",
    "neutral": false,
    "note": "",
-   "margin": 17.1,
-   "home_chance": 0.914,
+   "margin": 17.2,
+   "home_chance": 0.915,
    "home_score": null,
    "away_score": null
   },
@@ -9633,8 +10189,8 @@
    "away": "Utah Valley Wolverines",
    "neutral": false,
    "note": "",
-   "margin": -0.6,
-   "home_chance": 0.48,
+   "margin": -0.7,
+   "home_chance": 0.477,
    "home_score": null,
    "away_score": null
   },
@@ -9646,8 +10202,8 @@
    "away": "California Baptist Lancers",
    "neutral": false,
    "note": "",
-   "margin": 10.2,
-   "home_chance": 0.793,
+   "margin": 10.3,
+   "home_chance": 0.794,
    "home_score": null,
    "away_score": null
   },
@@ -9660,7 +10216,7 @@
    "neutral": false,
    "note": "",
    "margin": 11.0,
-   "home_chance": 0.808,
+   "home_chance": 0.809,
    "home_score": null,
    "away_score": null
   },
@@ -9672,8 +10228,8 @@
    "away": "Wagner Seahawks",
    "neutral": false,
    "note": "",
-   "margin": 1.4,
-   "home_chance": 0.545,
+   "margin": 1.5,
+   "home_chance": 0.546,
    "home_score": null,
    "away_score": null
   },
@@ -9685,8 +10241,8 @@
    "away": "Iona Gaels",
    "neutral": false,
    "note": "",
-   "margin": -3.9,
-   "home_chance": 0.378,
+   "margin": -4.4,
+   "home_chance": 0.362,
    "home_score": null,
    "away_score": null
   },
@@ -9698,8 +10254,8 @@
    "away": "Miami (OH) RedHawks",
    "neutral": false,
    "note": "",
-   "margin": 5.4,
-   "home_chance": 0.667,
+   "margin": 5.5,
+   "home_chance": 0.67,
    "home_score": null,
    "away_score": null
   },
@@ -9711,8 +10267,8 @@
    "away": "Buffalo Bulls",
    "neutral": false,
    "note": "",
-   "margin": 4.2,
-   "home_chance": 0.631,
+   "margin": 4.3,
+   "home_chance": 0.634,
    "home_score": null,
    "away_score": null
   },
@@ -9738,7 +10294,7 @@
    "neutral": false,
    "note": "",
    "margin": 2.4,
-   "home_chance": 0.576,
+   "home_chance": 0.575,
    "home_score": null,
    "away_score": null
   },
@@ -9751,7 +10307,7 @@
    "neutral": false,
    "note": "",
    "margin": 9.7,
-   "home_chance": 0.779,
+   "home_chance": 0.78,
    "home_score": null,
    "away_score": null
   },
@@ -9763,8 +10319,8 @@
    "away": "Stonehill Skyhawks",
    "neutral": false,
    "note": "",
-   "margin": 2.2,
-   "home_chance": 0.568,
+   "margin": 2.1,
+   "home_chance": 0.567,
    "home_score": null,
    "away_score": null
   },
@@ -9776,8 +10332,8 @@
    "away": "Saint Peter's Peacocks",
    "neutral": false,
    "note": "",
-   "margin": -4.0,
-   "home_chance": 0.376,
+   "margin": -5.1,
+   "home_chance": 0.342,
    "home_score": null,
    "away_score": null
   },
@@ -9789,8 +10345,8 @@
    "away": "Mount St. Mary's Mountaineers",
    "neutral": false,
    "note": "",
-   "margin": -0.0,
-   "home_chance": 0.499,
+   "margin": -0.8,
+   "home_chance": 0.475,
    "home_score": null,
    "away_score": null
   },
@@ -9802,8 +10358,8 @@
    "away": "USC Trojans",
    "neutral": false,
    "note": "",
-   "margin": -1.1,
-   "home_chance": 0.465,
+   "margin": -0.9,
+   "home_chance": 0.471,
    "home_score": null,
    "away_score": null
   },
@@ -9815,8 +10371,8 @@
    "away": "Quinnipiac Bobcats",
    "neutral": false,
    "note": "",
-   "margin": 4.1,
-   "home_chance": 0.628,
+   "margin": 4.3,
+   "home_chance": 0.634,
    "home_score": null,
    "away_score": null
   },
@@ -9828,8 +10384,8 @@
    "away": "Marist Red Foxes",
    "neutral": false,
    "note": "",
-   "margin": 8.9,
-   "home_chance": 0.761,
+   "margin": 8.2,
+   "home_chance": 0.743,
    "home_score": null,
    "away_score": null
   },
@@ -9841,8 +10397,8 @@
    "away": "Sacred Heart Pioneers",
    "neutral": false,
    "note": "",
-   "margin": 14.5,
-   "home_chance": 0.876,
+   "margin": 14.1,
+   "home_chance": 0.869,
    "home_score": null,
    "away_score": null
   },
@@ -9854,8 +10410,8 @@
    "away": "Purdue Boilermakers",
    "neutral": false,
    "note": "",
-   "margin": 5.1,
-   "home_chance": 0.659,
+   "margin": 5.2,
+   "home_chance": 0.66,
    "home_score": null,
    "away_score": null
   },
@@ -9867,8 +10423,8 @@
    "away": "Illinois State Redbirds",
    "neutral": false,
    "note": "",
-   "margin": -1.8,
-   "home_chance": 0.444,
+   "margin": -1.3,
+   "home_chance": 0.458,
    "home_score": null,
    "away_score": null
   },
@@ -9893,8 +10449,8 @@
    "away": "UIC Flames",
    "neutral": false,
    "note": "",
-   "margin": 3.6,
-   "home_chance": 0.614,
+   "margin": 4.2,
+   "home_chance": 0.63,
    "home_score": null,
    "away_score": null
   },
@@ -9906,8 +10462,1880 @@
    "away": "UAB Blazers",
    "neutral": false,
    "note": "",
-   "margin": 15.4,
+   "margin": 15.5,
    "home_chance": 0.891,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911481",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T05:00Z",
+   "home": "San José State Spartans",
+   "away": "UNLV Rebels",
+   "neutral": false,
+   "note": "",
+   "margin": 0.1,
+   "home_chance": 0.502,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925661",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T05:00Z",
+   "home": "Alcorn State Braves",
+   "away": "Alabama A&M Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": -3.7,
+   "home_chance": 0.385,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925741",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T05:00Z",
+   "home": "Mississippi Valley State Delta Devils",
+   "away": "Prairie View A&M Panthers",
+   "neutral": false,
+   "note": "",
+   "margin": 0.3,
+   "home_chance": 0.511,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925846",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T05:00Z",
+   "home": "Howard Bison",
+   "away": "Maryland Eastern Shore Hawks",
+   "neutral": false,
+   "note": "",
+   "margin": 17.1,
+   "home_chance": 0.913,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401928365",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T05:00Z",
+   "home": "Southern Jaguars",
+   "away": "Florida A&M Rattlers",
+   "neutral": false,
+   "note": "",
+   "margin": 18.9,
+   "home_chance": 0.934,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401928402",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T05:00Z",
+   "home": "Arkansas-Pine Bluff Golden Lions",
+   "away": "Texas Southern Tigers",
+   "neutral": false,
+   "note": "",
+   "margin": -1.1,
+   "home_chance": 0.466,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902324",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T16:00Z",
+   "home": "Florida Gators",
+   "away": "Vanderbilt Commodores",
+   "neutral": false,
+   "note": "",
+   "margin": 0.5,
+   "home_chance": 0.517,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902325",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "Ole Miss Rebels",
+   "away": "Texas Longhorns",
+   "neutral": false,
+   "note": "",
+   "margin": 4.3,
+   "home_chance": 0.634,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913280",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "New Hampshire Wildcats",
+   "away": "NJIT Highlanders",
+   "neutral": false,
+   "note": "",
+   "margin": 8.2,
+   "home_chance": 0.744,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918124",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "North Carolina Tar Heels",
+   "away": "NC State Wolfpack",
+   "neutral": false,
+   "note": "",
+   "margin": 2.2,
+   "home_chance": 0.571,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918125",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "Clemson Tigers",
+   "away": "Wake Forest Demon Deacons",
+   "neutral": false,
+   "note": "",
+   "margin": -2.4,
+   "home_chance": 0.425,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920596",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "Georgetown Hoyas",
+   "away": "Creighton Bluejays",
+   "neutral": false,
+   "note": "",
+   "margin": -3.2,
+   "home_chance": 0.4,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921251",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "Boston University Terriers",
+   "away": "Navy Midshipmen",
+   "neutral": false,
+   "note": "",
+   "margin": 13.2,
+   "home_chance": 0.854,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921838",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "Wisconsin Badgers",
+   "away": "Minnesota Golden Gophers",
+   "neutral": false,
+   "note": "",
+   "margin": 0.8,
+   "home_chance": 0.526,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922785",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:00Z",
+   "home": "Kansas State Wildcats",
+   "away": "Arizona Wildcats",
+   "neutral": false,
+   "note": "",
+   "margin": -15.2,
+   "home_chance": 0.112,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913279",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:30Z",
+   "home": "Maine Black Bears",
+   "away": "UMBC Retrievers",
+   "neutral": false,
+   "note": "",
+   "margin": 3.5,
+   "home_chance": 0.611,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918123",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T17:30Z",
+   "home": "Georgia Tech Yellow Jackets",
+   "away": "Notre Dame Fighting Irish",
+   "neutral": false,
+   "note": "",
+   "margin": -8.3,
+   "home_chance": 0.254,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902320",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "Auburn Tigers",
+   "away": "Georgia Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": 7.8,
+   "home_chance": 0.732,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905233",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "Monmouth Hawks",
+   "away": "Charleston Cougars",
+   "neutral": false,
+   "note": "",
+   "margin": -3.0,
+   "home_chance": 0.405,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920598",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "Providence Friars",
+   "away": "Xavier Musketeers",
+   "neutral": false,
+   "note": "",
+   "margin": 4.0,
+   "home_chance": 0.625,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922539",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "Indiana State Sycamores",
+   "away": "Northern Iowa Panthers",
+   "neutral": false,
+   "note": "",
+   "margin": 1.1,
+   "home_chance": 0.534,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922788",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "BYU Cougars",
+   "away": "Kansas Jayhawks",
+   "neutral": false,
+   "note": "",
+   "margin": 0.0,
+   "home_chance": 0.501,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924044",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "Gardner-Webb Runnin' Bulldogs",
+   "away": "Presbyterian Blue Hose",
+   "neutral": false,
+   "note": "",
+   "margin": -4.3,
+   "home_chance": 0.365,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927233",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:00Z",
+   "home": "Rhode Island Rams",
+   "away": "La Salle Explorers",
+   "neutral": false,
+   "note": "",
+   "margin": 10.2,
+   "home_chance": 0.792,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911082",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T18:30Z",
+   "home": "Ball State Cardinals",
+   "away": "Central Michigan Chippewas",
+   "neutral": false,
+   "note": "",
+   "margin": 3.1,
+   "home_chance": 0.598,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902319",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Arkansas Razorbacks",
+   "away": "Alabama Crimson Tide",
+   "neutral": false,
+   "note": "",
+   "margin": 2.9,
+   "home_chance": 0.592,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905229",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Hofstra Pride",
+   "away": "William & Mary Tribe",
+   "neutral": false,
+   "note": "",
+   "margin": 2.2,
+   "home_chance": 0.57,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905230",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Northeastern Huskies",
+   "away": "Hampton Pirates",
+   "neutral": false,
+   "note": "",
+   "margin": 11.2,
+   "home_chance": 0.814,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905231",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Campbell Fighting Camels",
+   "away": "North Carolina A&T Aggies",
+   "neutral": false,
+   "note": "",
+   "margin": 10.3,
+   "home_chance": 0.795,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905404",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "North Florida Ospreys",
+   "away": "Lipscomb Bisons",
+   "neutral": false,
+   "note": "",
+   "margin": 4.5,
+   "home_chance": 0.641,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905406",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Stetson Hatters",
+   "away": "Florida Gulf Coast Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": -1.2,
+   "home_chance": 0.463,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905616",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Florida International Panthers",
+   "away": "Delaware Blue Hens",
+   "neutral": false,
+   "note": "",
+   "margin": 5.2,
+   "home_chance": 0.66,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905617",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Kennesaw State Owls",
+   "away": "Jacksonville State Gamecocks",
+   "neutral": false,
+   "note": "",
+   "margin": 8.5,
+   "home_chance": 0.75,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905701",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Omaha Mavericks",
+   "away": "North Dakota State Bison",
+   "neutral": false,
+   "note": "",
+   "margin": 0.1,
+   "home_chance": 0.502,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911083",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Western Michigan Broncos",
+   "away": "Kent State Golden Flashes",
+   "neutral": false,
+   "note": "",
+   "margin": 4.0,
+   "home_chance": 0.625,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911086",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Ohio Bobcats",
+   "away": "Massachusetts Minutemen",
+   "neutral": false,
+   "note": "",
+   "margin": 5.3,
+   "home_chance": 0.664,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911539",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Air Force Falcons",
+   "away": "UTEP Miners",
+   "neutral": false,
+   "note": "",
+   "margin": -0.6,
+   "home_chance": 0.482,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911851",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Wofford Terriers",
+   "away": "Mercer Bears",
+   "neutral": false,
+   "note": "",
+   "margin": 0.1,
+   "home_chance": 0.503,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911853",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Chattanooga Mocs",
+   "away": "VMI Keydets",
+   "neutral": false,
+   "note": "",
+   "margin": 7.5,
+   "home_chance": 0.726,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913282",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "UMass Lowell River Hawks",
+   "away": "Bryant Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": 9.2,
+   "home_chance": 0.768,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918120",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Duke Blue Devils",
+   "away": "Pittsburgh Panthers",
+   "neutral": false,
+   "note": "",
+   "margin": 13.0,
+   "home_chance": 0.85,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401919232",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Green Bay Phoenix",
+   "away": "Purdue Fort Wayne Mastodons",
+   "neutral": false,
+   "note": "",
+   "margin": 7.8,
+   "home_chance": 0.733,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401919235",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Youngstown State Penguins",
+   "away": "Detroit Mercy Titans",
+   "neutral": false,
+   "note": "",
+   "margin": 12.3,
+   "home_chance": 0.836,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401919236",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Robert Morris Colonials",
+   "away": "Oakland Golden Grizzlies",
+   "neutral": false,
+   "note": "",
+   "margin": -0.4,
+   "home_chance": 0.486,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401919237",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "IU Indianapolis Jaguars",
+   "away": "Cleveland State Vikings",
+   "neutral": false,
+   "note": "",
+   "margin": 11.5,
+   "home_chance": 0.82,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920245",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Dartmouth Big Green",
+   "away": "Cornell Big Red",
+   "neutral": false,
+   "note": "",
+   "margin": 3.3,
+   "home_chance": 0.604,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920362",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Harvard Crimson",
+   "away": "Columbia Lions",
+   "neutral": false,
+   "note": "",
+   "margin": -1.6,
+   "home_chance": 0.451,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920783",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Colgate Raiders",
+   "away": "Army Black Knights",
+   "neutral": false,
+   "note": "",
+   "margin": 12.5,
+   "home_chance": 0.84,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921274",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Loyola Maryland Greyhounds",
+   "away": "Holy Cross Crusaders",
+   "neutral": false,
+   "note": "",
+   "margin": 4.3,
+   "home_chance": 0.633,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922789",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Iowa State Cyclones",
+   "away": "Oklahoma State Cowboys",
+   "neutral": false,
+   "note": "",
+   "margin": 4.5,
+   "home_chance": 0.64,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922790",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "TCU Horned Frogs",
+   "away": "Texas Tech Red Raiders",
+   "neutral": false,
+   "note": "",
+   "margin": 0.0,
+   "home_chance": 0.501,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924043",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "UNC Asheville Bulldogs",
+   "away": "Charleston Southern Buccaneers",
+   "neutral": false,
+   "note": "",
+   "margin": -0.5,
+   "home_chance": 0.483,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924046",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "South Carolina Upstate Spartans",
+   "away": "Winthrop Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": -1.6,
+   "home_chance": 0.449,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924741",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Yale Bulldogs",
+   "away": "Princeton Tigers",
+   "neutral": false,
+   "note": "",
+   "margin": 3.3,
+   "home_chance": 0.603,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924944",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Bucknell Bison",
+   "away": "Lehigh Mountain Hawks",
+   "neutral": false,
+   "note": "",
+   "margin": 1.3,
+   "home_chance": 0.542,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927231",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Loyola Chicago Ramblers",
+   "away": "Duquesne Dukes",
+   "neutral": false,
+   "note": "",
+   "margin": 11.9,
+   "home_chance": 0.829,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927235",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "Fordham Rams",
+   "away": "St. Bonaventure Bonnies",
+   "neutral": false,
+   "note": "",
+   "margin": 2.3,
+   "home_chance": 0.573,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927236",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:00Z",
+   "home": "George Washington Revolutionaries",
+   "away": "VCU Rams",
+   "neutral": false,
+   "note": "",
+   "margin": 3.3,
+   "home_chance": 0.603,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918119",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:15Z",
+   "home": "SMU Mustangs",
+   "away": "Louisville Cardinals",
+   "neutral": false,
+   "note": "",
+   "margin": 1.3,
+   "home_chance": 0.541,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905405",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:30Z",
+   "home": "West Florida Argonauts",
+   "away": "Queens University Royals",
+   "neutral": false,
+   "note": "",
+   "margin": -4.6,
+   "home_chance": 0.356,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924045",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:30Z",
+   "home": "Radford Highlanders",
+   "away": "High Point Panthers",
+   "neutral": false,
+   "note": "",
+   "margin": -8.4,
+   "home_chance": 0.252,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927234",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T19:30Z",
+   "home": "Davidson Wildcats",
+   "away": "Richmond Spiders",
+   "neutral": false,
+   "note": "",
+   "margin": 10.4,
+   "home_chance": 0.797,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905618",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Missouri State Bears",
+   "away": "Liberty Flames",
+   "neutral": false,
+   "note": "",
+   "margin": -8.6,
+   "home_chance": 0.246,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905702",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Kansas City Roos",
+   "away": "South Dakota Coyotes",
+   "neutral": false,
+   "note": "",
+   "margin": 0.7,
+   "home_chance": 0.523,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905815",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "UT Arlington Mavericks",
+   "away": "Central Arkansas Bears",
+   "neutral": false,
+   "note": "",
+   "margin": -2.8,
+   "home_chance": 0.412,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911978",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "UL Monroe Warhawks",
+   "away": "App State Mountaineers",
+   "neutral": false,
+   "note": "",
+   "margin": -6.9,
+   "home_chance": 0.291,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911981",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Arkansas State Red Wolves",
+   "away": "Georgia State Panthers",
+   "neutral": false,
+   "note": "",
+   "margin": 8.3,
+   "home_chance": 0.746,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911984",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Southern Miss Golden Eagles",
+   "away": "Old Dominion Monarchs",
+   "neutral": false,
+   "note": "",
+   "margin": -5.1,
+   "home_chance": 0.341,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918121",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Miami Hurricanes",
+   "away": "Syracuse Orange",
+   "neutral": false,
+   "note": "",
+   "margin": 11.6,
+   "home_chance": 0.822,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401919234",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Northern Illinois Huskies",
+   "away": "Wright State Raiders",
+   "neutral": false,
+   "note": "",
+   "margin": -2.1,
+   "home_chance": 0.432,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921784",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Washington Huskies",
+   "away": "Indiana Hoosiers",
+   "neutral": false,
+   "note": "",
+   "margin": -11.1,
+   "home_chance": 0.188,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922791",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:00Z",
+   "home": "Colorado Buffaloes",
+   "away": "West Virginia Mountaineers",
+   "neutral": false,
+   "note": "",
+   "margin": -6.6,
+   "home_chance": 0.3,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902326",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:30Z",
+   "home": "South Carolina Gamecocks",
+   "away": "Texas A&M Aggies",
+   "neutral": false,
+   "note": "",
+   "margin": -3.0,
+   "home_chance": 0.407,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911084",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:30Z",
+   "home": "Eastern Michigan Eagles",
+   "away": "Bowling Green Falcons",
+   "neutral": false,
+   "note": "",
+   "margin": 3.8,
+   "home_chance": 0.619,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911566",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:30Z",
+   "home": "Morehead State Eagles",
+   "away": "Lindenwood Lions",
+   "neutral": false,
+   "note": "",
+   "margin": 3.6,
+   "home_chance": 0.613,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911690",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:30Z",
+   "home": "Tennessee State Tigers",
+   "away": "SIU Edwardsville Cougars",
+   "neutral": false,
+   "note": "",
+   "margin": 11.8,
+   "home_chance": 0.827,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925670",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T20:30Z",
+   "home": "Jackson State Tigers",
+   "away": "Alabama State Hornets",
+   "neutral": false,
+   "note": "",
+   "margin": 9.8,
+   "home_chance": 0.782,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902322",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Missouri Tigers",
+   "away": "Kentucky Wildcats",
+   "neutral": false,
+   "note": "",
+   "margin": 1.1,
+   "home_chance": 0.536,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905228",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Stony Brook Seawolves",
+   "away": "Towson Tigers",
+   "neutral": false,
+   "note": "",
+   "margin": 5.6,
+   "home_chance": 0.671,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905620",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Western Kentucky Hilltoppers",
+   "away": "Sam Houston Bearkats",
+   "neutral": false,
+   "note": "",
+   "margin": 6.2,
+   "home_chance": 0.689,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905817",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Eastern Kentucky Colonels",
+   "away": "West Georgia Wolves",
+   "neutral": false,
+   "note": "",
+   "margin": 5.8,
+   "home_chance": 0.677,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911850",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "East Tennessee State Buccaneers",
+   "away": "Western Carolina Catamounts",
+   "neutral": false,
+   "note": "",
+   "margin": 5.8,
+   "home_chance": 0.679,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911979",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "South Alabama Jaguars",
+   "away": "Coastal Carolina Chanticleers",
+   "neutral": false,
+   "note": "",
+   "margin": 2.7,
+   "home_chance": 0.584,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911982",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Louisiana Ragin' Cajuns",
+   "away": "James Madison Dukes",
+   "neutral": false,
+   "note": "",
+   "margin": -6.0,
+   "home_chance": 0.317,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911983",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Louisiana Tech Bulldogs",
+   "away": "Marshall Thundering Herd",
+   "neutral": false,
+   "note": "",
+   "margin": 1.6,
+   "home_chance": 0.549,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913281",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "UAlbany Great Danes",
+   "away": "Binghamton Bearcats",
+   "neutral": false,
+   "note": "",
+   "margin": 1.1,
+   "home_chance": 0.536,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917605",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "San Diego Toreros",
+   "away": "Portland Pilots",
+   "neutral": false,
+   "note": "",
+   "margin": 7.8,
+   "home_chance": 0.734,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918117",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "California Golden Bears",
+   "away": "Virginia Cavaliers",
+   "neutral": false,
+   "note": "",
+   "margin": -9.3,
+   "home_chance": 0.229,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920594",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "DePaul Blue Demons",
+   "away": "Butler Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": 6.0,
+   "home_chance": 0.684,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921909",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Illinois Fighting Illini",
+   "away": "Ohio State Buckeyes",
+   "neutral": false,
+   "note": "",
+   "margin": 18.9,
+   "home_chance": 0.934,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922786",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "Arizona State Sun Devils",
+   "away": "UCF Knights",
+   "neutral": false,
+   "note": "",
+   "margin": 4.0,
+   "home_chance": 0.626,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924927",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "American University Eagles",
+   "away": "Lafayette Leopards",
+   "neutral": false,
+   "note": "",
+   "margin": 8.1,
+   "home_chance": 0.742,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401931235",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:00Z",
+   "home": "South Carolina State Bulldogs",
+   "away": "Morgan State Bears",
+   "neutral": false,
+   "note": "",
+   "margin": 7.9,
+   "home_chance": 0.735,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911358",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Grand Canyon Lopes",
+   "away": "Wyoming Cowboys",
+   "neutral": false,
+   "note": "",
+   "margin": 7.9,
+   "home_chance": 0.736,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911701",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Southeast Missouri State Redhawks",
+   "away": "Western Illinois Leathernecks",
+   "neutral": false,
+   "note": "",
+   "margin": 5.2,
+   "home_chance": 0.662,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911716",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "UT Martin Skyhawks",
+   "away": "Southern Indiana Screaming Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": 14.0,
+   "home_chance": 0.868,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911980",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Troy Trojans",
+   "away": "Georgia Southern Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": 3.1,
+   "home_chance": 0.598,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920826",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "SE Louisiana Lions",
+   "away": "McNeese Cowboys",
+   "neutral": false,
+   "note": "",
+   "margin": -8.3,
+   "home_chance": 0.255,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924961",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Houston Christian Huskies",
+   "away": "Stephen F. Austin Lumberjacks",
+   "neutral": false,
+   "note": "",
+   "margin": 0.9,
+   "home_chance": 0.529,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925083",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Texas A&M-Corpus Christi Islanders",
+   "away": "Northwestern State Demons",
+   "neutral": false,
+   "note": "",
+   "margin": 4.6,
+   "home_chance": 0.642,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925905",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Norfolk State Spartans",
+   "away": "Delaware State Hornets",
+   "neutral": false,
+   "note": "",
+   "margin": 5.3,
+   "home_chance": 0.662,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927232",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T21:30Z",
+   "home": "Saint Joseph's Hawks",
+   "away": "George Mason Patriots",
+   "neutral": false,
+   "note": "",
+   "margin": 1.5,
+   "home_chance": 0.546,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911849",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:00Z",
+   "home": "Samford Bulldogs",
+   "away": "The Citadel Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": 9.4,
+   "home_chance": 0.773,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913441",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:00Z",
+   "home": "Idaho Vandals",
+   "away": "Northern Arizona Lumberjacks",
+   "neutral": false,
+   "note": "",
+   "margin": 8.5,
+   "home_chance": 0.75,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917408",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:00Z",
+   "home": "Cal State Bakersfield Roadrunners",
+   "away": "California Baptist Lancers",
+   "neutral": false,
+   "note": "",
+   "margin": 8.6,
+   "home_chance": 0.752,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920597",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:00Z",
+   "home": "Villanova Wildcats",
+   "away": "Marquette Golden Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": -1.9,
+   "home_chance": 0.441,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924998",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:00Z",
+   "home": "Incarnate Word Cardinals",
+   "away": "Lamar Cardinals",
+   "neutral": false,
+   "note": "",
+   "margin": -5.7,
+   "home_chance": 0.325,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925637",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:00Z",
+   "home": "North Carolina Central Eagles",
+   "away": "Coppin State Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": 4.0,
+   "home_chance": 0.626,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905814",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:15Z",
+   "home": "Tarleton State Texans",
+   "away": "Little Rock Trojans",
+   "neutral": false,
+   "note": "",
+   "margin": 3.3,
+   "home_chance": 0.605,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918118",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:30Z",
+   "home": "Stanford Cardinal",
+   "away": "Florida State Seminoles",
+   "neutral": false,
+   "note": "",
+   "margin": -1.2,
+   "home_chance": 0.463,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920990",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:30Z",
+   "home": "UT Rio Grande Valley Vaqueros",
+   "away": "East Texas A&M Lions",
+   "neutral": false,
+   "note": "",
+   "margin": 10.2,
+   "home_chance": 0.791,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925720",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T22:30Z",
+   "home": "Grambling Tigers",
+   "away": "Bethune-Cookman Wildcats",
+   "neutral": false,
+   "note": "",
+   "margin": -2.4,
+   "home_chance": 0.424,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902323",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Oklahoma Sooners",
+   "away": "Mississippi State Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": -1.6,
+   "home_chance": 0.449,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905403",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Jacksonville Dolphins",
+   "away": "Bellarmine Knights",
+   "neutral": false,
+   "note": "",
+   "margin": 4.7,
+   "home_chance": 0.647,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905619",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Middle Tennessee Blue Raiders",
+   "away": "New Mexico State Aggies",
+   "neutral": false,
+   "note": "",
+   "margin": 7.4,
+   "home_chance": 0.721,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905816",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "North Alabama Lions",
+   "away": "Austin Peay Governors",
+   "neutral": false,
+   "note": "",
+   "margin": 1.4,
+   "home_chance": 0.545,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913442",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Idaho State Bengals",
+   "away": "Montana Grizzlies",
+   "neutral": false,
+   "note": "",
+   "margin": -0.8,
+   "home_chance": 0.475,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913443",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Weber State Wildcats",
+   "away": "Montana State Bobcats",
+   "neutral": false,
+   "note": "",
+   "margin": -11.4,
+   "home_chance": 0.182,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921910",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Iowa Hawkeyes",
+   "away": "Maryland Terrapins",
+   "neutral": false,
+   "note": "",
+   "margin": 11.1,
+   "home_chance": 0.812,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401925055",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "LSU New Orleans Privateers",
+   "away": "Nicholls Colonels",
+   "neutral": false,
+   "note": "",
+   "margin": 3.0,
+   "home_chance": 0.594,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927230",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:00Z",
+   "home": "Saint Louis Billikens",
+   "away": "Dayton Flyers",
+   "neutral": false,
+   "note": "",
+   "margin": 8.8,
+   "home_chance": 0.758,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927760",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:30Z",
+   "home": "Gonzaga Bulldogs",
+   "away": "Colorado State Rams",
+   "neutral": false,
+   "note": "",
+   "margin": 17.3,
+   "home_chance": 0.916,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401924901",
+   "date": "2027-01-09",
+   "tip": "2027-01-09T23:45Z",
+   "home": "New Mexico Lobos",
+   "away": "UC Davis Aggies",
+   "neutral": false,
+   "note": "",
+   "margin": 18.2,
+   "home_chance": 0.927,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917407",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T00:00Z",
+   "home": "Cal Poly Mustangs",
+   "away": "Cal State Fullerton Titans",
+   "neutral": false,
+   "note": "",
+   "margin": -1.5,
+   "home_chance": 0.451,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917606",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T00:00Z",
+   "home": "Denver Pioneers",
+   "away": "Seattle U Redhawks",
+   "neutral": false,
+   "note": "",
+   "margin": -6.6,
+   "home_chance": 0.298,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401920595",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T00:00Z",
+   "home": "Seton Hall Pirates",
+   "away": "UConn Huskies",
+   "neutral": false,
+   "note": "",
+   "margin": -4.9,
+   "home_chance": 0.349,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922540",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T00:00Z",
+   "home": "Southern Illinois Salukis",
+   "away": "Bradley Braves",
+   "neutral": false,
+   "note": "",
+   "margin": 9.5,
+   "home_chance": 0.776,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922787",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T00:00Z",
+   "home": "Utah Utes",
+   "away": "Cincinnati Bearcats",
+   "neutral": false,
+   "note": "",
+   "margin": -15.5,
+   "home_chance": 0.108,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401911852",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T00:30Z",
+   "home": "Tennessee Tech Golden Eagles",
+   "away": "UNC Greensboro Spartans",
+   "neutral": false,
+   "note": "",
+   "margin": 16.9,
+   "home_chance": 0.911,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401905703",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:00Z",
+   "home": "Oral Roberts Golden Eagles",
+   "away": "South Dakota State Jackrabbits",
+   "neutral": false,
+   "note": "",
+   "margin": 3.8,
+   "home_chance": 0.619,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917409",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:00Z",
+   "home": "Cal State Northridge Matadors",
+   "away": "UC Riverside Highlanders",
+   "neutral": false,
+   "note": "",
+   "margin": 8.5,
+   "home_chance": 0.75,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401918122",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:00Z",
+   "home": "Virginia Tech Hokies",
+   "away": "Boston College Eagles",
+   "neutral": false,
+   "note": "",
+   "margin": 9.5,
+   "home_chance": 0.774,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401919233",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:00Z",
+   "home": "Milwaukee Panthers",
+   "away": "Northern Kentucky Norse",
+   "neutral": false,
+   "note": "",
+   "margin": 3.8,
+   "home_chance": 0.618,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401921911",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:00Z",
+   "home": "UCLA Bruins",
+   "away": "Michigan State Spartans",
+   "neutral": false,
+   "note": "",
+   "margin": 2.5,
+   "home_chance": 0.578,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401922538",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:00Z",
+   "home": "Murray State Racers",
+   "away": "Evansville Purple Aces",
+   "neutral": false,
+   "note": "",
+   "margin": 25.0,
+   "home_chance": 0.977,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401902321",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:30Z",
+   "home": "LSU Tigers",
+   "away": "Tennessee Volunteers",
+   "neutral": false,
+   "note": "",
+   "margin": 8.0,
+   "home_chance": 0.737,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913445",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T01:30Z",
+   "home": "Southern Utah Thunderbirds",
+   "away": "Portland State Vikings",
+   "neutral": false,
+   "note": "",
+   "margin": -5.9,
+   "home_chance": 0.32,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401913444",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T02:00Z",
+   "home": "Utah Tech Trailblazers",
+   "away": "Northern Colorado Bears",
+   "neutral": false,
+   "note": "",
+   "margin": 4.0,
+   "home_chance": 0.624,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917404",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T02:00Z",
+   "home": "UC Santa Barbara Gauchos",
+   "away": "Long Beach State Beach",
+   "neutral": false,
+   "note": "",
+   "margin": 14.6,
+   "home_chance": 0.878,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917406",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T02:00Z",
+   "home": "UC San Diego Tritons",
+   "away": "Sacramento State Hornets",
+   "neutral": false,
+   "note": "",
+   "margin": 5.8,
+   "home_chance": 0.677,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917607",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T02:00Z",
+   "home": "Pepperdine Waves",
+   "away": "Loyola Marymount Lions",
+   "neutral": false,
+   "note": "",
+   "margin": 5.6,
+   "home_chance": 0.673,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927759",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T02:00Z",
+   "home": "Boise State Broncos",
+   "away": "Oregon State Beavers",
+   "neutral": false,
+   "note": "",
+   "margin": 3.7,
+   "home_chance": 0.617,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401917405",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T03:00Z",
+   "home": "UC Irvine Anteaters",
+   "away": "Utah Valley Wolverines",
+   "neutral": false,
+   "note": "",
+   "margin": 10.7,
+   "home_chance": 0.803,
+   "home_score": null,
+   "away_score": null
+  },
+  {
+   "id": "401927761",
+   "date": "2027-01-09",
+   "tip": "2027-01-10T03:30Z",
+   "home": "San Diego State Aztecs",
+   "away": "Fresno State Bulldogs",
+   "neutral": false,
+   "note": "",
+   "margin": 24.0,
+   "home_chance": 0.972,
    "home_score": null,
    "away_score": null
   }
